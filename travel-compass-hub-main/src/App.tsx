@@ -62,6 +62,7 @@ const KashmirMaster = lazy(() => import("./pages/domestic/kashmir/KashmirMaster"
 const ManaliMaster = lazy(() => import("./pages/domestic/manali/ManaliMaster"));
 const ManaliKasolStrangersTrip = lazy(() => import("./pages/domestic/manali/ManaliKasolStrangersTrip"));
 const ManaliKasolCitySilo = lazy(() => import("./pages/domestic/manali/ManaliKasolCitySilo"));
+const ManaliKasolStateSilo = lazy(() => import("./pages/domestic/manali/ManaliKasolStateSilo"));
 const KeralaMaster = lazy(() => import("./pages/domestic/kerala/KeralaMaster"));
 const ThailandMaster = lazy(() => import("./pages/international/thailand/ThailandMaster"));
 const DubaiMaster = lazy(() => import("./pages/international/dubai/DubaiMaster"));
@@ -751,6 +752,7 @@ const App = () => (
                     <Route path="/manali-kasol-strangers-trip/from-durg" element={<ManaliKasolCitySilo forcedCityKey="durg" />} />
                     <Route path="/manali-kasol-strangers-trip/from-bilaspur" element={<ManaliKasolCitySilo forcedCityKey="bilaspur" />} />
                     <Route path="/manali-kasol-strangers-trip/from-rajnandgaon" element={<ManaliKasolCitySilo forcedCityKey="rajnandgaon" />} />
+                    <Route path="/manali-kasol-strangers-trip/state/:stateSlug" element={<ManaliKasolStateSilo />} />
                     <Route path="/manali-kasol-strangers-trip/:cityParam" element={<ManaliKasolCitySilo />} />
 
                     {/* Kerala Master Silo */}

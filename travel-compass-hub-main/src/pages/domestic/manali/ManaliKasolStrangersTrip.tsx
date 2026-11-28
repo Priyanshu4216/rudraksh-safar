@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import AEOManaliKasolBox from '@/components/seo/AEOManaliKasolBox';
+import { ManaliCityLinksSection } from '@/components/manali/ManaliCityLinksSection';
 import BudgetYouthValueSection from '@/components/content/BudgetYouthValueSection';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -2084,6 +2085,7 @@ const ManaliKasolStrangersTrip = () => {
       </div>
 
       <FloatingWhatsApp />
+      <ManaliCityLinksSection />
       <Footer />
     </main>
   );

@@ -39,27 +39,28 @@ import {
   Check,
   ArrowRight
 } from 'lucide-react';
-import { MANALI_KASOL_SILO_DATA, CitySiloData } from '@/data/manaliKasolSiloData';
+import { MANALI_KASOL_SILO_DATA, CitySiloData, getManaliCitySilo } from '@/data/manaliKasolSiloData';
+import { ManaliCityLinksSection } from '@/components/manali/ManaliCityLinksSection';
 
 interface ManaliKasolCitySiloProps {
-  forcedCityKey?: 'bhilai' | 'raipur' | 'durg' | 'bilaspur' | 'rajnandgaon';
+  forcedCityKey?: string;
 }
 
 const ManaliKasolCitySilo: React.FC<ManaliKasolCitySiloProps> = ({ forcedCityKey }) => {
   const { cityParam } = useParams<{ cityParam?: string }>();
   
   // Resolve city data
-  let resolvedKey: 'bhilai' | 'raipur' | 'durg' | 'bilaspur' | 'rajnandgaon' = 'bhilai';
+  let resolvedKey: string = 'bhilai';
   if (forcedCityKey) {
     resolvedKey = forcedCityKey;
   } else if (cityParam) {
     const cleanKey = cityParam.replace('from-', '').toLowerCase() as any;
-    if (MANALI_KASOL_SILO_DATA[cleanKey]) {
+    if (getManaliCitySilo(cleanKey)) {
       resolvedKey = cleanKey;
     }
   }
 
-  const city: CitySiloData = MANALI_KASOL_SILO_DATA[resolvedKey] || MANALI_KASOL_SILO_DATA.bhilai;
+  const city: CitySiloData = getManaliCitySilo(resolvedKey) || MANALI_KASOL_SILO_DATA.bhilai;
   const officialPdfUrl = '/Pdf/Rudraksh_Safar_Manali_Kasol_5999.pdf';
   const contactPhone = '9713057086';
 
@@ -1093,6 +1094,7 @@ const ManaliKasolCitySilo: React.FC<ManaliKasolCitySiloProps> = ({ forcedCityKey
       )}
 
       <FloatingWhatsApp />
+      <ManaliCityLinksSection currentCityKey={city.cityKey} currentStateSlug={city.stateSlug} />
       <Footer />
     </main>
   );

@@ -1,5 +1,10 @@
+import { ALL_INDIA_STATES, StateSiloConfig } from './kumbh/allIndiaCities.ts';
+import { RAW_TOP_95_CITIES } from './kumbh/top100Cities.ts';
+
 export interface CitySiloData {
-  cityKey: 'bhilai' | 'raipur' | 'durg' | 'bilaspur' | 'rajnandgaon';
+  cityKey: string;
+  stateName?: string;
+  stateSlug?: string;
   cityName: string;
   cityTitle: string;
   tagline: string;
@@ -348,3 +353,150 @@ export const MANALI_KASOL_SILO_DATA: Record<string, CitySiloData> = {
     ]
   }
 };
+
+
+function slugifyManaliCity(name: string): string {
+  return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+const top95Lookup = new Map(RAW_TOP_95_CITIES.map(c => [c.nameEn.toLowerCase(), c]));
+
+function buildManaliCitySilo(cityName: string, key: string, state: StateSiloConfig): CitySiloData {
+  const topMeta = top95Lookup.get(cityName.toLowerCase());
+  const railStation = topMeta ? topMeta.railStation : `${cityName} / ${state.majorRailHub}`;
+  const airport = topMeta?.airport || state.majorAirport;
+  const dist = topMeta ? topMeta.distanceKm : state.approxDistanceKm;
+
+  return {
+    cityKey: key,
+    cityName,
+    stateName: state.nameEn,
+    stateSlug: state.slug,
+    cityTitle: `Manali × Kasol Strangers Trip from ${cityName}`,
+    tagline: `Connect from ${cityName} (${state.nameEn}) to the Snowy Peaks of Himachal`,
+    slug: `/manali-kasol-strangers-trip/from-${key}`,
+    metaTitle: `Manali × Kasol Strangers Trip from ${cityName} ₹5,999 | Solo & Group Tour`,
+    metaDescription: `Book Manali & Kasol Strangers Group Trip from ${cityName}, ${state.nameEn} for ₹5,999. Come solo, meet your squad! Rail/flight transit from ${cityName} to Delhi, riverside Kasol camp, Solang Valley & bonfire.`,
+    metaKeywords: `Manali Kasol package from ${cityName}, cheapest Manali trip from ${cityName}, Manali Kasol strangers trip ${cityName}, solo trip to Manali from ${cityName}, budget Himachal tour ${cityName} under 6000, Manali group tour ${state.nameEn}, Kasol camp trip from ${cityName}`,
+    geo: {
+      region: 'IN',
+      placename: `${cityName}, ${state.nameEn}`,
+      position: '28.6139;77.2090',
+      icbm: '28.6139, 77.2090'
+    },
+    distanceToDelhi: dist,
+    transitTimeRail: `Overnight / Express Train via ${railStation}`,
+    transitTimeAir: `Direct / Connecting Flight via ${airport} to Delhi (DEL) / Chandigarh (IXC)`,
+    localHubDescription: `Young travellers, college students, and working professionals from ${cityName} (${state.nameEn}) can join our curated ₹5,999 Delhi-to-Manali & Kasol Strangers Group Trip without waiting on friends. Our coordinators help synchronize your train or flight from ${cityName} to Delhi / Chandigarh so you join our Friday evening AC Tempo Traveller squad seamlessly.`,
+    railTransit: {
+      stationName: railStation,
+      trains: [
+        { name: `Superfast / Express from ${cityName}`, number: 'Delhi Route', timing: 'Arrive New Delhi / H. Nizamuddin by Friday 3:00 PM', note: 'Sleeper / 3AC / 2AC berths available' },
+        { name: 'Delhi to Manali Squad Coach', number: 'AC Tempo Traveller', timing: '6:00 PM Friday Departure from Majnu Ka Tila / RK Ashram', note: 'Included in ₹5,999 package' }
+      ],
+      insiderTip: `Plan your train arrival in Delhi or Chandigarh by Friday afternoon so you have ample buffer time before our 6:00 PM Manali squad departure.`
+    },
+    airTransit: {
+      airportName: airport,
+      driveTimeToAirport: `Local access within ${cityName} / ${state.nameEn}`,
+      flightDuration: '1 - 2.5 hrs flight to Delhi (DEL) or Chandigarh (IXC)',
+      airlines: 'IndiGo, Air India, Akasa Air, Air India Express',
+      insiderTip: `Book an early morning or midday flight into Delhi (DEL) or Chandigarh (IXC) on Friday and connect easily via Delhi Metro to our departure hub.`
+    },
+    communityVibe: {
+      title: `${cityName} Solo & Youth Explorers Squad`,
+      audience: [`${cityName} College Students`, 'Young Working Professionals', 'First-time Solo Travellers', `${state.nameEn} Adventure Seekers`],
+      description: `Solo travellers and small friend groups from ${cityName} love joining our vetted strangers batches—making lifelong friends over riverside Kasol bonfires and Solang Valley snow adventures.`
+    },
+    localOfficeSupport: {
+      location: `Rudraksh Safar Pan-India Coordination Desk (Serving ${cityName}, ${state.nameEn})`,
+      supportNote: `Instant WhatsApp trip planning, train/flight sync, and verified booking vouchers for ${cityName} travellers.`,
+      contactNumber: '9713057086'
+    },
+    localFaqs: [
+      {
+        question: `How do solo travellers from ${cityName} join the Manali × Kasol Strangers Trip?`,
+        answer: `Our ₹5,999 package starts from Delhi (Majnu Ka Tila / RK Ashram) every Friday evening. Travellers from ${cityName} (${state.nameEn}) reach Delhi via train (${railStation}) or flight (${airport}), and we coordinate your arrival and squad WhatsApp group.`
+      },
+      {
+        question: `Is the Manali Kasol Strangers Trip safe for solo female travellers from ${cityName}?`,
+        answer: `Yes! Every batch is accompanied by verified trip captains, includes safe riverside camps & hotels, ID-verified co-travellers, and 24/7 coordinator support.`
+      },
+      {
+        question: `What is included in the ₹5,999 Manali × Kasol package?`,
+        answer: `It includes Delhi-Manali-Kasol-Delhi AC Tempo Traveller transport, 3 nights accommodation (Kasol Riverside Camp + Manali Hotel), daily breakfast & dinner, bonfire with music, and guided Solang Valley & Kasol sightseeing.`
+      }
+    ]
+  };
+}
+
+// Build complete map + ordered array across all 28 states + 690 cities
+const generatedMap: Record<string, CitySiloData> = { ...MANALI_KASOL_SILO_DATA };
+// Tag the 5 handcrafted Chhattisgarh cities with stateName & stateSlug
+for (const k of ['bhilai', 'raipur', 'durg', 'bilaspur', 'rajnandgaon']) {
+  if (generatedMap[k]) {
+    generatedMap[k].stateName = 'Chhattisgarh';
+    generatedMap[k].stateSlug = 'chhattisgarh';
+  }
+}
+
+const orderedCities: CitySiloData[] = [];
+const usedKeys = new Set<string>(['bhilai', 'raipur', 'durg', 'bilaspur', 'rajnandgaon']);
+
+// Add handcrafted 5 first or in order? Let's keep all 28 states cleanly ordered and also ensure priority top cities are indexed
+for (const key of ['bhilai', 'raipur', 'durg', 'bilaspur', 'rajnandgaon']) {
+  if (generatedMap[key]) orderedCities.push(generatedMap[key]);
+}
+
+for (const state of ALL_INDIA_STATES) {
+  for (const cityName of state.cities) {
+    const baseKey = slugifyManaliCity(cityName);
+    if (['bhilai', 'raipur', 'durg', 'bilaspur', 'rajnandgaon'].includes(baseKey) && state.slug === 'chhattisgarh') {
+      continue;
+    }
+    let finalKey = baseKey;
+    if (usedKeys.has(finalKey)) {
+      finalKey = `${baseKey}-${state.slug}`;
+    }
+    if (usedKeys.has(finalKey)) continue;
+    usedKeys.add(finalKey);
+
+    const cityObj = buildManaliCitySilo(cityName, finalKey, state);
+    generatedMap[finalKey] = cityObj;
+    orderedCities.push(cityObj);
+  }
+}
+
+// Add Delhi, Chandigarh, Jammu, Srinagar (J&K), Puducherry if not already present
+for (const topMeta of RAW_TOP_95_CITIES) {
+  const k = slugifyManaliCity(topMeta.nameEn);
+  if (!usedKeys.has(k)) {
+    usedKeys.add(k);
+    const pseudoState: StateSiloConfig = {
+      slug: slugifyManaliCity(topMeta.state),
+      nameEn: topMeta.state,
+      nameHi: topMeta.state,
+      region: topMeta.region,
+      majorRailHub: topMeta.railStation,
+      majorAirport: topMeta.airport || 'Delhi (DEL)',
+      approxDistanceKm: topMeta.distanceKm,
+      cities: [topMeta.nameEn]
+    };
+    const cityObj = buildManaliCitySilo(topMeta.nameEn, k, pseudoState);
+    generatedMap[k] = cityObj;
+    orderedCities.push(cityObj);
+  }
+}
+
+export const ALL_MANALI_CITIES_MAP = generatedMap;
+export const ALL_MANALI_CITIES: CitySiloData[] = orderedCities;
+
+export function getManaliCitySilo(cityKey: string): CitySiloData | undefined {
+  return ALL_MANALI_CITIES_MAP[cityKey.toLowerCase()];
+}
+
+export function getManaliCitiesForState(stateSlug: string, stateName: string): CitySiloData[] {
+  return ALL_MANALI_CITIES.filter(
+    c => c.stateSlug === stateSlug || c.stateName?.toLowerCase() === stateName.toLowerCase()
+  );
+}
