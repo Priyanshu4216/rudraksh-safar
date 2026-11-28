@@ -103,7 +103,7 @@ const VisaGuide: React.FC = () => {
                     <span>WhatsApp Visa Desk (+91 {VISA_PHONE_NUMBER})</span>
                   </a>
                   <Link
-                    to="/international-tours"
+                    to="/international-packages"
                     className="bg-transparent border border-white/40 hover:border-white hover:bg-white/10 px-8 py-3.5 rounded-2xl font-bold text-base text-white transition-all flex items-center justify-center gap-2"
                   >
                     <Plane className="w-5 h-5" />

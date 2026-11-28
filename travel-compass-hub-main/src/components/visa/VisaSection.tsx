@@ -454,7 +454,7 @@ export const VisaSection: React.FC = () => {
                 <span>Get Urgent Vietnam Visa</span>
               </a>
               <Link
-                to="/visa/vietnam"
+                to="/international-tours/vietnam"
                 className="w-full sm:w-auto py-3 px-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 font-bold text-xs text-center transition-colors"
               >
                 Full Checklist →

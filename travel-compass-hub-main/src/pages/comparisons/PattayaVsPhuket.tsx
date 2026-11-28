@@ -61,7 +61,7 @@ const PattayaVsPhuket = () => {
                                                 <li className="flex items-center gap-2"><Check className="h-4 w-4 text-green-500" /> You are a solo traveler or bachelor group.</li>
                                             </ul>
                                             <Button asChild className="mt-4 w-full md:w-auto" variant="outline">
-                                                <Link to="/package/thailand">View Pattaya Packages</Link>
+                                                <Link to="/destinations/thailand">View Pattaya Packages</Link>
                                             </Button>
                                         </div>
                                     </div>
@@ -81,7 +81,7 @@ const PattayaVsPhuket = () => {
                                                 <li className="flex items-center gap-2"><Check className="h-4 w-4 text-green-500" /> You want a mix of relaxation and fun.</li>
                                             </ul>
                                             <Button asChild className="mt-4 w-full md:w-auto" variant="outline">
-                                                <Link to="/package/phuket">View Phuket Packages</Link>
+                                                <Link to="/destinations/thailand/phuket">View Phuket Packages</Link>
                                             </Button>
                                         </div>
                                     </div>
@@ -224,7 +224,7 @@ const PattayaVsPhuket = () => {
                         </p>
                         <div className="flex flex-wrap justify-center gap-4">
                             <Button asChild variant="secondary" size="lg">
-                                <Link to="/package/thailand">View All Thailand Packages</Link>
+                                <Link to="/destinations/thailand">View All Thailand Packages</Link>
                             </Button>
                             <Button asChild variant="outline" size="lg" className="bg-transparent text-primary-foreground border-primary-foreground/30 hover:bg-primary-foreground/10">
                                 <a href="https://wa.me/919203650311" target="_blank" rel="noopener noreferrer">Chat with an Expert</a>

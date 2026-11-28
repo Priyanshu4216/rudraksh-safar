@@ -63,7 +63,7 @@ const allServices = [
         icon: Stamp,
         title: 'Passport Agent',
         desc: 'New passport & renewal services',
-        link: '/passport-agent-bhilai',
+        link: '/travel-services/passport-assistance',
         silo: 'booking'
     },
     {

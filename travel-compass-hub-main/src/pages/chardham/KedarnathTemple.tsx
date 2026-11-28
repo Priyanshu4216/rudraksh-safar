@@ -368,12 +368,12 @@ const KedarnathTemple = () => {
                                 <div>
                                     <h2 className="text-3xl font-bold mb-4">Essential Internal Links for Yatra Planning</h2>
                                     <div className="flex flex-wrap gap-4 mt-4">
-                                        <Link to="/chardham/BadrinathTemple" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Badrinath Guide</Link>
-                                        <Link to="/chardham/GangotriTemple" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Gangotri Guide</Link>
-                                        <Link to="/chardham/YamunotriTemple" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Yamunotri Guide</Link>
-                                        <Link to="/chardham/BhilaiToKedarnath" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Bhilai to Kedarnath</Link>
-                                        <Link to="/chardham/CharDhamRegistration" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Yatra Registration</Link>
-                                        <Link to="/chardham/IsCharDhamSafe" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Safety Guidelines</Link>
+                                        <Link to="/chardham/badrinath-temple" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Badrinath Guide</Link>
+                                        <Link to="/chardham-yatra-package" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Gangotri Guide</Link>
+                                        <Link to="/chardham-yatra-package" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Yamunotri Guide</Link>
+                                        <Link to="/bhilai-to-kedarnath-yatra-package-2026" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Bhilai to Kedarnath</Link>
+                                        <Link to="/chardham-yatra-registration-process" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Yatra Registration</Link>
+                                        <Link to="/is-chardham-yatra-safe" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Safety Guidelines</Link>
                                         <Link to="/chardham-yatra-package" className="bg-white border text-orange-600 px-4 py-2 rounded-full hover:bg-orange-50 font-medium tracking-wide">Explore Tour Packages</Link>
                                     </div>
                                 </div>

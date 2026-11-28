@@ -1,5 +1,6 @@
 import type { CityData } from './types.ts';
 import { GENERATED_TOP_95_CITIES } from './top100Cities.ts';
+import { buildAllIndiaCityList } from './allIndiaCities.ts';
 
 export const CHHATTISGARH_CITIES: CityData[] = [
   // ==========================================
@@ -583,7 +584,16 @@ export const CHHATTISGARH_CITIES: CityData[] = [
   }
 ];
 
-export const ALL_KUMBH_CITIES: CityData[] = [...GENERATED_TOP_95_CITIES, ...CHHATTISGARH_CITIES];
+const prioritySlugs = new Set(CHHATTISGARH_CITIES.map(c => c.slug));
+const stateCities = buildAllIndiaCityList(prioritySlugs);
+const stateCitySlugs = new Set([...prioritySlugs, ...stateCities.map(c => c.slug)]);
+const extraTopCities = GENERATED_TOP_95_CITIES.filter(c => !stateCitySlugs.has(c.slug));
+
+export const ALL_KUMBH_CITIES: CityData[] = [
+  ...GENERATED_TOP_95_CITIES,
+  ...CHHATTISGARH_CITIES,
+  ...stateCities.filter(sc => !GENERATED_TOP_95_CITIES.some(t => t.slug === sc.slug))
+];
 
 export const getCityBySlug = (slug: string): CityData | undefined => {
   return ALL_KUMBH_CITIES.find(city => city.slug === slug);

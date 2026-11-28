@@ -155,7 +155,7 @@ const WhyRudrakshSafar = () => {
             <div className="relative pl-8">
               <div className="absolute w-8 h-8 bg-blue-600 rounded-full left-[-18px] top-0 flex items-center justify-center text-white font-bold text-sm shadow ring-4 ring-white">3</div>
               <h3 className="text-xl font-bold text-slate-900 mb-2">Itinerary Draft</h3>
-              <p className="text-slate-600">We design a custom day-wise plan, integrating our <Link to="/guides/ladakh/altitude-sickness-ams-protocol" className="text-blue-600 hover:underline font-medium">strict safety protocols</Link> and ensuring logical travel times.</p>
+              <p className="text-slate-600">We design a custom day-wise plan, integrating our <Link to="/is-ladakh-safe" className="text-blue-600 hover:underline font-medium">strict safety protocols</Link> and ensuring logical travel times.</p>
             </div>
             <div className="relative pl-8">
               <div className="absolute w-8 h-8 bg-blue-600 rounded-full left-[-18px] top-0 flex items-center justify-center text-white font-bold text-sm shadow ring-4 ring-white">4</div>

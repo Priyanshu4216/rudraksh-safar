@@ -162,7 +162,7 @@ const TravelTips = () => {
                   Another devastating error is assuming that a printed itinerary is merely optional. In the digital age, phones die and airport WiFi gateways often require SMS verification that you cannot receive without a working network. Always carry a physical dossier containing your return flights, approved visa documents (check our <Link to="/travel-services/visa-assistance" className="text-primary font-semibold hover:underline">Visa Application Guide</Link>), and hotel confirmations. This physical folder is your ultimate fallback.
                 </p>
                 <p className="text-lg text-slate-700 leading-relaxed">
-                  Finally, never underestimate weather disparities. If you are flying to <Link to="/international-tours/europe" className="text-primary font-semibold hover:underline">Europe</Link> in November, the sudden temperature shock compared to Indian climates can be brutal. Layered clothing is essential.
+                  Finally, never underestimate weather disparities. If you are flying to <Link to="/international-packages" className="text-primary font-semibold hover:underline">Europe</Link> in November, the sudden temperature shock compared to Indian climates can be brutal. Layered clothing is essential.
                 </p>
               </div>
             </div>
@@ -233,7 +233,7 @@ const TravelTips = () => {
                   Regarding safety, pickpocketing is a genuine threat in heavily touristed European squares and crowded Asian markets. Invest in a discrete anti-theft money belt worn under your clothing to safeguard your passport and emergency credit cards. Keep digital scans of your passport securely backed up on Google Drive or iCloud so that, in the event of theft, you can rapidly expedite an emergency certificate from the <Link to="/travel-safety" className="text-purple-600 font-semibold hover:underline">Indian Embassy</Link>.
                 </p>
                 <p className="text-lg text-slate-700 leading-relaxed">
-                  If engaging in high-risk activities like scuba diving in the <Link to="/international-tours/maldives" className="text-purple-600 font-semibold hover:underline">Maldives</Link> or snow sports anywhere, ensure your medical coverage is bulletproof. Review our <Link to="/travel-health" className="text-purple-600 font-semibold hover:underline">Travel Health & Insurance Guide</Link> to understand evacuation policies and pre-existing condition clauses.
+                  If engaging in high-risk activities like scuba diving in the <Link to="/international-packages" className="text-purple-600 font-semibold hover:underline">Maldives</Link> or snow sports anywhere, ensure your medical coverage is bulletproof. Review our <Link to="/travel-health" className="text-purple-600 font-semibold hover:underline">Travel Health & Insurance Guide</Link> to understand evacuation policies and pre-existing condition clauses.
                 </p>
               </div>
             </div>
@@ -290,7 +290,7 @@ const TravelTips = () => {
                   <a href="https://wa.me/919203650311" className="bg-white text-slate-900 hover:bg-slate-100 px-8 py-4 rounded-full font-bold text-lg transition-transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl">
                     <Phone className="w-5 h-5" /> Free Trip Consultation
                   </a>
-                  <Link to="/international-tours" className="bg-transparent border-2 border-white/50 hover:border-white hover:bg-white/10 px-8 py-4 rounded-full font-bold text-lg text-white transition-all flex items-center justify-center gap-2">
+                  <Link to="/international-packages" className="bg-transparent border-2 border-white/50 hover:border-white hover:bg-white/10 px-8 py-4 rounded-full font-bold text-lg text-white transition-all flex items-center justify-center gap-2">
                     <Globe className="w-5 h-5" /> Explore Tour Packages
                   </Link>
                 </div>

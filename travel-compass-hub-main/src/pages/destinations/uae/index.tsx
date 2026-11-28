@@ -61,78 +61,78 @@ const UAEHub = () => {
             name: 'Dubai',
             tagline: 'Luxury, Skyscrapers & Shopping',
             desc: 'The glittering jewel of the UAE. Experience world-record skyscrapers, unparalleled luxury shopping malls, and electrifying nightlife in a city that redefines modern engineering.',
-            link: '/destinations/uae/dubai'
+            link: '/destinations/uae'
         },
         {
             id: 'abu-dhabi',
             name: 'Abu Dhabi',
             tagline: 'Culture, Heritage & Theme Parks',
             desc: 'The stately capital offering a serene mix of majestic Islamic architecture, world-class art museums, and high-octane theme parks like Ferrari World.',
-            link: '/destinations/uae/abu-dhabi'
+            link: '/destinations/uae'
         },
         {
             id: 'sharjah',
             name: 'Sharjah',
             tagline: 'Art, History & Tradition',
             desc: 'The cultural capital of the Arab world, boasting beautifully preserved heritage areas, exquisite museums, and family-friendly waterfronts.',
-            link: '/destinations/uae/sharjah'
+            link: '/destinations/uae'
         },
         {
             id: 'ras-al-khaimah',
             name: 'Ras Al Khaimah',
             tagline: 'Nature & Adventure',
             desc: 'Escape to the rugged Hajar Mountains for adrenaline-pumping ziplines, or relax on pristine beaches away from the city bustle.',
-            link: '/destinations/uae/ras-al-khaimah'
+            link: '/destinations/uae'
         },
         {
             id: 'fujairah',
             name: 'Fujairah',
             tagline: 'Mountains & Marine Life',
             desc: 'The only emirate on the Gulf of Oman. Famous for its historic fort, diving spots around Snoopy Island, and dramatic mountainous terrain.',
-            link: '/destinations/uae/fujairah'
+            link: '/destinations/uae'
         },
         {
             id: 'ajman',
             name: 'Ajman',
             tagline: 'Serene Beaches & Heritage',
             desc: 'The smallest emirate provides a laid-back retreat with uncrowded white sand beaches and a fascinating historical museum housed in an 18th-century fort.',
-            link: '/destinations/uae/ajman'
+            link: '/destinations/uae'
         },
         {
             id: 'umm-al-quwain',
             name: 'Umm Al Quwain',
             tagline: 'Tranquility & Mangroves',
             desc: 'A throwback to the UAE\'s fishing past. Enjoy tranquil mangrove lagoons, abandoned planes, and the popular Dreamland Aqua Park.',
-            link: '/destinations/uae/umm-al-quwain'
+            link: '/destinations/uae'
         }
     ];
 
     const cityAttractions: Record<string, { name: string; image: string; link: string; category: string; quickInfo: string[]; microDesc: string }[]> = {
         dubai: [
-            { name: "Burj Khalifa", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/800px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg", link: "/destinations/uae/dubai/burj-khalifa", category: "Iconic • Luxury", quickInfo: ["2-3 Hours", "Must Visit"], microDesc: "Ascend the world's tallest building and witness breathtaking panoramic views from the soaring observation decks." },
-            { name: "Desert Safari", image: "https://images.unsplash.com/photo-1542317822-2615591eb3d8?q=80&w=2670&auto=format&fit=crop", link: "/destinations/uae/dubai/desert-safari", category: "Adventure • Nature", quickInfo: ["Half Day", "Evening Tour"], microDesc: "Experience thrilling dune bashing, camel rides, and a traditional Bedouin camp dinner under the starlit sky." },
-            { name: "Palm Jumeirah", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg/800px-Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg", link: "/destinations/uae/dubai/palm-jumeirah", category: "Luxury • Sightseeing", quickInfo: ["Half Day", "Iconic Island"], microDesc: "Explore this engineering marvel. A man-made island shaped like a palm tree featuring ultra-luxury resorts and dining." },
-            { name: "Dubai Miracle Garden", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Miracle_Garden_1.jpg/800px-Miracle_Garden_1.jpg", link: "/destinations/uae/dubai/miracle-garden", category: "Nature • Family", quickInfo: ["Half Day", "Winter Only"], microDesc: "Wander through the world's largest natural flower garden featuring incredible floral sculptures and vibrant arches." },
-            { name: "Marina Dhow Cruise", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dubai_Marina_Skyline.jpg/800px-Dubai_Marina_Skyline.jpg", link: "/destinations/uae/dubai/marina-dhow-cruise", category: "Romance • Dining", quickInfo: ["Evening", "Dinner Cruise"], microDesc: "Sail through the futuristic Dubai Marina on a traditional wooden dhow while enjoying a lavish buffet dinner." },
-            { name: "Aquaventure Waterpark", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Atlantis_The_Palm_Dubai.jpg/800px-Atlantis_The_Palm_Dubai.jpg", link: "/destinations/uae/dubai/aquaventure", category: "Adventure • Family", quickInfo: ["Full Day", "Top Rated"], microDesc: "Plunge down record-breaking water slides and dive into shark-filled lagoons at Atlantis The Palm." }
+            { name: "Burj Khalifa", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/800px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg", link: "/destinations/uae", category: "Iconic • Luxury", quickInfo: ["2-3 Hours", "Must Visit"], microDesc: "Ascend the world's tallest building and witness breathtaking panoramic views from the soaring observation decks." },
+            { name: "Desert Safari", image: "https://images.unsplash.com/photo-1542317822-2615591eb3d8?q=80&w=2670&auto=format&fit=crop", link: "/destinations/uae", category: "Adventure • Nature", quickInfo: ["Half Day", "Evening Tour"], microDesc: "Experience thrilling dune bashing, camel rides, and a traditional Bedouin camp dinner under the starlit sky." },
+            { name: "Palm Jumeirah", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg/800px-Artificial_Archipelagos%2C_Dubai%2C_United_Arab_Emirates_ISS022-E-024940_lrg_%28cropped%29.jpg", link: "/destinations/uae", category: "Luxury • Sightseeing", quickInfo: ["Half Day", "Iconic Island"], microDesc: "Explore this engineering marvel. A man-made island shaped like a palm tree featuring ultra-luxury resorts and dining." },
+            { name: "Dubai Miracle Garden", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Miracle_Garden_1.jpg/800px-Miracle_Garden_1.jpg", link: "/destinations/uae", category: "Nature • Family", quickInfo: ["Half Day", "Winter Only"], microDesc: "Wander through the world's largest natural flower garden featuring incredible floral sculptures and vibrant arches." },
+            { name: "Marina Dhow Cruise", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Dubai_Marina_Skyline.jpg/800px-Dubai_Marina_Skyline.jpg", link: "/destinations/uae", category: "Romance • Dining", quickInfo: ["Evening", "Dinner Cruise"], microDesc: "Sail through the futuristic Dubai Marina on a traditional wooden dhow while enjoying a lavish buffet dinner." },
+            { name: "Aquaventure Waterpark", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Atlantis_The_Palm_Dubai.jpg/800px-Atlantis_The_Palm_Dubai.jpg", link: "/destinations/uae", category: "Adventure • Family", quickInfo: ["Full Day", "Top Rated"], microDesc: "Plunge down record-breaking water slides and dive into shark-filled lagoons at Atlantis The Palm." }
         ],
         'abu-dhabi': [
-            { name: "Sheikh Zayed Grand Mosque", image: "https://upload.wikimedia.org/wikipedia/en/thumb/7/7d/Sheikh_Zayed_Mosque_view.jpg/800px-Sheikh_Zayed_Mosque_view.jpg", link: "/destinations/uae/abu-dhabi/grand-mosque", category: "Cultural • Iconic", quickInfo: ["2-3 Hours", "Must Visit"], microDesc: "Marvel at one of the world's largest mosques, an architectural masterpiece of white marble and intricate floral designs." },
-            { name: "Ferrari World", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Ferrari_World_Abu_Dhabi.jpg/800px-Ferrari_World_Abu_Dhabi.jpg", link: "/destinations/uae/abu-dhabi/ferrari-world", category: "Adventure • Family", quickInfo: ["Full Day", "Theme Park"], microDesc: "Feel the rush on Formula Rossa, the world's fastest rollercoaster, in this massive indoor Ferrari-themed amusement park." },
-            { name: "Louvre Abu Dhabi", image: "https://upload.wikimedia.org/wikipedia/en/thumb/5/55/LouvreAD_exterior.jpg/800px-LouvreAD_exterior.jpg", link: "/destinations/uae/abu-dhabi/louvre", category: "Art • Culture", quickInfo: ["Half Day", "Museum"], microDesc: "Discover universal artistry under a spectacular domed ceiling that creates a mesmerizing 'rain of light'." },
-            { name: "Yas Island", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Yas_Marina_Circuit_%2B_Ferrari_World_-Abu_Dhabi.jpg/800px-Yas_Marina_Circuit_%2B_Ferrari_World_-Abu_Dhabi.jpg", link: "/destinations/uae/abu-dhabi/yas-island", category: "Entertainment", quickInfo: ["Full Day", "Leisure Hub"], microDesc: "The ultimate entertainment destination featuring Yas Waterworld, Warner Bros. World, and the F1 Marina Circuit." }
+            { name: "Sheikh Zayed Grand Mosque", image: "https://upload.wikimedia.org/wikipedia/en/thumb/7/7d/Sheikh_Zayed_Mosque_view.jpg/800px-Sheikh_Zayed_Mosque_view.jpg", link: "/destinations/uae", category: "Cultural • Iconic", quickInfo: ["2-3 Hours", "Must Visit"], microDesc: "Marvel at one of the world's largest mosques, an architectural masterpiece of white marble and intricate floral designs." },
+            { name: "Ferrari World", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Ferrari_World_Abu_Dhabi.jpg/800px-Ferrari_World_Abu_Dhabi.jpg", link: "/destinations/uae", category: "Adventure • Family", quickInfo: ["Full Day", "Theme Park"], microDesc: "Feel the rush on Formula Rossa, the world's fastest rollercoaster, in this massive indoor Ferrari-themed amusement park." },
+            { name: "Louvre Abu Dhabi", image: "https://upload.wikimedia.org/wikipedia/en/thumb/5/55/LouvreAD_exterior.jpg/800px-LouvreAD_exterior.jpg", link: "/destinations/uae", category: "Art • Culture", quickInfo: ["Half Day", "Museum"], microDesc: "Discover universal artistry under a spectacular domed ceiling that creates a mesmerizing 'rain of light'." },
+            { name: "Yas Island", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Yas_Marina_Circuit_%2B_Ferrari_World_-Abu_Dhabi.jpg/800px-Yas_Marina_Circuit_%2B_Ferrari_World_-Abu_Dhabi.jpg", link: "/destinations/uae", category: "Entertainment", quickInfo: ["Full Day", "Leisure Hub"], microDesc: "The ultimate entertainment destination featuring Yas Waterworld, Warner Bros. World, and the F1 Marina Circuit." }
         ],
         sharjah: [
-            { name: "Sharjah Museum of Islamic Civilization", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_%2822025908913%29.jpg/800px-Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_%2822025908913%29.jpg", link: "/destinations/uae/sharjah/islamic-museum", category: "Culture • History", quickInfo: ["2 Hours", "Educational"], microDesc: "Explore thousands of rare Islamic artifacts, manuscripts, and scientific instruments spanning centuries." },
-            { name: "Al Noor Mosque", image: "https://upload.wikimedia.org/wikipedia/en/thumb/5/58/Sharjah_Mosque_at_the_dusk.jpg/800px-Sharjah_Mosque_at_the_dusk.jpg", link: "/destinations/uae/sharjah/al-noor-mosque", category: "Architecture", quickInfo: ["1 Hour", "Scenic"], microDesc: "Admire stunning Ottoman-style architecture gracefully set by the picturesque Khalid Lagoon." }
+            { name: "Sharjah Museum of Islamic Civilization", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_%2822025908913%29.jpg/800px-Sharjah_Museum_of_Islamic_Civilisation_north-west_facade_%2822025908913%29.jpg", link: "/destinations/uae", category: "Culture • History", quickInfo: ["2 Hours", "Educational"], microDesc: "Explore thousands of rare Islamic artifacts, manuscripts, and scientific instruments spanning centuries." },
+            { name: "Al Noor Mosque", image: "https://upload.wikimedia.org/wikipedia/en/thumb/5/58/Sharjah_Mosque_at_the_dusk.jpg/800px-Sharjah_Mosque_at_the_dusk.jpg", link: "/destinations/uae", category: "Architecture", quickInfo: ["1 Hour", "Scenic"], microDesc: "Admire stunning Ottoman-style architecture gracefully set by the picturesque Khalid Lagoon." }
         ],
         'ras-al-khaimah': [
-            { name: "Jebel Jais", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/View_from_Jebel_Jais_-_panoramio.jpg/800px-View_from_Jebel_Jais_-_panoramio.jpg", link: "/destinations/uae/ras-al-khaimah/jebel-jais", category: "Nature • Scenery", quickInfo: ["Half Day", "Highest Peak"], microDesc: "Drive up the UAE's highest mountain for stunning panoramic vistas of the rugged Hajar mountain range." },
-            { name: "Jais Flight Zipline", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Jebel_Jais_Mountains.jpg/800px-Jebel_Jais_Mountains.jpg", link: "/destinations/uae/ras-al-khaimah/jais-flight", category: "Adventure • Extreme", quickInfo: ["2 Hours", "Adrenaline"], microDesc: "Soar through the mountains on the world's longest zipline, reaching exhilarating speeds of up to 150 km/h." }
+            { name: "Jebel Jais", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/View_from_Jebel_Jais_-_panoramio.jpg/800px-View_from_Jebel_Jais_-_panoramio.jpg", link: "/destinations/uae", category: "Nature • Scenery", quickInfo: ["Half Day", "Highest Peak"], microDesc: "Drive up the UAE's highest mountain for stunning panoramic vistas of the rugged Hajar mountain range." },
+            { name: "Jais Flight Zipline", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Jebel_Jais_Mountains.jpg/800px-Jebel_Jais_Mountains.jpg", link: "/destinations/uae", category: "Adventure • Extreme", quickInfo: ["2 Hours", "Adrenaline"], microDesc: "Soar through the mountains on the world's longest zipline, reaching exhilarating speeds of up to 150 km/h." }
         ],
         fujairah: [
-            { name: "Fujairah Fort", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg/800px-Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg", link: "/destinations/uae/fujairah/fujairah-fort", category: "History • Heritage", quickInfo: ["1 Hour", "Historical"], microDesc: "Step back in time at the UAE's oldest fort, a striking mud-brick structure with a rich defensive history." },
-            { name: "Snoopy Island", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Snoopy_Island%2C_Al_Aqaa_-_Fujairah.jpg/800px-Snoopy_Island%2C_Al_Aqaa_-_Fujairah.jpg", link: "/destinations/uae/fujairah/snoopy-island", category: "Nature • Diving", quickInfo: ["Half Day", "Snorkeling"], microDesc: "Dive into incredibly clear waters teeming with colorful turtles, reef sharks, and vibrant coral gardens." }
+            { name: "Fujairah Fort", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg/800px-Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg", link: "/destinations/uae", category: "History • Heritage", quickInfo: ["1 Hour", "Historical"], microDesc: "Step back in time at the UAE's oldest fort, a striking mud-brick structure with a rich defensive history." },
+            { name: "Snoopy Island", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Snoopy_Island%2C_Al_Aqaa_-_Fujairah.jpg/800px-Snoopy_Island%2C_Al_Aqaa_-_Fujairah.jpg", link: "/destinations/uae", category: "Nature • Diving", quickInfo: ["Half Day", "Snorkeling"], microDesc: "Dive into incredibly clear waters teeming with colorful turtles, reef sharks, and vibrant coral gardens." }
         ]
     };
 

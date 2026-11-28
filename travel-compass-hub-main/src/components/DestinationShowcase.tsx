@@ -29,9 +29,9 @@ const destinations = {
         { name: "Azerbaijan", image: "https://images.unsplash.com/photo-1628105574888-9d8213612d7c?q=80&w=2670&auto=format&fit=crop", days: "5 Days", price: "Starting ₹42,000", rating: 4.5, link: "/international-packages" },
     ],
     "Domestic Gems": [
-        { name: "Kashmir", image: "https://images.unsplash.com/photo-1566837945700-30057527ade0?q=80&w=2670&auto=format&fit=crop", days: "5-7 Days", price: `Starting ${formatPrice(getPrice('kashmir')?.basePrice || 9999)}`, rating: 4.9, link: "/package/kashmir" },
+        { name: "Kashmir", image: "https://images.unsplash.com/photo-1566837945700-30057527ade0?q=80&w=2670&auto=format&fit=crop", days: "5-7 Days", price: `Starting ${formatPrice(getPrice('kashmir')?.basePrice || 9999)}`, rating: 4.9, link: "/domestic-tours/kashmir" },
         { name: "Kerala", image: "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?q=80&w=2669&auto=format&fit=crop", days: "6 Days", price: "Starting ₹22,000", rating: 4.8, link: "/package/munnar" },
-        { name: "Goa", image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=2574&auto=format&fit=crop", days: "4 Days", price: `Starting ${formatPrice(getPrice('goa')?.basePrice || 9999)}`, rating: 4.7, link: "/domestic-tours/goa-from-bhilai" },
+        { name: "Goa", image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=2574&auto=format&fit=crop", days: "4 Days", price: `Starting ${formatPrice(getPrice('goa')?.basePrice || 9999)}`, rating: 4.7, link: "/domestic-tours/goa" },
         { name: "Andaman", image: "https://images.unsplash.com/photo-1589330273594-fade1ee91647?q=80&w=2670&auto=format&fit=crop", days: "6 Days", price: "Starting ₹35,000", rating: 4.8, link: "/package/andaman" },
     ]
 };

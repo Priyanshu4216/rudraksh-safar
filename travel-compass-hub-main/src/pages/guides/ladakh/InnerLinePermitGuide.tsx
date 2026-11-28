@@ -463,9 +463,9 @@ const InnerLinePermitGuide = () => {
                     <div className="flex flex-wrap justify-center gap-4 text-sm font-medium">
                         <Link to="/domestic-tours/ladakh" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">Ladakh Destination Hub</Link>
                         <Link to="/domestic/ladakh/family-tour-packages" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">Family Packages</Link>
-                        <Link to="/guides/ladakh/altitude-sickness-ams-protocol" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">AMS Protocol Guide</Link>
-                        <Link to="/guides/ladakh/mobile-network-internet-connectivity" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">Mobile Network Guide</Link>
-                        <Link to="/guides/ladakh/ladakh-vs-spiti" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">Ladakh vs Spiti</Link>
+                        <Link to="/is-ladakh-safe" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">AMS Protocol Guide</Link>
+                        <Link to="/is-ladakh-safe" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">Mobile Network Guide</Link>
+                        <Link to="/spiti-valley-tour-package" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">Ladakh vs Spiti</Link>
                         <Link to="/about/why-rudraksh-safar" className="bg-slate-800 text-blue-300 px-5 py-3 rounded-xl border border-slate-700 hover:bg-slate-700 transition">Why Rudraksh Safar</Link>
                     </div>
                 </section>

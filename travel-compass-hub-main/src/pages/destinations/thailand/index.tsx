@@ -356,12 +356,12 @@ const ThailandHub = () => {
                             Explore our Thailand tour packages for a hassle-free trip. We offer special packages configured with the best Indian food arrangements and premium stays. Connect with our local travel agents in <Link to="/travel-agent-bhilai" className="text-primary hover:underline">Bhilai</Link>, <Link to="/travel-agent-raipur" className="text-primary hover:underline">Raipur</Link>, and <Link to="/travel-agent-durg" className="text-primary hover:underline">Durg</Link> to customize your perfect Thai getaway.
                         </p>
                         <div className="flex flex-col sm:flex-row justify-center gap-4">
-                            <Link to="/package/thailand">
+                            <Link to="/destinations/thailand">
                                 <Button size="lg" className="w-full sm:w-auto font-bold rounded-full text-base px-8 h-12">
                                     Pattaya & Bangkok Packages
                                 </Button>
                             </Link>
-                            <Link to="/package/phuket">
+                            <Link to="/destinations/thailand/phuket">
                                 <Button size="lg" variant="outline" className="w-full sm:w-auto font-bold rounded-full text-base px-8 h-12 bg-background">
                                     Phuket Island Packages
                                 </Button>
@@ -373,7 +373,7 @@ const ThailandHub = () => {
                             <span className="hidden sm:inline">•</span>
                             <span>Visa Assistance Available</span>
                             <span className="hidden sm:inline">•</span>
-                            <Link to="/international-tours/thailand-from-raipur" className="text-primary hover:underline font-semibold">Departures from Raipur</Link>
+                            <Link to="/international-tours/thailand" className="text-primary hover:underline font-semibold">Departures from Raipur</Link>
                         </div>
                     </div>
                 </div>

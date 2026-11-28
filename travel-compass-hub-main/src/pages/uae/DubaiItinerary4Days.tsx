@@ -151,7 +151,7 @@ const DubaiItinerary4Days = () => {
                                 icon: <Sun className="w-4 h-4" />,
                                 title: "Dubai Frame",
                                 desc: "Start the day at the 'World's Largest Picture Frame'. Walk on the glass 150m above the ground seeing Old vs New Dubai.",
-                                link: "/uae/dubai-frame",
+                                link: "/dubai/dubai-frame",
                                 tip: "Great spot for morning selfies before the heat kicks in."
                             },
                             {
@@ -165,7 +165,7 @@ const DubaiItinerary4Days = () => {
                                 icon: <Camera className="w-4 h-4" />,
                                 title: "Burj Khalifa (At the Top)",
                                 desc: "Entry to Level 124+125. Time this for sunset to see day turn to night from the world's highest deck.",
-                                link: "/uae/burj-khalifa",
+                                link: "/international-tours/dubai",
                                 tip: "Book the 16:30 slot at least 1 week in advance. It sells out fast."
                             },
                             {
@@ -190,7 +190,7 @@ const DubaiItinerary4Days = () => {
                                 icon: <Coffee className="w-4 h-4" />,
                                 title: "Museum of the Future",
                                 desc: "Visit the most beautiful building on earth. Explore life in 2071.",
-                                link: "/uae/museum-of-the-future",
+                                link: "/dubai/museum-of-the-future",
                                 tip: "Must book 3-4 weeks in advance. No tickets at the gate."
                             },
                             {
@@ -198,7 +198,7 @@ const DubaiItinerary4Days = () => {
                                 icon: <Sun className="w-4 h-4" />,
                                 title: "Premium Desert Safari",
                                 desc: "Pickup from hotel in 4x4 Land Cruiser. Dune Bashing, Camel Ride, Sunset Photography, and BBQ Dinner with Belly Dance.",
-                                link: "/uae/desert-safari",
+                                link: "/dubai/desert-safari",
                                 tip: "Wear sandals (flip flops). Shoes get filled with sand instantly."
                             }
                         ]}

@@ -236,7 +236,7 @@ const KrabiCity = () => {
                             Our expertly crafted packages include smooth flight connections, premium stays, Indian meals, and seamless local transport.
                         </p>
                         <div className="flex flex-col sm:flex-row justify-center gap-4">
-                            <Link to="/package/phuket">
+                            <Link to="/destinations/thailand/phuket">
                                 <Button size="lg" className="w-full sm:w-auto font-bold rounded-full text-base px-8 h-12 shadow-lg shadow-primary/30">
                                     View Available Packages
                                 </Button>

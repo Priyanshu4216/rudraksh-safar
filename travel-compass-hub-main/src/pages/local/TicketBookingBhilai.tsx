@@ -255,7 +255,7 @@ const TicketBookingBhilai = () => {
                             </Link>
 
                             {/* Passport Services (Added for Completeness) */}
-                            <Link to="/passport-agent-bhilai" className="group">
+                            <Link to="/travel-services/passport-assistance" className="group">
                                 <Card className="hover:shadow-lg transition-all border-indigo-100 dark:border-indigo-900 cursor-pointer h-full">
                                     <CardHeader className="text-center pb-2">
                                         <div className="w-14 h-14 bg-indigo-100 dark:bg-indigo-900/30 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-indigo-200 transition-colors">
@@ -413,7 +413,7 @@ const TicketBookingBhilai = () => {
                                 },
                                 {
                                     q: "Is passport help available at booking office?",
-                                    a: "Yes, along with tickets, we can guide you on <a href='/passport-agent-bhilai' class='text-blue-600 underline'>passport application and documentation</a> for your international trips."
+                                    a: "Yes, along with tickets, we can guide you on <a href='/travel-services/passport-assistance' class='text-blue-600 underline'>passport application and documentation</a> for your international trips."
                                 }
                             ].map((item, index) => (
                                 <div key={index} itemScope itemType="https://schema.org/Question" className="bg-background border rounded-lg overflow-hidden">

@@ -12,10 +12,10 @@ import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, Tabl
 
 const MountainHolidayPackages = () => {
     const destinations = [
-        { name: "Kashmir", tag: "Heaven on Earth", title: "Srinagar, Gulmarg & Pahalgam", desc: "Stay in houseboats on Dal Lake, ski in Gulmarg, and explore the valleys of Pahalgam.", link: "/package/kashmir" },
-        { name: "Manali", tag: "Himachal's Heart", title: "Manali, Solang & Rohtang", desc: "Adventure sports in Solang, snow at Rohtang Pass, and cafe hopping in Old Manali.", link: "/package/manali" },
+        { name: "Kashmir", tag: "Heaven on Earth", title: "Srinagar, Gulmarg & Pahalgam", desc: "Stay in houseboats on Dal Lake, ski in Gulmarg, and explore the valleys of Pahalgam.", link: "/domestic-tours/kashmir" },
+        { name: "Manali", tag: "Himachal's Heart", title: "Manali, Solang & Rohtang", desc: "Adventure sports in Solang, snow at Rohtang Pass, and cafe hopping in Old Manali.", link: "/domestic-tours/manali" },
         { name: "Leh Ladakh", tag: "High Altitude Adventure", title: "Leh, Nubra, Pangong", desc: "Ride through high passes like Khardung La and camp by the changing colors of Pangong Lake.", link: "/package/ladakh" },
-        { name: "Shimla", tag: "Queen of Hills", title: "Shimla, Kufri & Narkanda", desc: "Colonial charm, Mall Road strolls, and panoramic views from the Ridge.", link: "/package/shimla-manali" },
+        { name: "Shimla", tag: "Queen of Hills", title: "Shimla, Kufri & Narkanda", desc: "Colonial charm, Mall Road strolls, and panoramic views from the Ridge.", link: "/domestic-tours/manali" },
         { name: "Sikkim", tag: "North East Gem", title: "Gangtok, Nathula & Pelling", desc: "Monasteries, high-altitude lakes like Tsomgo, and views of Kanchenjunga.", link: "/package/gangtok-darjeeling" },
         { name: "Uttarakhand", tag: "Nature & Devotion", title: "Nainital & Mussoorie", desc: "Boating in Naini Lake and witnessing the Kempty Falls in Mussoorie.", link: "/package/haridwar-rishikesh" },
     ];

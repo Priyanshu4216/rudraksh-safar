@@ -545,7 +545,7 @@ export const BLOG_POSTS: BlogPost[] = [
             
             <div className="bg-green-50 border-l-4 border-green-500 p-4 my-6">
                 <p className="font-bold text-green-800">💡 Pro Tip:</p>
-                <p className="text-green-700">If you book a <a href="/package/dubai" className="underline font-bold">Dubai Tour Package</a> with us, the connecting flight from Raipur is often cheaper than booking separately.</p>
+                <p className="text-green-700">If you book a <a href="/international-tours/dubai" className="underline font-bold">Dubai Tour Package</a> with us, the connecting flight from Raipur is often cheaper than booking separately.</p>
             </div>
         `,
         relatedServices: [
@@ -703,7 +703,7 @@ export const BLOG_POSTS: BlogPost[] = [
             </ol>
         `,
         relatedServices: [
-            { name: 'Passport Assistance', path: '/passport-agent-bhilai' },
+            { name: 'Passport Assistance', path: '/travel-services/passport-assistance' },
             { name: 'Visa Services', path: '/visa-agent-bhilai' },
         ],
         faqs: [
@@ -849,9 +849,9 @@ export const BLOG_POSTS: BlogPost[] = [
             </ul>
         `,
         relatedServices: [
-            { name: 'Kashmir Packages', path: '/package/kashmir' },
+            { name: 'Kashmir Packages', path: '/domestic-tours/kashmir' },
             { name: 'Kerala Packages', path: '/package/kerala' },
-            { name: 'Goa Packages', path: '/package/goa' }
+            { name: 'Goa Packages', path: '/domestic-tours/goa' }
         ],
         faqs: [
             {

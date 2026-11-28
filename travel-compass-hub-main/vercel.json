@@ -105,7 +105,7 @@
     },
     {
       "source": "/kashmir-tour-package-from-bhilai",
-      "destination": "/domestic-tours/kashmir-from-bhilai",
+      "destination": "/domestic-tours/kashmir",
       "permanent": true
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "source": "/manali-tour-package-from-bhilai",
-      "destination": "/domestic-tours/manali-from-bhilai",
+      "destination": "/domestic-tours/manali",
       "permanent": true
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "source": "/kerala-tour-package-from-bhilai",
-      "destination": "/domestic-tours/kerala-from-bhilai",
+      "destination": "/domestic-tours/kerala",
       "permanent": true
     },
     {
@@ -135,7 +135,7 @@
     },
     {
       "source": "/andaman-tour-package-from-bhilai",
-      "destination": "/domestic-tours/andaman-from-bhilai",
+      "destination": "/domestic-tours/andaman",
       "permanent": true
     },
     {
@@ -145,22 +145,22 @@
     },
     {
       "source": "/goa-tour-package-from-bhilai",
-      "destination": "/domestic-tours/goa-from-bhilai",
+      "destination": "/domestic-tours/goa",
       "permanent": true
     },
     {
       "source": "/goa-package-from-raipur",
-      "destination": "/domestic-tours/goa-from-raipur",
+      "destination": "/domestic-tours/goa",
       "permanent": true
     },
     {
       "source": "/goa-package-from-durg",
-      "destination": "/domestic-tours/goa-from-durg",
+      "destination": "/domestic-tours/goa",
       "permanent": true
     },
     {
       "source": "/goa-trip-from-supela",
-      "destination": "/domestic-tours/goa-trip-from-supela",
+      "destination": "/domestic-tours/goa",
       "permanent": true
     },
     {
@@ -195,12 +195,12 @@
     },
     {
       "source": "/dubai-tour-package-from-raipur",
-      "destination": "/international-tours/dubai-from-raipur",
+      "destination": "/international-tours/dubai",
       "permanent": true
     },
     {
       "source": "/dubai-tour-package-from-bhilai",
-      "destination": "/international-tours/dubai-from-bhilai",
+      "destination": "/international-tours/dubai",
       "permanent": true
     },
     {
@@ -210,17 +210,17 @@
     },
     {
       "source": "/thailand-tour-packages-from-raipur",
-      "destination": "/international-tours/thailand-from-raipur",
+      "destination": "/international-tours/thailand",
       "permanent": true
     },
     {
       "source": "/thailand-tour-package-from-raipur",
-      "destination": "/international-tours/thailand-from-raipur",
+      "destination": "/international-tours/thailand",
       "permanent": true
     },
     {
       "source": "/thailand-tour-package-from-bhilai",
-      "destination": "/international-tours/thailand-from-bhilai",
+      "destination": "/international-tours/thailand",
       "permanent": true
     },
     {
@@ -230,7 +230,7 @@
     },
     {
       "source": "/singapore-tour-package-from-bhilai",
-      "destination": "/international-tours/singapore-from-bhilai",
+      "destination": "/international-tours/singapore",
       "permanent": true
     },
     {
@@ -240,12 +240,12 @@
     },
     {
       "source": "/bali-tour-package-from-raipur",
-      "destination": "/international-tours/bali-from-raipur",
+      "destination": "/international-tours/bali",
       "permanent": true
     },
     {
       "source": "/bali-tour-package-from-bhilai",
-      "destination": "/international-tours/bali-from-bhilai",
+      "destination": "/international-tours/bali",
       "permanent": true
     },
     {
@@ -255,12 +255,12 @@
     },
     {
       "source": "/sri-lanka-tour-package-from-bhilai",
-      "destination": "/international-tours/srilanka-from-bhilai",
+      "destination": "/international-tours/srilanka",
       "permanent": true
     },
     {
       "source": "/sri-lanka-tour-package-from-raipur",
-      "destination": "/international-tours/srilanka-from-raipur",
+      "destination": "/international-tours/srilanka",
       "permanent": true
     },
     {
@@ -530,7 +530,7 @@
     },
     {
       "source": "/guides/ladakh/ladakh-vs-spiti",
-      "destination": "/destinations/spiti-valley",
+      "destination": "/spiti-valley-tour-package",
       "permanent": true
     },
     {
@@ -550,7 +550,7 @@
     },
     {
       "source": "/tour-packages-from-raipur/spiti-valley",
-      "destination": "/destinations/spiti-valley",
+      "destination": "/spiti-valley-tour-package",
       "permanent": true
     },
     {
@@ -560,7 +560,7 @@
     },
     {
       "source": "/tour-packages-from-raipur/ladakh",
-      "destination": "/domestic-tours/ladakh-from-raipur",
+      "destination": "/domestic-tours/ladakh",
       "permanent": true
     },
     {
@@ -595,7 +595,7 @@
     },
     {
       "source": "/ladakh-tour-packages-from-raipur",
-      "destination": "/domestic-tours/ladakh-from-raipur",
+      "destination": "/domestic-tours/ladakh",
       "permanent": true
     },
     {
@@ -640,7 +640,312 @@
     },
     {
       "source": "/domestic-tours/goa-package-from-durg",
-      "destination": "/domestic-tours/goa-from-durg",
+      "destination": "/domestic-tours/goa",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/spiti-valley",
+      "destination": "/spiti-valley-tour-package",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/manali",
+      "destination": "/domestic-tours/manali",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/gulmarg",
+      "destination": "/domestic-tours/kashmir",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/chitkul",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/kalpa",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/jibhi",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/andaman",
+      "destination": "/domestic-tours/andaman",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/gokarna",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/lakshadweep",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/hanle",
+      "destination": "/domestic-tours/ladakh",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/chadar-trek",
+      "destination": "/domestic-tours/ladakh",
+      "permanent": true
+    },
+    {
+      "source": "/thailand-tour-packages/bangkok",
+      "destination": "/destinations/thailand/bangkok",
+      "permanent": true
+    },
+    {
+      "source": "/thailand-tour-packages/pattaya",
+      "destination": "/international-tours/thailand/pattaya",
+      "permanent": true
+    },
+    {
+      "source": "/thailand-tour-packages/phuket",
+      "destination": "/international-tours/thailand/phuket",
+      "permanent": true
+    },
+    {
+      "source": "/thailand-tour-packages/krabi",
+      "destination": "/international-tours/thailand/krabi",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/uae/dubai-trip-cost",
+      "destination": "/uae/dubai-trip-cost",
+      "permanent": true
+    },
+    {
+      "source": "/dubai-tour-packages-from-raipur",
+      "destination": "/international-tours/dubai",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/kashmir-from-bhilai",
+      "destination": "/domestic-tours/kashmir",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/kashmir-from-bilaspur",
+      "destination": "/bilaspur/kashmir-package",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/manali-from-bhilai",
+      "destination": "/domestic-tours/manali",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/manali-from-bilaspur",
+      "destination": "/bilaspur/manali-package",
+      "permanent": true
+    },
+    {
+      "source": "/manali-kasol-group-trip",
+      "destination": "/manali-kasol-strangers-trip",
+      "permanent": true
+    },
+    {
+      "source": "/packages/manali-kasol-strangers-trip",
+      "destination": "/manali-kasol-strangers-trip",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/kerala-from-bhilai",
+      "destination": "/domestic-tours/kerala",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/kerala-from-bilaspur",
+      "destination": "/bilaspur/kerala-package",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/thailand-from-raipur",
+      "destination": "/international-tours/thailand",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/thailand-from-bhilai",
+      "destination": "/international-tours/thailand",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/thailand-from-bilaspur",
+      "destination": "/bilaspur/thailand-package",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/dubai-from-raipur",
+      "destination": "/international-tours/dubai",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/dubai-from-bhilai",
+      "destination": "/international-tours/dubai",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/dubai-from-bilaspur",
+      "destination": "/bilaspur/dubai-package",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/singapore-from-bhilai",
+      "destination": "/international-tours/singapore",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/singapore-from-bilaspur",
+      "destination": "/bilaspur/singapore-package",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/bali-from-raipur",
+      "destination": "/international-tours/bali",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/bali-from-bhilai",
+      "destination": "/international-tours/bali",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/bali-from-bilaspur",
+      "destination": "/bilaspur/bali-package",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/srilanka-from-raipur",
+      "destination": "/international-tours/srilanka",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/srilanka-from-bhilai",
+      "destination": "/international-tours/srilanka",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/srilanka-from-bilaspur",
+      "destination": "/international-tours/srilanka",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/andaman-from-bhilai",
+      "destination": "/domestic-tours/andaman",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/andaman-from-bilaspur",
+      "destination": "/bilaspur/andaman-package",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/goa-from-bhilai",
+      "destination": "/domestic-tours/goa",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/goa-from-raipur",
+      "destination": "/domestic-tours/goa",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/goa-from-durg",
+      "destination": "/domestic-tours/goa",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/goa-trip-from-supela",
+      "destination": "/domestic-tours/goa",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/ladakh-from-raipur",
+      "destination": "/domestic-tours/ladakh",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/ladakh-from-bhilai",
+      "destination": "/domestic-tours/ladakh",
+      "permanent": true
+    },
+    {
+      "source": "/nepal-tour-package-from-bhilai",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/passport-agent-bhilai",
+      "destination": "/travel-services/passport-assistance",
+      "permanent": true
+    },
+    {
+      "source": "/dubai-tour-packages-from-bhilai",
+      "destination": "/international-tours/dubai",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/goa-from-bilaspur",
+      "destination": "/bilaspur/goa-package",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/shimla-from-bilaspur",
+      "destination": "/bilaspur/shimla-package",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/ladakh-from-bilaspur",
+      "destination": "/bilaspur/ladakh-package",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/rajasthan-from-bilaspur",
+      "destination": "/bilaspur/rajasthan-package",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/malaysia-from-bilaspur",
+      "destination": "/bilaspur/malaysia-package",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/vietnam-from-bilaspur",
+      "destination": "/bilaspur/vietnam-package",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/darjeeling-from-bilaspur",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/uttarakhand-from-bilaspur",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/meghalaya-from-bilaspur",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/maldives-from-bilaspur",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/europe-from-bilaspur",
+      "destination": "/international-packages",
       "permanent": true
     }
   ],

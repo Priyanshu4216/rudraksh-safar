@@ -274,7 +274,7 @@ const CabBookingFAQ = () => {
                                 <Car className="w-5 h-5" />
                                 Book a Cab
                             </Link>
-                            <Link to="/cab-booking" className="inline-flex items-center justify-center gap-2 bg-white border border-input text-foreground px-8 py-4 rounded-lg font-semibold hover:bg-muted/50 transition-all">
+                            <Link to="/travel-services/cab-rental" className="inline-flex items-center justify-center gap-2 bg-white border border-input text-foreground px-8 py-4 rounded-lg font-semibold hover:bg-muted/50 transition-all">
                                 View Fleet Rates
                             </Link>
                         </div>

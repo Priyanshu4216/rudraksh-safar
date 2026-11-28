@@ -52,7 +52,7 @@ const SpitiMaster = () => {
                 <div className="text-center">
                     <h2 className="text-3xl font-bold mb-8">Popular Spiti Packages</h2>
                     <Button asChild size="lg" className="bg-primary text-white">
-                        <Link to="/domestic-tours/himachal-pradesh">View All Packages</Link>
+                        <Link to="/domestic-packages">View All Packages</Link>
                     </Button>
                 </div>
             </div>

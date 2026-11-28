@@ -7,6 +7,7 @@ import { KumbhPackageCardsGrid } from '@/components/kumbh/KumbhPackageCardsGrid'
 import { KumbhArticleSchema } from '@/components/kumbh/seo/KumbhArticleSchema';
 import { KumbhFAQSchema } from '@/components/kumbh/seo/KumbhFAQSchema';
 import { CHHATTISGARH_CITIES, getCityBySlug } from '@/data/kumbh/cities';
+import { ALL_INDIA_STATES } from '@/data/kumbh/allIndiaCities';
 import { SNAN_DATES_2027 } from '@/data/kumbh/kumbh2027';
 import { KUMBH_PACKAGES, getPackageBySlug } from '@/data/kumbh/packages';
 import KumbhPackageDetailPage from './KumbhPackageDetailPage';
@@ -25,6 +26,7 @@ const CityPackagePage: React.FC<CityPackagePageProps> = ({ slugProp, lang = 'en'
 
   const slug = slugProp || params.slug || 'from-raipur';
   const city = getCityBySlug(slug);
+  const parentState = city ? ALL_INDIA_STATES.find(s => s.nameEn.toLowerCase() === city.stateParent.toLowerCase()) : undefined;
 
   if (!city) {
     return <Navigate to={isHi ? "/hi/kumbh-mela-2027/packages/chhattisgarh" : "/kumbh-mela-2027/packages/chhattisgarh"} replace />;
@@ -34,7 +36,7 @@ const CityPackagePage: React.FC<CityPackagePageProps> = ({ slugProp, lang = 'en'
     { name: isHi ? 'होम' : 'Home', url: '/' },
     { name: isHi ? 'हरिद्वार कुंभ 2027' : 'Haridwar Kumbh 2027', url: isHi ? '/hi/kumbh-mela-2027' : '/kumbh-mela-2027' },
     { name: isHi ? 'यात्रा पैकेज' : 'Packages', url: isHi ? '/hi/kumbh-mela-2027/packages' : '/kumbh-mela-2027/packages' },
-    ...(city.stateParent === 'Chhattisgarh' ? [{ name: isHi ? 'छत्तीसगढ़' : 'Chhattisgarh', url: isHi ? '/hi/kumbh-mela-2027/packages/chhattisgarh' : '/kumbh-mela-2027/packages/chhattisgarh' }] : []),
+    ...(parentState ? [{ name: isHi ? parentState.nameHi : parentState.nameEn, url: isHi ? `/hi/kumbh-mela-2027/packages/state/${parentState.slug}` : `/kumbh-mela-2027/packages/state/${parentState.slug}` }] : []),
     { name: isHi ? city.nameHi : city.nameEn, url: isHi ? `/hi/kumbh-mela-2027/packages/${city.slug}` : `/kumbh-mela-2027/packages/${city.slug}` }
   ];
 
@@ -432,7 +434,7 @@ const CityPackagePage: React.FC<CityPackagePageProps> = ({ slugProp, lang = 'en'
       </section>
 
       {/* Top 100 Cities Regional SEO Silo */}
-      <KumbhCityLinksSection lang={lang} currentCitySlug={city.slug} />
+      <KumbhCityLinksSection lang={lang} currentCitySlug={city.slug} currentStateSlug={parentState?.slug} />
     </KumbhLayout>
   );
 };

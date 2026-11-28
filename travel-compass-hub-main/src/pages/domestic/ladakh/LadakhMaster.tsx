@@ -206,7 +206,7 @@ const LadakhMaster = () => {
                 <section>
                     <h2 className="text-3xl font-bold mb-8 text-center text-slate-900">Destination Comparisons</h2>
                     <div className="grid md:grid-cols-2 gap-6">
-                        <Link to="/guides/ladakh/ladakh-vs-spiti" className="bg-white p-6 rounded-xl border hover:border-blue-500 hover:shadow-md transition-all group">
+                        <Link to="/spiti-valley-tour-package" className="bg-white p-6 rounded-xl border hover:border-blue-500 hover:shadow-md transition-all group">
                             <h3 className="text-xl font-bold text-slate-900 group-hover:text-blue-600 mb-2">Ladakh vs Spiti Valley</h3>
                             <p className="text-sm text-slate-600">Both are cold deserts, but Ladakh offers better infrastructure and higher altitudes, while Spiti is more raw and rugged.</p>
                         </Link>
@@ -295,7 +295,7 @@ const LadakhMaster = () => {
                         </details>
                         <details className="bg-white p-5 rounded-lg border shadow-sm group">
                             <summary className="font-bold text-lg cursor-pointer flex justify-between items-center text-slate-900">Which mobile network works in Ladakh? <span className="text-blue-500 group-open:rotate-180 transition-transform">▼</span></summary>
-                            <p className="mt-4 text-slate-600 text-sm">Only Postpaid connections work in Jammu & Kashmir and Ladakh. Jio and BSNL postpaid have the best coverage in Leh. <Link to="/guides/ladakh/mobile-network-internet-connectivity" className="text-blue-600 underline">See our network coverage map.</Link></p>
+                            <p className="mt-4 text-slate-600 text-sm">Only Postpaid connections work in Jammu & Kashmir and Ladakh. Jio and BSNL postpaid have the best coverage in Leh. <Link to="/is-ladakh-safe" className="text-blue-600 underline">See our network coverage map.</Link></p>
                         </details>
                         <details className="bg-white p-5 rounded-lg border shadow-sm group">
                             <summary className="font-bold text-lg cursor-pointer flex justify-between items-center text-slate-900">Are there ATMs outside Leh? <span className="text-blue-500 group-open:rotate-180 transition-transform">▼</span></summary>
@@ -303,7 +303,7 @@ const LadakhMaster = () => {
                         </details>
                         <details className="bg-white p-5 rounded-lg border shadow-sm group">
                             <summary className="font-bold text-lg cursor-pointer flex justify-between items-center text-slate-900">What is Acute Mountain Sickness (AMS)? <span className="text-blue-500 group-open:rotate-180 transition-transform">▼</span></summary>
-                            <p className="mt-4 text-slate-600 text-sm">AMS is a reaction to low oxygen at high altitudes. Symptoms include headache, nausea, and shortness of breath. We mandate 24 hours of rest upon arrival. <Link to="/guides/ladakh/altitude-sickness-ams-protocol" className="text-blue-600 underline">Read our AMS protocol.</Link></p>
+                            <p className="mt-4 text-slate-600 text-sm">AMS is a reaction to low oxygen at high altitudes. Symptoms include headache, nausea, and shortness of breath. We mandate 24 hours of rest upon arrival. <Link to="/is-ladakh-safe" className="text-blue-600 underline">Read our AMS protocol.</Link></p>
                         </details>
                         <details className="bg-white p-5 rounded-lg border shadow-sm group">
                             <summary className="font-bold text-lg cursor-pointer flex justify-between items-center text-slate-900">Can senior citizens travel to Ladakh? <span className="text-blue-500 group-open:rotate-180 transition-transform">▼</span></summary>
@@ -335,10 +335,10 @@ const LadakhMaster = () => {
                         <Link to="/about/why-rudraksh-safar" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Why Rudraksh Safar</Link>
                         <Link to="/domestic/ladakh/family-tour-packages" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Family Packages</Link>
                         <Link to="/contact" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Bike Packages</Link>
-                        <Link to="/guides/ladakh/altitude-sickness-ams-protocol" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">AMS Safety Guide</Link>
+                        <Link to="/is-ladakh-safe" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">AMS Safety Guide</Link>
                         <Link to="/guides/ladakh/inner-line-permits" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Permit Guide 2026</Link>
-                        <Link to="/guides/ladakh/mobile-network-internet-connectivity" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Mobile Network Guide</Link>
-                        <Link to="/guides/ladakh/ladakh-vs-spiti" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Ladakh vs Spiti</Link>
+                        <Link to="/is-ladakh-safe" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Mobile Network Guide</Link>
+                        <Link to="/spiti-valley-tour-package" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Ladakh vs Spiti</Link>
                         <Link to="/contact" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Contact Team</Link>
                     </div>
                 </section>

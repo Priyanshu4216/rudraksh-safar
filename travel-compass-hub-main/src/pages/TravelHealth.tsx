@@ -128,7 +128,7 @@ const TravelHealth = () => {
                   </thead>
                   <tbody className="text-slate-700">
                     <tr className="border-b border-slate-100 hover:bg-slate-50 transition-colors">
-                      <td className="p-4 font-medium"><Link to="/international-tours/europe" className="text-primary hover:underline">Schengen Area (Europe)</Link></td>
+                      <td className="p-4 font-medium"><Link to="/international-packages" className="text-primary hover:underline">Schengen Area (Europe)</Link></td>
                       <td className="p-4">Standard routine vaccinations.</td>
                       <td className="p-4 font-semibold text-red-600">Strictly Mandatory (Min €30,000 coverage required for visa approval).</td>
                     </tr>
@@ -195,7 +195,7 @@ const TravelHealth = () => {
               </h2>
               <div className="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 space-y-6">
                 <p className="text-lg text-slate-700 leading-relaxed">
-                  Neglecting to purchase comprehensive outbound travel insurance before flying from India is a monumental risk. In the United States, an ambulance ride alone can trigger a $2,000 invoice. If you fall severely ill on a cruise ship or while trekking in <Link to="/international-tours/nepal" className="text-blue-600 font-semibold hover:underline">Nepal</Link>, the cost of a helicopter medical evacuation can exceed $50,000. Your standard Indian health insurance policy will <strong>not</strong> cover international incidents.
+                  Neglecting to purchase comprehensive outbound travel insurance before flying from India is a monumental risk. In the United States, an ambulance ride alone can trigger a $2,000 invoice. If you fall severely ill on a cruise ship or while trekking in <Link to="/international-packages" className="text-blue-600 font-semibold hover:underline">Nepal</Link>, the cost of a helicopter medical evacuation can exceed $50,000. Your standard Indian health insurance policy will <strong>not</strong> cover international incidents.
                 </p>
                 <div className="grid md:grid-cols-2 gap-8 mt-8">
                   <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6">
@@ -286,7 +286,7 @@ const TravelHealth = () => {
                   <a href="https://wa.me/919203650311" className="bg-white text-slate-900 hover:bg-slate-100 px-8 py-4 rounded-full font-bold text-lg transition-transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl">
                     <Phone className="w-5 h-5" /> Speak to an Expert
                   </a>
-                  <Link to="/international-tours" className="bg-transparent border-2 border-white/50 hover:border-white hover:bg-white/10 px-8 py-4 rounded-full font-bold text-lg text-white transition-all flex items-center justify-center gap-2">
+                  <Link to="/international-packages" className="bg-transparent border-2 border-white/50 hover:border-white hover:bg-white/10 px-8 py-4 rounded-full font-bold text-lg text-white transition-all flex items-center justify-center gap-2">
                     <Plane className="w-5 h-5" /> View Tour Packages
                   </Link>
                 </div>

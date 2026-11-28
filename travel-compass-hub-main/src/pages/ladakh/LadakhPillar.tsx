@@ -298,7 +298,7 @@ const LadakhPillar = () => {
                                         <p className="text-sm text-muted-foreground mt-2">Breakdown of fuel, permits, food, and stay costs for 2026.</p>
                                     </div>
                                 </Link>
-                                <Link to="/ladakh-travel-safety-tips" className="group block bg-card rounded-xl overflow-hidden border border-border hover:border-gold/30 transition-all">
+                                <Link to="/is-ladakh-safe" className="group block bg-card rounded-xl overflow-hidden border border-border hover:border-gold/30 transition-all">
                                     <div className="p-5">
                                         <div className="flex items-center justify-between mb-3">
                                             <Shield className="w-8 h-8 text-gold" />
@@ -308,7 +308,7 @@ const LadakhPillar = () => {
                                         <p className="text-sm text-muted-foreground mt-2">How to handle altitude sickness and essential health tips.</p>
                                     </div>
                                 </Link>
-                                <Link to="/ladakh-packing-checklist" className="group block bg-card rounded-xl overflow-hidden border border-border hover:border-gold/30 transition-all">
+                                <Link to="/ladakh-packing-list" className="group block bg-card rounded-xl overflow-hidden border border-border hover:border-gold/30 transition-all">
                                     <div className="p-5">
                                         <div className="flex items-center justify-between mb-3">
                                             <CheckCircle className="w-8 h-8 text-gold" />
@@ -352,7 +352,7 @@ const LadakhPillar = () => {
                                 <p className="text-sm text-muted-foreground mb-4">
                                     We organize special group departures from <strong>Raipur, Bhilai, and Durg</strong>. Join our community of travelers!
                                 </p>
-                                <Link to="/ladakh-tour-packages-from-raipur" className="text-sm text-secondary font-medium hover:underline">
+                                <Link to="/domestic-tours/ladakh" className="text-sm text-secondary font-medium hover:underline">
                                     View Raipur Departures &rarr;
                                 </Link>
                             </div>
@@ -362,7 +362,7 @@ const LadakhPillar = () => {
                                 <h4 className="font-bold text-fg mb-4">Must Visit Places</h4>
                                 <ul className="space-y-3">
                                     <li>
-                                        <Link to="/places-to-visit-in-ladakh/pangong-lake" className="flex items-center gap-3 group">
+                                        <Link to="/domestic-tours/ladakh" className="flex items-center gap-3 group">
                                             <img src="/images/ladakh/ladakh-img-4.webp" className="w-12 h-12 rounded-lg object-cover" alt="Pangong" />
                                             <div>
                                                 <p className="text-sm font-medium group-hover:text-gold transition-colors">Pangong Lake</p>
@@ -371,7 +371,7 @@ const LadakhPillar = () => {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link to="/places-to-visit-in-ladakh/nubra-valley" className="flex items-center gap-3 group">
+                                        <Link to="/domestic-tours/ladakh" className="flex items-center gap-3 group">
                                             <img src="/images/ladakh/ladakh-img-5.webp" className="w-12 h-12 rounded-lg object-cover" alt="Nubra" />
                                             <div>
                                                 <p className="text-sm font-medium group-hover:text-gold transition-colors">Nubra Valley</p>
@@ -380,7 +380,7 @@ const LadakhPillar = () => {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link to="/places-to-visit-in-ladakh/umling-la-pass" className="flex items-center gap-3 group">
+                                        <Link to="/domestic-tours/ladakh" className="flex items-center gap-3 group">
                                             <img src="/images/ladakh/ladakh-img-6.webp" className="w-12 h-12 rounded-lg object-cover" alt="Umling La" />
                                             <div>
                                                 <p className="text-sm font-medium group-hover:text-gold transition-colors">Umling La</p>
@@ -418,7 +418,7 @@ const LadakhPillar = () => {
                     </div>
                     <div className="text-center mt-8">
                         <p className="text-muted-foreground">Have more questions?</p>
-                        <Link to="/ladakh-travel-guide" className="text-gold hover:underline font-medium">Read our Complete Ladakh Travel FAQ &rarr;</Link>
+                        <Link to="/domestic-tours/ladakh" className="text-gold hover:underline font-medium">Read our Complete Ladakh Travel FAQ &rarr;</Link>
                     </div>
                 </section>
 

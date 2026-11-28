@@ -263,10 +263,10 @@ const DubaiPackages = () => {
                             </ul>
                             <div className="mt-8">
                                 <Button variant="outline" className="mr-4" asChild>
-                                    <Link to="/dubai-tour-packages-from-raipur">View Flights from Raipur</Link>
+                                    <Link to="/international-tours/dubai">View Flights from Raipur</Link>
                                 </Button>
                                 <Button variant="outline" className="mr-4" asChild>
-                                    <Link to="/dubai-tour-packages-from-bhilai">Plan from Bhilai</Link>
+                                    <Link to="/international-tours/dubai">Plan from Bhilai</Link>
                                 </Button>
                                 <Button variant="outline" asChild>
                                     <Link to="/dubai-visa-for-indians">Check Visa Rules</Link>
@@ -293,7 +293,7 @@ const DubaiPackages = () => {
                                 <Link to="/dubai-4-day-itinerary">See 4 Day Plan</Link>
                             </Button>
                             <Button variant="secondary" asChild>
-                                <Link to="/dubai/burj-khalifa">Read Burj Khalifa Guide</Link>
+                                <Link to="/international-tours/dubai">Read Burj Khalifa Guide</Link>
                             </Button>
                         </div>
                     </section>

@@ -167,7 +167,7 @@ const TravelChecklist = () => {
               </h2>
               <div className="bg-white rounded-3xl p-8 shadow-sm border border-slate-100 space-y-6">
                 <p className="text-lg text-slate-700 leading-relaxed">
-                  The fastest way to ruin your mood before a grand vacation to <Link to="/international-tours/europe" className="text-amber-600 font-semibold hover:underline">Europe</Link> is getting hit with a $150 excess baggage fee at the check-in counter. Budget airlines are utterly unforgiving. Invest in a digital luggage scale and weigh your bags at home. Keep your check-in luggage 1.5kg below the maximum airline limit to account for calibration discrepancies at the airport scale.
+                  The fastest way to ruin your mood before a grand vacation to <Link to="/international-packages" className="text-amber-600 font-semibold hover:underline">Europe</Link> is getting hit with a $150 excess baggage fee at the check-in counter. Budget airlines are utterly unforgiving. Invest in a digital luggage scale and weigh your bags at home. Keep your check-in luggage 1.5kg below the maximum airline limit to account for calibration discrepancies at the airport scale.
                 </p>
                 <p className="text-lg text-slate-700 leading-relaxed">
                   Adopt the "Capsule Wardrobe" methodology. Don't pack massive, single-use outfits. Instead, pack neutral-colored, lightweight layers that can be aggressively mixed and matched. <strong>Pro Tip:</strong> Always wear your heaviest layers—jackets, trench coats, and heavy boots—onto the airplane to artificially bypass the luggage scale entirely. Use vacuum-seal packing cubes to structurally compress your apparel, granting you 30% more cubic volume. Read our full <Link to="/travel-tips" className="text-amber-600 font-semibold hover:underline">travel hacks guide</Link> for more spatial advantages.
@@ -268,7 +268,7 @@ const TravelChecklist = () => {
                   <a href="https://wa.me/919203650311" className="bg-white text-slate-900 hover:bg-slate-100 px-8 py-4 rounded-full font-bold text-lg transition-transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl">
                     <Phone className="w-5 h-5" /> Trip Consultation
                   </a>
-                  <Link to="/international-tours" className="bg-transparent border-2 border-white/50 hover:border-white hover:bg-white/10 px-8 py-4 rounded-full font-bold text-lg text-white transition-all flex items-center justify-center gap-2">
+                  <Link to="/international-packages" className="bg-transparent border-2 border-white/50 hover:border-white hover:bg-white/10 px-8 py-4 rounded-full font-bold text-lg text-white transition-all flex items-center justify-center gap-2">
                     <Plane className="w-5 h-5" /> View International Packages
                   </Link>
                 </div>

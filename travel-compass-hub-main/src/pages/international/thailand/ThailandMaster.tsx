@@ -72,7 +72,7 @@ const ThailandMaster = () => {
                                 <Link to="/plan-your-thailand-trip">Plan My Trip (Free Quote)</Link>
                             </Button>
                             <Button size="lg" variant="outline" className="bg-white/10 hover:bg-white/20 border-white text-white backdrop-blur-sm min-w-[200px] text-lg h-14 rounded-full" asChild>
-                                <Link to="/international-tours/thailand-from-raipur">Flights from Raipur</Link>
+                                <Link to="/international-tours/thailand">Flights from Raipur</Link>
                             </Button>
                         </div>
                     </div>

@@ -36,7 +36,7 @@ const faqs = [
 const BeachHolidayPackages = () => {
     const destinations = [
         { name: "Andaman Islands", tag: "Exotic", desc: "Renowned for its crystal-clear turquoise waters and pristine white sands, the Andaman Islands offer an unparalleled tropical escape. Havelock Island’s Radhanagar Beach is globally acclaimed, while Neil Island provides incredible scuba diving opportunities. Explore our detailed Andaman travel guide to plan your perfect island retreat, whether for adventure or a romantic honeymoon.", image: "https://images.unsplash.com/photo-1589330273594-fade1ee91647?auto=format&fit=webp&q=80&w=800", link: "/domestic-tours/andaman" },
-        { name: "Maldives", tag: "Luxury", desc: "Synonymous with ultra-luxury, the Maldives is the ultimate destination for romantic getaways. Featuring iconic overwater villas, private island resorts, and vibrant coral reefs, it promises an exclusive experience. With Visa on Arrival for Indians, booking a stunning Maldives beach package is seamless and hassle-free for couples seeking luxury.", image: "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=webp&q=80&w=800", link: "/international-tours/maldives" },
+        { name: "Maldives", tag: "Luxury", desc: "Synonymous with ultra-luxury, the Maldives is the ultimate destination for romantic getaways. Featuring iconic overwater villas, private island resorts, and vibrant coral reefs, it promises an exclusive experience. With Visa on Arrival for Indians, booking a stunning Maldives beach package is seamless and hassle-free for couples seeking luxury.", image: "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=webp&q=80&w=800", link: "/international-packages" },
         { name: "Goa", tag: "Party", desc: "As India's beach capital, Goa caters to every traveler. North Goa is famous for its vibrant nightlife, water sports, and beach shacks at Baga and Calangute. In contrast, South Goa offers tranquil, palm-fringed shores perfect for relaxation. Read our comprehensive Best Time to Visit Goa guide to plan your ideal coastal getaway.", image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=webp&q=80&w=800", link: "/domestic-tours/goa" },
         { name: "Bali", tag: "Culture", desc: "Bali seamlessly blends breathtaking beaches with rich cultural heritage. From surfing in Kuta to exploring ancient sea temples like Tanah Lot, Bali offers affordable luxury for all. Our Bali honeymoon and family packages highlight the island’s unique combination of coastal beauty, lush rice terraces, and vibrant local traditions.", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=webp&q=80&w=800", link: "/international-tours/bali" },
         { name: "Thailand", tag: "Fun", desc: "Thailand is a premier beach destination offering diverse experiences. Enjoy exhilarating island-hopping tours across Phuket, Krabi, and the Phi Phi Islands. Beyond the stunning limestone karsts and vibrant marine life, our Thailand Island Hopping Guide details the best night markets, beach clubs, and snorkeling spots for an unforgettable vacation.", image: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=webp&q=80&w=800", link: "/international-tours/thailand" },
@@ -48,7 +48,7 @@ const BeachHolidayPackages = () => {
             <Helmet>
                 <title>Beach Holiday Packages from India | Best Beach Trips</title>
                 <meta name="description" content="Explore the best beach holiday packages including Goa, Maldives, Thailand, and Andaman. Compare destinations, prices, and travel tips." />
-                <link rel="canonical" href="https://rudrakshsafar.com/BeachHolidayPackages" />
+                <link rel="canonical" href="https://rudrakshsafar.com/beach-holiday-packages" />
                 <script type="application/ld+json">
                     {JSON.stringify({
                         "@context": "https://schema.org",
@@ -119,7 +119,7 @@ const BeachHolidayPackages = () => {
                             <div className="bg-muted/20 p-6 rounded-2xl border border-border flex flex-col justify-center">
                                 <h2 className="text-xl font-bold text-foreground mb-3">Best Beach Holidays From India in Winter</h2>
                                 <p className="text-muted-foreground leading-relaxed">
-                                    Winter (October to March) is the peak season for tropical escapes like <Link to="/domestic-tours/goa" className="text-cyan-600 hover:underline inline-block">Goa</Link>, <Link to="/international-tours/maldives" className="text-cyan-600 hover:underline inline-block">Maldives</Link>, and <Link to="/domestic-tours/andaman" className="text-cyan-600 hover:underline inline-block">Andaman</Link>. Escape the cold and enjoy pristine weather, calm seas, and vibrant nightlife.
+                                    Winter (October to March) is the peak season for tropical escapes like <Link to="/domestic-tours/goa" className="text-cyan-600 hover:underline inline-block">Goa</Link>, <Link to="/international-packages" className="text-cyan-600 hover:underline inline-block">Maldives</Link>, and <Link to="/domestic-tours/andaman" className="text-cyan-600 hover:underline inline-block">Andaman</Link>. Escape the cold and enjoy pristine weather, calm seas, and vibrant nightlife.
                                 </p>
                             </div>
                         </div>
@@ -207,7 +207,7 @@ const BeachHolidayPackages = () => {
                                 </div>
                             </Link>
 
-                            <Link to="/international-tours/maldives" className="group block bg-card rounded-2xl overflow-hidden shadow-sm border hover:shadow-lg transition-all">
+                            <Link to="/international-packages" className="group block bg-card rounded-2xl overflow-hidden shadow-sm border hover:shadow-lg transition-all">
                                 <div className="h-40 overflow-hidden">
                                     <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=webp&w=600&q=80" alt="Maldives Overwater Luxury Resort Retreat" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                                 </div>
@@ -287,7 +287,7 @@ const BeachHolidayPackages = () => {
 
                                 <h3 className="text-2xl font-bold mt-8 mb-4">Focus: Maldives Beach Packages</h3>
                                 <p className="text-lg text-muted-foreground mb-4">
-                                    Synonymous with luxury, <Link to="/international-tours/maldives" className="text-cyan-600 hover:underline">Maldives beach packages</Link> feature private islands, overwater bungalows, and world-class dining. Landing at Malé International Airport immediately transports you to paradise.
+                                    Synonymous with luxury, <Link to="/international-packages" className="text-cyan-600 hover:underline">Maldives beach packages</Link> feature private islands, overwater bungalows, and world-class dining. Landing at Malé International Airport immediately transports you to paradise.
                                 </p>
 
                                 <h3 className="text-2xl font-bold mt-8 mb-4">Focus: Thailand Island Tours</h3>
@@ -369,7 +369,7 @@ const BeachHolidayPackages = () => {
                     <div className="container mx-auto px-4 max-w-5xl">
                         <h3 className="text-2xl font-bold mb-6 text-foreground">Helpful Travel Guides</h3>
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-                            <Link to="/best-time-to-visit-goa" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-cyan-50 hover:border-cyan-200 transition-all font-medium text-muted-foreground hover:text-cyan-700 shadow-sm">
+                            <Link to="/destinations/goa" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-cyan-50 hover:border-cyan-200 transition-all font-medium text-muted-foreground hover:text-cyan-700 shadow-sm">
                                 🌴 Best Time to Visit Goa
                             </Link>
                             <Link to="/domestic-tours/andaman" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-cyan-50 hover:border-cyan-200 transition-all font-medium text-muted-foreground hover:text-cyan-700 shadow-sm">

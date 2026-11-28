@@ -275,12 +275,12 @@ const CharDhamPillar = () => {
                             <div className="bg-muted/20 p-8 rounded-3xl border border-border">
                                 <h2 className="text-2xl font-serif font-bold mb-6 text-foreground">Complete Char Dham Travel Guide</h2>
                                 <ul className="space-y-4">
-                                    <li><Link to="/chardham/KedarnathTemple" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Kedarnath Temple Guide</Link></li>
-                                    <li><Link to="/chardham/BadrinathTemple" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Badrinath Temple Guide</Link></li>
-                                    <li><Link to="/chardham/GangotriTemple" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Gangotri Temple Guide</Link></li>
-                                    <li><Link to="/chardham/YamunotriTemple" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Yamunotri Temple Guide</Link></li>
+                                    <li><Link to="/chardham/kedarnath-temple" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Kedarnath Temple Guide</Link></li>
+                                    <li><Link to="/chardham/badrinath-temple" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Badrinath Temple Guide</Link></li>
+                                    <li><Link to="/chardham-yatra-package" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Gangotri Temple Guide</Link></li>
+                                    <li><Link to="/chardham-yatra-package" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Yamunotri Temple Guide</Link></li>
                                     <li><Link to="/chardham-yatra-route-map" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Char Dham Route Map</Link></li>
-                                    <li><Link to="/chardham/CharDhamRegistration" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Char Dham Registration</Link></li>
+                                    <li><Link to="/chardham-yatra-registration-process" className="text-lg font-medium text-orange-600 hover:text-orange-700 hover:underline flex items-center gap-2"><ArrowRight className="w-5 h-5" /> Char Dham Registration</Link></li>
                                 </ul>
                             </div>
 
@@ -296,7 +296,7 @@ const CharDhamPillar = () => {
                                         <Link to="/chardham-yatra-package">Explore Helicopter Packages</Link>
                                     </Button>
                                     <Button variant="ghost" className="w-full text-foreground hover:bg-orange-100 font-medium h-12" asChild>
-                                        <Link to="/chardham/CharDhamRegistration">Read Yatra Registration Guide</Link>
+                                        <Link to="/chardham-yatra-registration-process">Read Yatra Registration Guide</Link>
                                     </Button>
                                 </div>
                             </div>

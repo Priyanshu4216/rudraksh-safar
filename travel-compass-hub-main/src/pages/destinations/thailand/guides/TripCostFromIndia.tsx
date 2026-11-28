@@ -315,7 +315,7 @@ const TripCostFromIndia = () => {
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/family-holiday-packages" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/family-tour-packages" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> International Travel with Kids
                                     </Link>
                                 </li>

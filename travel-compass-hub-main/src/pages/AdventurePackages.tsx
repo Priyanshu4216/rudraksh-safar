@@ -345,7 +345,7 @@ const AdventurePackages = () => {
               <div className="bg-muted/20 p-6 rounded-2xl border border-border flex flex-col justify-center">
                 <h2 className="text-xl font-bold text-foreground mb-3">Best Adventure Trips for Beginners</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  If you are new to extreme sports, start with moderate trips like Grade II rafting in <Link to="/domestic-tours/rishikesh" className="text-orange-600 hover:underline inline-block">Rishikesh</Link> or introductory scuba diving in <Link to="/domestic-tours/andaman" className="text-orange-600 hover:underline inline-block">Andaman</Link>. These provide the thrill of adventure in a highly controlled, beginner-friendly environment.
+                  If you are new to extreme sports, start with moderate trips like Grade II rafting in <Link to="/domestic-tours/haridwar-rishikesh" className="text-orange-600 hover:underline inline-block">Rishikesh</Link> or introductory scuba diving in <Link to="/domestic-tours/andaman" className="text-orange-600 hover:underline inline-block">Andaman</Link>. These provide the thrill of adventure in a highly controlled, beginner-friendly environment.
                 </p>
               </div>
             </div>
@@ -519,7 +519,7 @@ const AdventurePackages = () => {
               </p>
               <ul className="space-y-4 text-muted-foreground leading-relaxed">
                 <li><strong>Rishikesh, Uttarakhand:</strong> The undisputed capital of white water rafting. The turbulent rapids of the River Ganga, ranging from Grade I to Grade IV, provide heart-pounding stretches specifically naming sections like "The Wall" and "Golf Course".</li>
-                <li><strong>Andaman Islands:</strong> The ultimate hub for scuba diving and sea walking. <Link to="/domestic/andaman/AndamanMaster" className="text-orange-600 hover:underline">Andaman tour packages</Link> frequently feature Havelock Island's coral reefs which boast massive biodiversity including manta rays and sea turtles.</li>
+                <li><strong>Andaman Islands:</strong> The ultimate hub for scuba diving and sea walking. <Link to="/domestic-tours/andaman" className="text-orange-600 hover:underline">Andaman tour packages</Link> frequently feature Havelock Island's coral reefs which boast massive biodiversity including manta rays and sea turtles.</li>
                 <li><strong>Goa:</strong> Perfect for high-speed thrills. Parasailing, jet-skiing, and windsurfing are predominant across beaches like Baga and Calangute.</li>
               </ul>
             </div>
@@ -643,11 +643,11 @@ const AdventurePackages = () => {
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold text-foreground mb-2">3. Rishikesh, Uttarakhand</h3>
-                  <p>Widely recognized as the adventure capital of India, Rishikesh perfectly balances serene spiritual ashrams with heart-pounding adrenaline sports. It is world-renowned for epic white-water rafting on the River Ganga, tackling famous rapids like 'The Wall' and 'Golf Course'. Beyond the river, visitors can experience India's highest bungee jump platform. View our <Link to="/domestic-tours/rishikesh" className="text-orange-600 hover:underline">Rishikesh weekend packages</Link> to experience these thrilling activities tightly integrated into <Link to="/domestic-tours/uttarakhand" className="text-orange-600 hover:underline">Uttarakhand's</Link> incredible wilderness.</p>
+                  <p>Widely recognized as the adventure capital of India, Rishikesh perfectly balances serene spiritual ashrams with heart-pounding adrenaline sports. It is world-renowned for epic white-water rafting on the River Ganga, tackling famous rapids like 'The Wall' and 'Golf Course'. Beyond the river, visitors can experience India's highest bungee jump platform. View our <Link to="/domestic-tours/haridwar-rishikesh" className="text-orange-600 hover:underline">Rishikesh weekend packages</Link> to experience these thrilling activities tightly integrated into <Link to="/domestic-packages" className="text-orange-600 hover:underline">Uttarakhand's</Link> incredible wilderness.</p>
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold text-foreground mb-2">4. Spiti Valley, Himachal Pradesh</h3>
-                  <p>A staggering high-altitude cold desert, Spiti Valley offers surreal, lunar-like landscapes ideal for extreme winter trekking and intense off-roading adventures. Traversing routes past ancient monasteries like Key Gompa requires serious preparation and acclimatization. The raw, unfiltered beauty of Spiti attracts hardcore hikers and 4x4 overland enthusiasts from across the globe. See our <Link to="/domestic-tours/himachal" className="text-orange-600 hover:underline">Himachal Volvo packages</Link> that include extensive, guided Spiti circuit itineraries.</p>
+                  <p>A staggering high-altitude cold desert, Spiti Valley offers surreal, lunar-like landscapes ideal for extreme winter trekking and intense off-roading adventures. Traversing routes past ancient monasteries like Key Gompa requires serious preparation and acclimatization. The raw, unfiltered beauty of Spiti attracts hardcore hikers and 4x4 overland enthusiasts from across the globe. See our <Link to="/domestic-packages" className="text-orange-600 hover:underline">Himachal Volvo packages</Link> that include extensive, guided Spiti circuit itineraries.</p>
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold text-foreground mb-2">5. Dubai, UAE</h3>

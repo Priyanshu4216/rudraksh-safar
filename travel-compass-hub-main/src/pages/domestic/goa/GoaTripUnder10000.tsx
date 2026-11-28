@@ -116,8 +116,8 @@ const GoaTripUnder10000 = () => {
             <ContentSection className="border-t bg-muted/20">
                 <h4 className="font-bold mb-4">Related Links</h4>
                 <div className="flex flex-wrap gap-4 text-primary">
-                    <Link to="/domestic-tours/goa-from-bhilai" className="hover:underline">Main Goa Guide</Link>
-                    <Link to="/domestic-tours/goa-trip-from-supela" className="hover:underline">Student Specials</Link>
+                    <Link to="/domestic-tours/goa" className="hover:underline">Main Goa Guide</Link>
+                    <Link to="/domestic-tours/goa" className="hover:underline">Student Specials</Link>
                     <Link to="/domestic-tours/goa-budget-itinerary" className="hover:underline">Day-wise Itinerary</Link>
                 </div>
             </ContentSection>

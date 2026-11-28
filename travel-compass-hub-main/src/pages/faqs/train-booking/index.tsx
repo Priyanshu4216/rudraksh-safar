@@ -176,7 +176,7 @@ const TrainBookingFAQ = () => {
         },
         {
             question: "Do you help with international train travel?",
-            answer: "Currently, our train booking expertise is focused on Indian Railways. For international trips (like Eurail), we typically arrange flights and local transfers as part of our <a href='/international-tours' class='text-primary hover:underline'>International Packages</a>."
+            answer: "Currently, our train booking expertise is focused on Indian Railways. For international trips (like Eurail), we typically arrange flights and local transfers as part of our <a href='/international-packages' class='text-primary hover:underline'>International Packages</a>."
         },
         {
             question: "Which other cities do you serve apart from Bhilai?",

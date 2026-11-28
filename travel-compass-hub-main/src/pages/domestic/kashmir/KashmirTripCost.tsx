@@ -267,7 +267,7 @@ const KashmirTripCost = () => {
                             <p className="text-muted-foreground mb-6 text-sm">
                                 Tired of worrying about unpredictable taxi unions and sold-out Gondola tickets? Let us organize a 100% transparent Kashmir tour.
                             </p>
-                            <Link to="/domestic/kashmir/KashmirMaster" className="w-full">
+                            <Link to="/domestic-tours/kashmir" className="w-full">
                                 <Button className="w-full text-lg h-12 mb-3">Explore Kashmir Packages</Button>
                             </Link>
                             <a href="https://wa.me/919203650311?text=Hi, I am looking to plan a Kashmir trip and need a transparent quote." target="_blank" rel="noreferrer">
@@ -282,7 +282,7 @@ const KashmirTripCost = () => {
                             <h4 className="font-bold text-lg mb-4 text-primary">Helpful Links</h4>
                             <ul className="space-y-3 text-sm font-medium text-muted-foreground">
                                 <li>
-                                    <Link to="/domestic-tours" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/domestic-packages" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> Compare All Domestic Tours
                                     </Link>
                                 </li>
@@ -297,12 +297,12 @@ const KashmirTripCost = () => {
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/chardham/CharDhamPrice" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/chardham-yatra-package-cost" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> Cost: Char Dham Yatra
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/family-holiday-packages" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/family-tour-packages" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> Family Travel in India
                                     </Link>
                                 </li>

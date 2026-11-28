@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { ALL_KUMBH_CITIES } from '../src/data/kumbh/cities.ts';
+import { ALL_INDIA_STATES } from '../src/data/kumbh/allIndiaCities.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -40,6 +41,11 @@ const KUMBH_ROUTES: RouteConfig[] = [
 
   // Chhattisgarh Hub & Top 100 Cities Regional Silos
   { path: '/kumbh-mela-2027/packages/chhattisgarh', changefreq: 'weekly', priority: '0.9' },
+  ...ALL_INDIA_STATES.map((st) => ({
+    path: `/kumbh-mela-2027/packages/state/${st.slug}`,
+    changefreq: 'weekly' as const,
+    priority: '0.9'
+  })),
   ...ALL_KUMBH_CITIES.map((city) => ({
     path: `/kumbh-mela-2027/packages/${city.slug}`,
     changefreq: 'weekly' as const,

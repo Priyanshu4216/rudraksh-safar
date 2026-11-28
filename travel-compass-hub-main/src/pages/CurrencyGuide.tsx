@@ -476,10 +476,10 @@ const CurrencyGuide = () => {
             <div className="px-4">
               <h3 className="text-2xl font-bold mb-6 text-foreground">Helpful Travel Guides</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                <Link to="/international/thailand/guides" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">
+                <Link to="/destinations/thailand" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">
                   🇹🇭 Thailand Travel Guide
                 </Link>
-                <Link to="/international/dubai/DubaiMaster" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">
+                <Link to="/international-tours/dubai" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">
                   🌆 Dubai Travel Guide
                 </Link>
                 <Link to="/budget-tour-packages" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">

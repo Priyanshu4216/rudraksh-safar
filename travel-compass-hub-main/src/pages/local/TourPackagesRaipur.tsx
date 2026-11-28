@@ -243,7 +243,7 @@ const TourPackagesRaipur = () => {
                                         <p className="text-xl font-bold text-orange-600">₹11,999</p>
                                     </div>
                                     <Button asChild size="sm">
-                                        <Link to="/package/goa">View Details</Link>
+                                        <Link to="/domestic-tours/goa">View Details</Link>
                                     </Button>
                                 </CardFooter>
                             </Card>
@@ -275,7 +275,7 @@ const TourPackagesRaipur = () => {
                                         <p className="text-xl font-bold text-orange-600">₹18,999</p>
                                     </div>
                                     <Button asChild size="sm">
-                                        <Link to="/package/kashmir">View Details</Link>
+                                        <Link to="/domestic-tours/kashmir">View Details</Link>
                                     </Button>
                                 </CardFooter>
                             </Card>
@@ -306,7 +306,7 @@ const TourPackagesRaipur = () => {
                                         <p className="text-xl font-bold text-orange-600">₹24,999</p>
                                     </div>
                                     <Button asChild size="sm">
-                                        <Link to="/package/thailand">View Details</Link>
+                                        <Link to="/destinations/thailand">View Details</Link>
                                     </Button>
                                 </CardFooter>
                             </Card>
@@ -337,7 +337,7 @@ const TourPackagesRaipur = () => {
                                         <p className="text-xl font-bold text-orange-600">₹35,999</p>
                                     </div>
                                     <Button asChild size="sm">
-                                        <Link to="/package/dubai">View Details</Link>
+                                        <Link to="/international-tours/dubai">View Details</Link>
                                     </Button>
                                 </CardFooter>
                             </Card>
@@ -369,7 +369,7 @@ const TourPackagesRaipur = () => {
                                         <p className="text-xl font-bold text-orange-600">₹19,999</p>
                                     </div>
                                     <Button asChild size="sm">
-                                        <Link to="/package/kerala-family">View Details</Link>
+                                        <Link to="/domestic-tours/kerala">View Details</Link>
                                     </Button>
                                 </CardFooter>
                             </Card>
@@ -400,7 +400,7 @@ const TourPackagesRaipur = () => {
                                         <p className="text-xl font-bold text-orange-600">₹9,999</p>
                                     </div>
                                     <Button asChild size="sm">
-                                        <Link to="/package/manali">View Details</Link>
+                                        <Link to="/domestic-tours/manali">View Details</Link>
                                     </Button>
                                 </CardFooter>
                             </Card>

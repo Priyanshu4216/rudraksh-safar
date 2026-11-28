@@ -401,7 +401,7 @@ const PattayaDestinationAuthority = () => {
               Ready to explore Pattaya without the stress? Let Rudraksh Safar handle the logistics, transfers, and exclusive hotel rates.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <Link to="/package/pattaya">
+              <Link to="/destinations/thailand/pattaya">
                 <Button size="lg" className={`w-full sm:w-auto font-bold rounded-full text-lg px-10 h-14 bg-white ${theme.primaryColor} hover:bg-slate-100`}>
                   View Verified Packages
                 </Button>

@@ -101,7 +101,7 @@ const DubaiTravelGuide = () => {
                         </div>
                         <div className="grid md:grid-cols-3 gap-6">
                             {[
-                                { title: "Burj Khalifa", url: "/dubai/burj-khalifa", img: "https://images.unsplash.com/photo-1546412414-e18d4806796a?auto=format&fit=crop&q=80&w=800", desc: "Tickets, Sunset Slots & 124 vs 148" },
+                                { title: "Burj Khalifa", url: "/international-tours/dubai", img: "https://images.unsplash.com/photo-1546412414-e18d4806796a?auto=format&fit=crop&q=80&w=800", desc: "Tickets, Sunset Slots & 124 vs 148" },
                                 { title: "Dubai Frame", url: "/dubai/dubai-frame", img: "https://images.unsplash.com/photo-1577085773663-1e582e361bc4?auto=format&fit=crop&q=80&w=800", desc: "Budget Alternative with Glass Floor" },
                                 { title: "Museum of the Future", url: "/dubai/museum-of-the-future", img: "https://images.unsplash.com/photo-1518684079858-e91647fbc0a2?auto=format&fit=crop&q=80&w=800", desc: "Why it is always Sold Out" },
                                 { title: "Desert Safari", url: "/dubai/desert-safari", img: "https://images.unsplash.com/photo-1451337516015-6b6fcd1c95e3?auto=format&fit=crop&q=80&w=800", desc: "Dune Bashing & BBQ Guide" },
@@ -182,7 +182,7 @@ const DubaiTravelGuide = () => {
                             </Link>
 
                             <div id="best-time" className="h-full">
-                                <Link to="/best-time-to-visit-dubai">
+                                <Link to="/dubai-travel-guide">
                                     <Card className="hover:border-orange-500 transition-colors h-full">
                                         <CardHeader>
                                             <CardTitle className="flex items-center gap-2 text-lg">
@@ -199,7 +199,7 @@ const DubaiTravelGuide = () => {
                             </div>
 
                             <div id="cost" className="h-full">
-                                <Link to="/dubai-trip-cost">
+                                <Link to="/uae/dubai-trip-cost">
                                     <Card className="hover:border-orange-500 transition-colors h-full">
                                         <CardHeader>
                                             <CardTitle className="flex items-center gap-2 text-lg">
@@ -216,7 +216,7 @@ const DubaiTravelGuide = () => {
                             </div>
 
                             <div id="food" className="h-full">
-                                <Link to="/dubai-food-guide">
+                                <Link to="/dubai-travel-guide">
                                     <Card className="hover:border-orange-500 transition-colors h-full">
                                         <CardHeader>
                                             <CardTitle className="flex items-center gap-2 text-lg">
@@ -254,10 +254,10 @@ const DubaiTravelGuide = () => {
                                 <Link to="/international-tours/dubai">View All Packages</Link>
                             </Button>
                             <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-slate-900" asChild>
-                                <Link to="/dubai-tour-packages-from-raipur">Flights from Raipur</Link>
+                                <Link to="/international-tours/dubai">Flights from Raipur</Link>
                             </Button>
                             <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-slate-900" asChild>
-                                <Link to="/dubai-tour-packages-from-bhilai">Plan from Bhilai</Link>
+                                <Link to="/international-tours/dubai">Plan from Bhilai</Link>
                             </Button>
                         </div>
                     </div>

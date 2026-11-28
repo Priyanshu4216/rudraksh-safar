@@ -50,7 +50,7 @@ const guidePages = [
     title: 'Passport Rules',
     description: 'Validity, blank pages & documentation requirements',
     icon: FileText,
-    href: '/passport-guide',
+    href: '/travel-services/passport-assistance',
     color: 'from-green-500 to-emerald-600',
   },
   {

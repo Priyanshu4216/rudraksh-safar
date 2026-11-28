@@ -119,8 +119,8 @@ const TrainVsFlightGoa = () => {
 
 
                 <div className="flex flex-wrap gap-4 text-indigo-600">
-                    <Link to="/domestic-tours/goa-from-raipur" className="hover:underline">Flight Packages</Link>
-                    <Link to="/domestic-tours/goa-from-durg" className="hover:underline">Train Packages</Link>
+                    <Link to="/domestic-tours/goa" className="hover:underline">Flight Packages</Link>
+                    <Link to="/domestic-tours/goa" className="hover:underline">Train Packages</Link>
                 </div>
             </ContentSection>
 

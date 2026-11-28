@@ -489,9 +489,9 @@ const FamilyTourPackages = () => {
                     <div className="flex flex-wrap justify-center gap-4 text-sm font-medium">
                         <Link to="/domestic-tours/ladakh" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Ladakh Main Hub</Link>
                         <Link to="/about/why-rudraksh-safar" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Why Rudraksh Safar</Link>
-                        <Link to="/guides/ladakh/altitude-sickness-ams-protocol" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">AMS Family Guide</Link>
+                        <Link to="/is-ladakh-safe" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">AMS Family Guide</Link>
                         <Link to="/guides/ladakh/inner-line-permits" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Child Permit Rules</Link>
-                        <Link to="/guides/ladakh/mobile-network-internet-connectivity" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Network Availability</Link>
+                        <Link to="/is-ladakh-safe" className="bg-white px-4 py-2 rounded-full border shadow-sm hover:border-blue-500 text-slate-700">Network Availability</Link>
                     </div>
                 </section>
 

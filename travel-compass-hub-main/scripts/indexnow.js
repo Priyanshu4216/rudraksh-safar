@@ -59,7 +59,7 @@ async function run() {
     }
 
     // IndexNow accepts up to 10,000 URLs per call
-    const batch = urlsToSubmit.slice(0, 1000);
+    const batch = urlsToSubmit.slice(0, 10000);
     console.log(`\n📤 Preparing to submit batch of ${batch.length} URLs for indexing...`);
 
     const payload = {

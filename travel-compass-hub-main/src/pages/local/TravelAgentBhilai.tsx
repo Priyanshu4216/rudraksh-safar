@@ -224,16 +224,16 @@ const TravelAgentBhilai = () => {
   const services = [
     { icon: <Plane className="w-10 h-10 text-primary mx-auto" />, title: "Flight Booking", desc: "Domestic & international flights from Raipur (RPR).", link: "/flight-booking-bhilai" },
     { icon: <Clock className="w-10 h-10 text-primary mx-auto" />, title: "Train Tickets", desc: "Confirmed seats & Tatkal assistance from Durg/Raipur.", link: "/train-booking-bhilai" },
-    { icon: <FileCheck className="w-10 h-10 text-primary mx-auto" />, title: "Passport Services", desc: "New passport & renewal assistance in Bhilai.", link: "/passport-agent-bhilai" },
+    { icon: <FileCheck className="w-10 h-10 text-primary mx-auto" />, title: "Passport Services", desc: "New passport & renewal assistance in Bhilai.", link: "/travel-services/passport-assistance" },
     { icon: <CheckCircle className="w-10 h-10 text-primary mx-auto" />, title: "Visa Assistance", desc: "99% success rate for Dubai, Thailand & Schengen.", link: "/visa-agent-bhilai" },
     { icon: <Sun className="w-10 h-10 text-primary mx-auto" />, title: "Holiday Packages", desc: "Customized family & honeymoon tours.", link: "/tour-packages-from-bhilai" },
     { icon: <Bus className="w-10 h-10 text-primary mx-auto" />, title: "Bus Booking", desc: "AC sleeper bus booking to Hyderabad & Pune.", link: "/bus-booking-bhilai" },
   ];
 
   const popularRoutes = [
-    { name: "Bhilai to Goa", type: "Domestic", price: "Starts {formatPrice(getPrice('goa')?.basePrice || 9999)}", icon: Palmtree, desc: "Sun, Sand & Sea. Flight/Train options.", link: "/package/goa" },
-    { name: "Bhilai to Kashmir", type: "Domestic", price: "Starts {formatPrice(getPrice('kashmir')?.basePrice || 9999)}", icon: Snowflake, desc: "Paradise on Earth. Houseboats & Snow.", link: "/package/kashmir" },
-    { name: "Bhilai to Manali", type: "Domestic", price: "Starts {formatPrice(getPrice('manali')?.basePrice || 9999)}", icon: Mountain, desc: "Adventure & Snow. Perfect for couples.", link: "/package/shimla-manali" },
+    { name: "Bhilai to Goa", type: "Domestic", price: "Starts {formatPrice(getPrice('goa')?.basePrice || 9999)}", icon: Palmtree, desc: "Sun, Sand & Sea. Flight/Train options.", link: "/domestic-tours/goa" },
+    { name: "Bhilai to Kashmir", type: "Domestic", price: "Starts {formatPrice(getPrice('kashmir')?.basePrice || 9999)}", icon: Snowflake, desc: "Paradise on Earth. Houseboats & Snow.", link: "/domestic-tours/kashmir" },
+    { name: "Bhilai to Manali", type: "Domestic", price: "Starts {formatPrice(getPrice('manali')?.basePrice || 9999)}", icon: Mountain, desc: "Adventure & Snow. Perfect for couples.", link: "/domestic-tours/manali" },
     { name: "Bhilai to Thailand", type: "International", price: "Starts ₹24,999", icon: Plane, desc: "Bangkok & Pattaya fun with Visa support.", link: "/international-tours/thailand" },
     { name: "Bhilai to Dubai", type: "International", price: "Starts ₹35,999", icon: Plane, desc: "Luxury, Shopping & Desert Safari.", link: "/international-tours/dubai" },
     { name: "Bhilai to Chardham", type: "Pilgrimage", price: "Customized", icon: Mountain, desc: "Sacred Yatra from Chhattisgarh.", link: "/chardham-yatra-package" },
@@ -460,13 +460,13 @@ const TravelAgentBhilai = () => {
                           <td className="py-4 px-4 font-medium text-slate-900 dark:text-white">Goa</td>
                           <td className="py-4 px-4 text-green-600 font-bold">₹8,999 - ₹18,999</td>
                           <td className="py-4 px-4">3N/4D</td>
-                          <td className="py-4 px-4"><Link to="/package/goa" className="text-primary hover:underline font-medium">View Plan</Link></td>
+                          <td className="py-4 px-4"><Link to="/domestic-tours/goa" className="text-primary hover:underline font-medium">View Plan</Link></td>
                         </tr>
                         <tr>
                           <td className="py-4 px-4 font-medium text-slate-900 dark:text-white">Kashmir</td>
                           <td className="py-4 px-4 text-green-600 font-bold">₹9,999 - ₹25,999</td>
                           <td className="py-4 px-4">5N/6D</td>
-                          <td className="py-4 px-4"><Link to="/package/kashmir" className="text-primary hover:underline font-medium">View Plan</Link></td>
+                          <td className="py-4 px-4"><Link to="/domestic-tours/kashmir" className="text-primary hover:underline font-medium">View Plan</Link></td>
                         </tr>
                         <tr>
                           <td className="py-4 px-4 font-medium text-slate-900 dark:text-white">Thailand</td>
@@ -627,7 +627,7 @@ const TravelAgentBhilai = () => {
                   <Link to="/visa-agent-bhilai" className="block p-4 bg-muted/50 rounded-xl hover:bg-primary/10 hover:text-primary transition-all text-center">
                     <span className="block font-bold">Visa Agent</span>
                   </Link>
-                  <Link to="/passport-agent-bhilai" className="block p-4 bg-muted/50 rounded-xl hover:bg-primary/10 hover:text-primary transition-all text-center">
+                  <Link to="/travel-services/passport-assistance" className="block p-4 bg-muted/50 rounded-xl hover:bg-primary/10 hover:text-primary transition-all text-center">
                     <span className="block font-bold">Passport Agent</span>
                   </Link>
                   <Link to="/flight-booking-bhilai" className="block p-4 bg-muted/50 rounded-xl hover:bg-primary/10 hover:text-primary transition-all text-center">

@@ -175,7 +175,7 @@ const DubaiItinerary5Days = () => {
                                 icon: <Sun className="w-4 h-4" />,
                                 title: "Burj Khalifa & Dubai Mall",
                                 desc: "Visit Burj Khalifa – 124th Floor (Non-Prime Hours). Free time at Dubai Mall.",
-                                link: "/dubai/burj-khalifa"
+                                link: "/international-tours/dubai"
                             },
                             {
                                 time: "Night",
@@ -210,7 +210,7 @@ const DubaiItinerary5Days = () => {
                                     "Camel ride",
                                     "Sunset photography"
                                 ],
-                                link: "/uae/desert-safari"
+                                link: "/dubai/desert-safari"
                             },
                             {
                                 time: "Evening",

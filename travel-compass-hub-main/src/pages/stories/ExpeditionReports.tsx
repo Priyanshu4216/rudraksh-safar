@@ -39,7 +39,7 @@ const ExpeditionReports = () => {
                         </div>
                         <div className="text-right">
                             <p className="text-sm font-bold">Expedition Expert</p>
-                            <Link to="/about/founder" className="text-primary hover:underline">Priyanshu (Spiti Expert)</Link>
+                            <Link to="/about-rudraksh-safar" className="text-primary hover:underline">Priyanshu (Spiti Expert)</Link>
                         </div>
                     </div>
                     

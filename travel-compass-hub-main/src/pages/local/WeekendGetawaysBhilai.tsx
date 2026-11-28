@@ -217,7 +217,7 @@ const WeekendGetawaysBhilai = () => {
                                 </h3>
                                 <p className="text-muted-foreground">
                                     The cheapest trips from Bhilai include nearby destinations like <strong>Kabirdham (Kawardha), Amarkantak, Nagpur, and local attractions like Tandula Dam</strong>.
-                                    Budget travel can start below <strong>₹1,000 for local trips</strong> and around <strong>₹4,500 for multi-day budget tour packages</strong> to <Link to="/package/shimla-manali">Manali</Link>, <Link to="/domestic-tours/goa">Goa</Link>, or <Link to="/domestic-tours/kerala">Kerala</Link> depending on the season and transport mode.
+                                    Budget travel can start below <strong>₹1,000 for local trips</strong> and around <strong>₹4,500 for multi-day budget tour packages</strong> to <Link to="/domestic-tours/manali">Manali</Link>, <Link to="/domestic-tours/goa">Goa</Link>, or <Link to="/domestic-tours/kerala">Kerala</Link> depending on the season and transport mode.
                                 </p>
                             </div>
 

@@ -364,7 +364,7 @@ const VisaAgentBhilai = () => {
                   </div>
                 </div>
                 <Button className="mt-6" variant="outline" asChild>
-                  <Link to="/passport-agent-bhilai">View Passport Services</Link>
+                  <Link to="/travel-services/passport-assistance">View Passport Services</Link>
                 </Button>
               </div>
               <Card className="border-blue-200 dark:border-blue-900 shadow-md">

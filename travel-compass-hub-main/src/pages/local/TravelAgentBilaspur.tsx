@@ -91,11 +91,11 @@ const TravelAgentBilaspur = () => {
     };
 
     const services = [
-        { icon: <Mountain className="w-10 h-10 text-primary mx-auto" />, title: "J&K Gateway Tours", desc: "Board the Udhampur SF Express (20847) from Bilaspur for onward travel to Kashmir.", link: "/package/kashmir" },
+        { icon: <Mountain className="w-10 h-10 text-primary mx-auto" />, title: "J&K Gateway Tours", desc: "Board the Udhampur SF Express (20847) from Bilaspur for onward travel to Kashmir.", link: "/domestic-tours/kashmir" },
         { icon: <Plane className="w-10 h-10 text-primary mx-auto" />, title: "International Flights", desc: "AC Cab transfers from Bilaspur to Swami Vivekananda Airport for global departures.", link: "/flight-booking-bhilai" },
         { icon: <FileCheck className="w-10 h-10 text-primary mx-auto" />, title: "Visa Processing", desc: "We manage all paperwork for Bilaspur residents traveling abroad.", link: "/visa-agent-bhilai" },
         { icon: <Clock className="w-10 h-10 text-primary mx-auto" />, title: "Train Tickets", desc: "Expert booking from SECR HQ - Bilaspur Junction (BSP).", link: "/train-booking-bhilai" },
-        { icon: <Sun className="w-10 h-10 text-primary mx-auto" />, title: "Holiday Deals", desc: "Goa, Kerala, and Rajasthan packages tailored for you.", link: "/domestic-tours" },
+        { icon: <Sun className="w-10 h-10 text-primary mx-auto" />, title: "Holiday Deals", desc: "Goa, Kerala, and Rajasthan packages tailored for you.", link: "/domestic-packages" },
         { icon: <Shield className="w-10 h-10 text-primary mx-auto" />, title: "Secure Travel", desc: "Comprehensive insurance and 24/7 support during your trip.", link: "/travel-safety" },
     ];
 

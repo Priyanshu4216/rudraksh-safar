@@ -105,7 +105,7 @@ const DubaiItinerary3Days = () => {
                     <p className="text-lg text-white/90 max-w-2xl mx-auto drop-shadow-md pb-6 hidden md:block">
                         Short on time? Whether it's a long transit layover or a quick weekend escape from India, here is how to witness the very best of Dubai in just 72 hours.
                     </p>
-                    <Link to="/international/dubai/DubaiMaster">
+                    <Link to="/international-tours/dubai">
                         <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full">
                             Explore Dubai Packages
                         </Button>
@@ -175,10 +175,10 @@ const DubaiItinerary3Days = () => {
                         If you decide to extend your layover or weekend trip, we highly recommend checking out our longer, more relaxed itineraries.
                     </p>
                     <div className="flex gap-4">
-                        <Link to="/uae/dubai-itinerary-4-days" className="text-primary font-bold hover:underline flex items-center gap-2">
+                        <Link to="/dubai-4-day-itinerary" className="text-primary font-bold hover:underline flex items-center gap-2">
                             <ArrowRight className="w-4 h-4" /> See 4-Day Itinerary
                         </Link>
-                        <Link to="/uae/dubai-itinerary-5-days" className="text-primary font-bold hover:underline flex items-center gap-2">
+                        <Link to="/dubai-5-day-itinerary" className="text-primary font-bold hover:underline flex items-center gap-2">
                             <ArrowRight className="w-4 h-4" /> See 5-Day Itinerary
                         </Link>
                     </div>

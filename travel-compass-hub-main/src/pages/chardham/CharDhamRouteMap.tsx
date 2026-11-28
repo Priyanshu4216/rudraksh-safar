@@ -163,8 +163,8 @@ const CharDhamRouteMap = () => {
                             <div>
                                 <h2 className="text-3xl font-bold mb-4">Essential Internal Links for Yatra Planning</h2>
                                 <div className="flex flex-wrap gap-4 mt-4">
-                                    <Link to="/chardham/KedarnathTemple" className="bg-white border text-blue-600 px-4 py-2 rounded-full hover:bg-blue-50 font-medium tracking-wide">Kedarnath Guide</Link>
-                                    <Link to="/chardham/CharDhamRegistration" className="bg-white border text-blue-600 px-4 py-2 rounded-full hover:bg-blue-50 font-medium tracking-wide">Yatra Registration</Link>
+                                    <Link to="/chardham/kedarnath-temple" className="bg-white border text-blue-600 px-4 py-2 rounded-full hover:bg-blue-50 font-medium tracking-wide">Kedarnath Guide</Link>
+                                    <Link to="/chardham-yatra-registration-process" className="bg-white border text-blue-600 px-4 py-2 rounded-full hover:bg-blue-50 font-medium tracking-wide">Yatra Registration</Link>
                                     <Link to="/chardham-yatra-package" className="bg-white border text-blue-600 px-4 py-2 rounded-full hover:bg-blue-50 font-medium tracking-wide">Explore Tour Packages</Link>
                                 </div>
                             </div>

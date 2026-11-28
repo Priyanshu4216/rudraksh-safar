@@ -269,7 +269,7 @@ const WhereToGoFromBhilai = () => {
                                         </div>
                                         <div className="mt-8 text-center">
                                             <Button variant="secondary" asChild>
-                                                <a href="/cheapest-trips-from-bhilai">View Full Budget Guide</a>
+                                                <a href="/tour-packages-from-bhilai">View Full Budget Guide</a>
                                             </Button>
                                         </div>
                                     </CardContent>
@@ -294,7 +294,7 @@ const WhereToGoFromBhilai = () => {
                                         <h3 className="font-bold text-xl mb-2">Dubai</h3>
                                         <p className="text-sm text-muted-foreground">Direct connections available. Luxury shopping & desert safari.</p>
                                     </a>
-                                    <a href="/visa/vietnam" className="block p-6 bg-card border rounded-xl hover:shadow-lg transition-all">
+                                    <a href="/international-tours/vietnam" className="block p-6 bg-card border rounded-xl hover:shadow-lg transition-all">
                                         <h3 className="font-bold text-xl mb-2">Vietnam</h3>
                                         <p className="text-sm text-muted-foreground">Trending in 2026. Cheap & Beautiful.</p>
                                     </a>

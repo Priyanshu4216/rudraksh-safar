@@ -261,7 +261,7 @@ const CharDhamPrice = () => {
                         <section className="bg-orange-50/50 dark:bg-orange-950/20 border-l-4 border-orange-500 p-6 md:p-8 rounded-r-xl">
                             <h2 className="text-2xl font-bold mb-4 font-serif text-foreground">Final Verification</h2>
                             <p className="text-lg text-foreground/80 leading-relaxed">
-                                A high-quality, perfectly managed <strong>11-Day Char Dham Yatra cost from Haridwar sits around ₹45,000 per person</strong>. This includes a private Innova, verified 3-star accommodations, daily meals, and VIP Darshan slips. Any "cheap" package offering the trip for ₹20,000 will inevitably put you in unsafe tempos and unregulated dorms. Read our <Link to="/chardham/CharDhamRegistration" className="font-bold underline text-primary">Registration Guide</Link> before booking any tickets.
+                                A high-quality, perfectly managed <strong>11-Day Char Dham Yatra cost from Haridwar sits around ₹45,000 per person</strong>. This includes a private Innova, verified 3-star accommodations, daily meals, and VIP Darshan slips. Any "cheap" package offering the trip for ₹20,000 will inevitably put you in unsafe tempos and unregulated dorms. Read our <Link to="/chardham-yatra-registration-process" className="font-bold underline text-primary">Registration Guide</Link> before booking any tickets.
                             </p>
                         </section>
 
@@ -279,7 +279,7 @@ const CharDhamPrice = () => {
                             <p className="text-muted-foreground mb-6 text-sm">
                                 Avoid the devastating stress of finding hotels in the mountains. Book a unified, pre-arranged, and verified Char Dham Yatra with us.
                             </p>
-                            <Link to="/chardham/CharDhamPillar" className="w-full">
+                            <Link to="/chardham-yatra-package" className="w-full">
                                 <Button className="w-full text-lg h-12 mb-3 bg-orange-600 hover:bg-orange-700">View Yatra Packages</Button>
                             </Link>
                             <a href="https://wa.me/919203650311?text=Hi, I need an honest pricing quote for my upcoming Char Dham Yatra." target="_blank" rel="noreferrer">
@@ -294,22 +294,22 @@ const CharDhamPrice = () => {
                             <h4 className="font-bold text-lg mb-4 text-primary">Himalayan Guides</h4>
                             <ul className="space-y-3 text-sm font-medium text-muted-foreground">
                                 <li>
-                                    <Link to="/chardham/KedarnathTemple" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/chardham/kedarnath-temple" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> Kedarnath Temple Guide
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/chardham/BadrinathTemple" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/chardham/badrinath-temple" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> Badrinath Temple Guide
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/chardham/CharDhamRouteMap" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/chardham-yatra-route-map" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> View Yatra Route Map
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/domestic/kashmir/KashmirTripCost" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/tours/kashmir" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> Compare: Kashmir Cost
                                     </Link>
                                 </li>

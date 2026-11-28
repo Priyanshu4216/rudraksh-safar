@@ -23,7 +23,7 @@ const destinations = [
     avgTemp: '25°C',
     rainfall: 'Very Low',
     icon: Sun,
-    link: '/international/dubai/DubaiMaster',
+    link: '/international-tours/dubai',
   },
   {
     name: 'Thailand',
@@ -49,7 +49,7 @@ const destinations = [
     avgTemp: '27°C',
     rainfall: 'Moderate',
     icon: Cloud,
-    link: '/international/singapore',
+    link: '/international-tours/singapore',
   },
   {
     name: 'Bali',
@@ -62,7 +62,7 @@ const destinations = [
     avgTemp: '27°C',
     rainfall: 'Low in dry season',
     icon: Sun,
-    link: '/international/bali',
+    link: '/international-tours/bali',
   },
   {
     name: 'Maldives',
@@ -75,7 +75,7 @@ const destinations = [
     avgTemp: '29°C',
     rainfall: 'Low in winter',
     icon: Sun,
-    link: '/international/maldives',
+    link: '/international-packages',
   },
   {
     name: 'Kashmir',
@@ -88,7 +88,7 @@ const destinations = [
     avgTemp: '15-20°C',
     rainfall: 'Moderate',
     icon: Sun,
-    link: '/domestic/kashmir/KashmirMaster',
+    link: '/domestic-tours/kashmir',
   },
   {
     name: 'Ladakh',
@@ -101,7 +101,7 @@ const destinations = [
     avgTemp: '15°C',
     rainfall: 'Very Low',
     icon: Sun,
-    link: '/domestic/ladakh/LadakhMaster',
+    link: '/domestic-tours/ladakh',
   },
   {
     name: 'Andaman',
@@ -114,7 +114,7 @@ const destinations = [
     avgTemp: '28°C',
     rainfall: 'Heavy in monsoon',
     icon: Sun,
-    link: '/domestic/andaman/AndamanMaster',
+    link: '/domestic-tours/andaman',
   }
 ];
 
@@ -192,7 +192,7 @@ const BestTimeToVisit = () => {
         title="Best Time to Visit Popular Destinations | Monthly Travel Guide"
         description="Find the best time to visit Dubai, Thailand, Singapore, Bali, Maldives, Europe & more. Month-wise weather guide, festivals, and travel tips for all destinations."
         keywords="best time to visit dubai, when to visit thailand, best time to visit bali, best travel season, peak tourist season, shoulder season travel"
-        canonicalUrl="https://rudrakshsafar.com/BestTimeToVisit"
+        canonicalUrl="https://rudrakshsafar.com/best-time-to-visit"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "FAQPage",
@@ -269,17 +269,17 @@ const BestTimeToVisit = () => {
               <div className="max-w-4xl mx-auto space-y-6">
                 <div className="border-l-4 border-primary pl-4 bg-muted/30 p-4 rounded-r-lg">
                   <h3 className="font-bold text-xl mb-1">January — Winter Escapes & Shopping</h3>
-                  <p className="text-muted-foreground">Best for <Link to="/international/dubai/DubaiMaster" className="text-teal-600 hover:underline">Dubai</Link> (Dubai Shopping Festival), <Link to="/international/thailand" className="text-teal-600 hover:underline">Thailand</Link> beaches, and experiencing stunning snowfall in <Link to="/domestic/kashmir/KashmirMaster" className="text-teal-600 hover:underline">Kashmir</Link>.</p>
+                  <p className="text-muted-foreground">Best for <Link to="/international-tours/dubai" className="text-teal-600 hover:underline">Dubai</Link> (Dubai Shopping Festival), <Link to="/destinations/thailand" className="text-teal-600 hover:underline">Thailand</Link> beaches, and experiencing stunning snowfall in <Link to="/domestic-tours/kashmir" className="text-teal-600 hover:underline">Kashmir</Link>.</p>
                 </div>
 
                 <div className="border-l-4 border-primary pl-4 bg-muted/30 p-4 rounded-r-lg">
                   <h3 className="font-bold text-xl mb-1">February — Romantic Beach Holidays</h3>
-                  <p className="text-muted-foreground">Perfect dry warm weather in the <Link to="/international/maldives" className="text-teal-600 hover:underline">Maldives</Link> and <Link to="/domestic/andaman/AndamanMaster" className="text-teal-600 hover:underline">Andaman Islands</Link>. Ideal for Valentine's getaways before the extreme summer heat arrives.</p>
+                  <p className="text-muted-foreground">Perfect dry warm weather in the <Link to="/international-packages" className="text-teal-600 hover:underline">Maldives</Link> and <Link to="/domestic-tours/andaman" className="text-teal-600 hover:underline">Andaman Islands</Link>. Ideal for Valentine's getaways before the extreme summer heat arrives.</p>
                 </div>
 
                 <div className="border-l-4 border-primary pl-4 bg-muted/30 p-4 rounded-r-lg">
                   <h3 className="font-bold text-xl mb-1">March — Spring Blooms & Culture</h3>
-                  <p className="text-muted-foreground">Catch the dramatic Nyepi (Day of Silence) festival in <Link to="/international/bali" className="text-teal-600 hover:underline">Bali</Link>, or witness the beautiful late winter conditions across North India and Nepal.</p>
+                  <p className="text-muted-foreground">Catch the dramatic Nyepi (Day of Silence) festival in <Link to="/international-tours/bali" className="text-teal-600 hover:underline">Bali</Link>, or witness the beautiful late winter conditions across North India and Nepal.</p>
                 </div>
 
                 <div className="border-l-4 border-primary pl-4 bg-muted/30 p-4 rounded-r-lg">
@@ -289,7 +289,7 @@ const BestTimeToVisit = () => {
 
                 <div className="border-l-4 border-primary pl-4 bg-muted/30 p-4 rounded-r-lg">
                   <h3 className="font-bold text-xl mb-1">May & June — High Altitude Summer Starts</h3>
-                  <p className="text-muted-foreground">The ultimate time for a <Link to="/domestic/ladakh/LadakhMaster" className="text-teal-600 hover:underline">Ladakh road trip</Link> or Himalayan treks as mountain passes clear of snow. <Link to="/international/singapore" className="text-teal-600 hover:underline">Singapore</Link> also enters peak tourist shopping season.</p>
+                  <p className="text-muted-foreground">The ultimate time for a <Link to="/domestic-tours/ladakh" className="text-teal-600 hover:underline">Ladakh road trip</Link> or Himalayan treks as mountain passes clear of snow. <Link to="/international-tours/singapore" className="text-teal-600 hover:underline">Singapore</Link> also enters peak tourist shopping season.</p>
                 </div>
               </div>
 
@@ -377,25 +377,25 @@ const BestTimeToVisit = () => {
                   </thead>
                   <tbody className="divide-y text-sm">
                     <tr className="hover:bg-muted/30 transition-colors">
-                      <td className="p-4 font-bold"><Link to="/international/dubai/DubaiMaster" className="hover:text-primary">Dubai, UAE</Link></td>
+                      <td className="p-4 font-bold"><Link to="/international-tours/dubai" className="hover:text-primary">Dubai, UAE</Link></td>
                       <td className="p-4 text-green-600 font-medium">November — March</td>
                       <td className="p-4 text-red-500">June — August</td>
                       <td className="p-4 text-muted-foreground">Luxury, Shopping, Family</td>
                     </tr>
                     <tr className="hover:bg-muted/30 transition-colors bg-background">
-                      <td className="p-4 font-bold"><Link to="/international/thailand" className="hover:text-primary">Thailand</Link></td>
+                      <td className="p-4 font-bold"><Link to="/destinations/thailand" className="hover:text-primary">Thailand</Link></td>
                       <td className="p-4 text-green-600 font-medium">November — February</td>
                       <td className="p-4 text-red-500">May — October (Monsoon)</td>
                       <td className="p-4 text-muted-foreground">Beaches, Nightlife, Culture</td>
                     </tr>
                     <tr className="hover:bg-muted/30 transition-colors">
-                      <td className="p-4 font-bold"><Link to="/international/bali" className="hover:text-primary">Bali, Indonesia</Link></td>
+                      <td className="p-4 font-bold"><Link to="/international-tours/bali" className="hover:text-primary">Bali, Indonesia</Link></td>
                       <td className="p-4 text-green-600 font-medium">April — October</td>
                       <td className="p-4 text-red-500">December — March</td>
                       <td className="p-4 text-muted-foreground">Honeymoon, Temples, Surf</td>
                     </tr>
                     <tr className="hover:bg-muted/30 transition-colors bg-background">
-                      <td className="p-4 font-bold"><Link to="/domestic/ladakh/LadakhMaster" className="hover:text-primary">Ladakh, India</Link></td>
+                      <td className="p-4 font-bold"><Link to="/domestic-tours/ladakh" className="hover:text-primary">Ladakh, India</Link></td>
                       <td className="p-4 text-green-600 font-medium">June — September</td>
                       <td className="p-4 text-red-500">November — April (Snow)</td>
                       <td className="p-4 text-muted-foreground">Roadtrips, Adventure, Monasteries</td>
@@ -433,7 +433,7 @@ const BestTimeToVisit = () => {
                   Many tourists make massive packing mistakes by not understanding regional weather phenomena, particularly the Southeast Asian monsoon (generally May to October).
                 </p>
                 <ul className="space-y-4 text-lg text-muted-foreground">
-                  <li><strong>Brief Showers, High Humidity:</strong> In places like <Link to="/international/thailand" className="text-primary hover:underline">Phuket</Link> and <Link to="/international/bali" className="text-primary hover:underline">Bali</Link>, heavy downpours typically last for just 1-2 hours in the late afternoon. Packing lightweight, quick-dry clothing and utilizing <Link to="/travel-checklist" className="text-primary hover:underline">travel packing hacks</Link> is essential.</li>
+                  <li><strong>Brief Showers, High Humidity:</strong> In places like <Link to="/destinations/thailand" className="text-primary hover:underline">Phuket</Link> and <Link to="/international-tours/bali" className="text-primary hover:underline">Bali</Link>, heavy downpours typically last for just 1-2 hours in the late afternoon. Packing lightweight, quick-dry clothing and utilizing <Link to="/travel-checklist" className="text-primary hover:underline">travel packing hacks</Link> is essential.</li>
                   <li><strong>Lush Scenery:</strong> The rains turn the rice terraces of Ubud and the jungles of Northern Thailand into vibrant, breathtaking emerald landscapes, perfect for photography.</li>
                   <li><strong>Cultural Timing:</strong> Planning your trip around events like the massive <strong>Songkran Festival</strong> (April) means you'll be actively participating in massive water fights, acting as a direct counter-measure to the intense Southeast Asian summer heat.</li>
                 </ul>
@@ -454,10 +454,10 @@ const BestTimeToVisit = () => {
             <div className="px-4">
               <h3 className="text-2xl font-bold mb-6 text-foreground">Helpful Travel Guides</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                <Link to="/international/thailand/guides" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">
+                <Link to="/destinations/thailand" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">
                   🇹🇭 Thailand Travel Guide
                 </Link>
-                <Link to="/international/dubai/DubaiMaster" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">
+                <Link to="/international-tours/dubai" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">
                   🌆 Dubai Travel Guide
                 </Link>
                 <Link to="/budget-tour-packages" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm block">

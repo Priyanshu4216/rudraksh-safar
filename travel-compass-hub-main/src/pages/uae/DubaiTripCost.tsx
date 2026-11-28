@@ -282,7 +282,7 @@ const DubaiTripCost = () => {
                             <p className="text-muted-foreground mb-6 text-sm">
                                 Skip the stress of budgeting and piecing together bookings. Get a fixed-price, fully customized Dubai package from India.
                             </p>
-                            <Link to="/international/dubai/DubaiMaster" className="w-full">
+                            <Link to="/international-tours/dubai" className="w-full">
                                 <Button className="w-full text-lg h-12 mb-3">View Dubai Packages</Button>
                             </Link>
                             <a href="https://wa.me/919203650311?text=Hi, I want to know the latest Dubai package pricing." target="_blank" rel="noreferrer">
@@ -317,7 +317,7 @@ const DubaiTripCost = () => {
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/family-holiday-packages" className="flex items-center gap-2 hover:text-primary transition-colors">
+                                    <Link to="/family-tour-packages" className="flex items-center gap-2 hover:text-primary transition-colors">
                                         <ArrowRight className="w-4 h-4" /> Family Travel Hacks
                                     </Link>
                                 </li>

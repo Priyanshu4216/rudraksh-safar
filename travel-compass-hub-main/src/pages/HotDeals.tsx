@@ -187,7 +187,7 @@ const HotDeals = () => {
                   className="rounded-full"
                   asChild
                 >
-                  <Link to="/package/thailand">View Pattaya Deal</Link>
+                  <Link to="/destinations/thailand">View Pattaya Deal</Link>
                 </Button>
               </div>
             </div>

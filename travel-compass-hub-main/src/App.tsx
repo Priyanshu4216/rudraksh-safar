@@ -3,7 +3,12 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Suspense, lazy, useEffect } from "react";
-import { BrowserRouter, Routes, Route, useNavigate, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useNavigate, Navigate, useParams } from "react-router-dom";
+
+const UaeToDubaiRedirect = () => {
+  const { slug } = useParams<{ slug: string }>();
+  return <Navigate to={slug ? `/dubai/${slug}` : "/international-tours/dubai"} replace />;
+};
 import { ThemeProvider } from "./components/ThemeProvider";
 import { CurrencyProvider } from "./contexts/CurrencyContext";
 import ScrollToTop from "./components/ScrollToTop";
@@ -373,6 +378,7 @@ const PackagesPage = lazy(() => import("./pages/domestic/kumbh/PackagesPage"));
 const KumbhPackageDetailPage = lazy(() => import("./pages/domestic/kumbh/KumbhPackageDetailPage"));
 const ChhattisgarhStateLandingPage = lazy(() => import("./pages/domestic/kumbh/ChhattisgarhStateLandingPage"));
 const CityPackagePage = lazy(() => import("./pages/domestic/kumbh/CityPackagePage"));
+const StatePackagePage = lazy(() => import("./pages/domestic/kumbh/StatePackagePage"));
 const queryClient = new QueryClient();
 
 
@@ -430,6 +436,7 @@ const App = () => (
                     <Route path="/kumbh-mela-2027/dos-and-donts" element={<DosAndDontsPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/packages" element={<PackagesPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/packages/chhattisgarh" element={<ChhattisgarhStateLandingPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/packages/state/:stateSlug" element={<StatePackagePage lang="en" />} />
                     <Route path="/kumbh-mela-2027/packages/haridwar-kumbh-darshan-1n-2d" element={<KumbhPackageDetailPage slug="haridwar-kumbh-darshan-1n-2d" lang="en" />} />
                     <Route path="/kumbh-mela-2027/packages/haridwar-kumbh-mela-2n-3d" element={<KumbhPackageDetailPage slug="haridwar-kumbh-mela-2n-3d" lang="en" />} />
                     <Route path="/kumbh-mela-2027/packages/kumbh-devprayag-3n-4d" element={<KumbhPackageDetailPage slug="kumbh-devprayag-3n-4d" lang="en" />} />
@@ -453,6 +460,7 @@ const App = () => (
                     <Route path="/hi/kumbh-mela-2027/dos-and-donts" element={<DosAndDontsPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/packages" element={<PackagesPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/packages/chhattisgarh" element={<ChhattisgarhStateLandingPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/packages/state/:stateSlug" element={<StatePackagePage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/packages/haridwar-kumbh-darshan-1n-2d" element={<KumbhPackageDetailPage slug="haridwar-kumbh-darshan-1n-2d" lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/packages/haridwar-kumbh-mela-2n-3d" element={<KumbhPackageDetailPage slug="haridwar-kumbh-mela-2n-3d" lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/packages/kumbh-devprayag-3n-4d" element={<KumbhPackageDetailPage slug="kumbh-devprayag-3n-4d" lang="hi" />} />
@@ -693,7 +701,7 @@ const App = () => (
                     <Route path="/dubai/:slug" element={<AttractionPage />} />
                     <Route path="/abu-dhabi/:slug" element={<AttractionPage />} />
                     {/* Redirect Legacy if needed or just keep /uae as fallback if links exist */}
-                    <Route path="/uae/:slug" element={<Navigate to="/dubai/:slug" replace />} />
+                    <Route path="/uae/:slug" element={<UaeToDubaiRedirect />} />
 
                     {/* Bilaspur Master Silo */}
                     <Route path="/bilaspur" element={<BilaspurHub />} />

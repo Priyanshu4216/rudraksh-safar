@@ -134,7 +134,7 @@ const BudgetTourPackages = () => {
                             <div className="bg-muted/20 p-6 rounded-2xl border border-border flex flex-col justify-center">
                                 <h2 className="text-xl font-bold text-foreground mb-3">How to Travel on a Budget from India</h2>
                                 <p className="text-muted-foreground leading-relaxed">
-                                    The secret to traveling from India on a budget is combining off-season bookings with low-cost carriers. For domestic trips, <Link to="/domestic-tours/himachal" className="text-teal-600 hover:underline inline-block">Himachal via Volvo</Link> offers great value. For international, <Link to="/international-tours/thailand" className="text-teal-600 hover:underline inline-block">Thailand</Link> and <Link to="/international-tours/dubai" className="text-teal-600 hover:underline inline-block">Dubai</Link> provide the cheapest flight routes and high currency value.
+                                    The secret to traveling from India on a budget is combining off-season bookings with low-cost carriers. For domestic trips, <Link to="/domestic-packages" className="text-teal-600 hover:underline inline-block">Himachal via Volvo</Link> offers great value. For international, <Link to="/international-tours/thailand" className="text-teal-600 hover:underline inline-block">Thailand</Link> and <Link to="/international-tours/dubai" className="text-teal-600 hover:underline inline-block">Dubai</Link> provide the cheapest flight routes and high currency value.
                                 </p>
                             </div>
                         </div>
@@ -211,7 +211,7 @@ const BudgetTourPackages = () => {
                     <div className="container mx-auto px-4">
                         <h2 className="text-3xl font-bold text-center mb-12">Hit Budget Packages</h2>
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
-                            <Link to="/domestic-tours/himachal" className="group block bg-card rounded-2xl overflow-hidden shadow-sm border hover:shadow-lg transition-all">
+                            <Link to="/domestic-packages" className="group block bg-card rounded-2xl overflow-hidden shadow-sm border hover:shadow-lg transition-all">
                                 <div className="h-40 overflow-hidden">
                                     <img src="https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?auto=format&fit=webp&w=600&q=80" alt="Himachal Pradesh Budget Volvo Trip Manali Rohtang" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                                 </div>
@@ -285,15 +285,15 @@ const BudgetTourPackages = () => {
                                         <div className="flex items-start gap-4">
                                             <span className="text-3xl mt-1">🏔️</span>
                                             <div>
-                                                <Link to="/domestic-tours/himachal" className="text-xl font-bold hover:text-teal-600 transition-colors mb-2 block">Himachal Volvo Packages (Manali & Kasol)</Link>
-                                                <p className="text-muted-foreground text-sm leading-relaxed">Explore the pristine Himalayas without breaking the bank using our highly optimized overnight AC sleeper Volvo buses directly from Delhi to Manali or Shimla. Our <Link to="/domestic-tours/himachal" className="text-teal-600 hover:underline">Himachal budget tours</Link> focus on comfortable 3-star mountain view hotels, walking tours of Old Manali, and shared transport to Rohtang Pass or Solang Valley. Enjoy breathtaking snow-capped peaks and vibrant hippie cafes in Kasol while keeping entirely within your student or family travel budget limitations.</p>
+                                                <Link to="/domestic-packages" className="text-xl font-bold hover:text-teal-600 transition-colors mb-2 block">Himachal Volvo Packages (Manali & Kasol)</Link>
+                                                <p className="text-muted-foreground text-sm leading-relaxed">Explore the pristine Himalayas without breaking the bank using our highly optimized overnight AC sleeper Volvo buses directly from Delhi to Manali or Shimla. Our <Link to="/domestic-packages" className="text-teal-600 hover:underline">Himachal budget tours</Link> focus on comfortable 3-star mountain view hotels, walking tours of Old Manali, and shared transport to Rohtang Pass or Solang Valley. Enjoy breathtaking snow-capped peaks and vibrant hippie cafes in Kasol while keeping entirely within your student or family travel budget limitations.</p>
                                             </div>
                                         </div>
                                         <div className="flex items-start gap-4">
                                             <span className="text-3xl mt-1">🛕</span>
                                             <div>
                                                 <Link to="/chardham-yatra-package" className="text-xl font-bold hover:text-teal-600 transition-colors mb-2 block">Affordable Char Dham & Pilgrimage</Link>
-                                                <p className="text-muted-foreground text-sm leading-relaxed">Spiritual journeys should never be an economic burden. Our highly engineered <Link to="/chardham-yatra-package" className="text-teal-600 hover:underline">Char Dham Yatra packages</Link> leverage government-approved group departures, economical dharamshala stays, and shared tempos to drastically lower per-head pilgrimage costs. By streamlining the <Link to="/char-dham/registration" className="text-teal-600 hover:underline">registration process</Link> and mapping daily walking routes for Kedarnath and Badrinath carefully, we eliminate middle-man fees, ensuring your divine Himalayan yatra remains both utterly seamless and profoundly affordable.</p>
+                                                <p className="text-muted-foreground text-sm leading-relaxed">Spiritual journeys should never be an economic burden. Our highly engineered <Link to="/chardham-yatra-package" className="text-teal-600 hover:underline">Char Dham Yatra packages</Link> leverage government-approved group departures, economical dharamshala stays, and shared tempos to drastically lower per-head pilgrimage costs. By streamlining the <Link to="/chardham-yatra-registration-process" className="text-teal-600 hover:underline">registration process</Link> and mapping daily walking routes for Kedarnath and Badrinath carefully, we eliminate middle-man fees, ensuring your divine Himalayan yatra remains both utterly seamless and profoundly affordable.</p>
                                             </div>
                                         </div>
                                     </div>
@@ -364,7 +364,7 @@ const BudgetTourPackages = () => {
                                             <td className="p-4 text-green-600 font-medium">Very Low (Train + Hostels)</td>
                                         </tr>
                                         <tr className="hover:bg-muted/50 transition-colors">
-                                            <td className="p-4 font-medium"><Link to="/domestic-tours/himachal" className="text-teal-600 hover:underline">Himachal Pradesh</Link></td>
+                                            <td className="p-4 font-medium"><Link to="/domestic-packages" className="text-teal-600 hover:underline">Himachal Pradesh</Link></td>
                                             <td className="p-4">Mountains, Adventure, Snow</td>
                                             <td className="p-4">5-6 Days</td>
                                             <td className="p-4 text-green-600 font-medium">Very Low (Volvo Buses)</td>
@@ -401,7 +401,7 @@ const BudgetTourPackages = () => {
                                 <div className="space-y-6">
                                     <div className="bg-teal-950/50 p-6 rounded-xl border border-teal-800 backdrop-blur-sm">
                                         <h3 className="text-xl font-bold text-teal-300 mb-2">1. Target the Shoulder Season</h3>
-                                        <p className="text-teal-100/80 leading-relaxed">Avoid traveling during peak school holidays or New Year weeks. The months immediately before or after peak season offer a 30% drop in flight and hotel rates, with almost identical weather conditions. Check our <Link to="/BestTimeToVisit" className="text-white underline hover:text-teal-200">Best Time To Visit Guide</Link> for specifics.</p>
+                                        <p className="text-teal-100/80 leading-relaxed">Avoid traveling during peak school holidays or New Year weeks. The months immediately before or after peak season offer a 30% drop in flight and hotel rates, with almost identical weather conditions. Check our <Link to="/best-time-to-visit" className="text-white underline hover:text-teal-200">Best Time To Visit Guide</Link> for specifics.</p>
                                     </div>
                                     <div className="bg-teal-950/50 p-6 rounded-xl border border-teal-800 backdrop-blur-sm">
                                         <h3 className="text-xl font-bold text-teal-300 mb-2">2. Use Night Trains or Overnight Buses</h3>
@@ -413,7 +413,7 @@ const BudgetTourPackages = () => {
                                     </div>
                                     <div className="bg-teal-950/50 p-6 rounded-xl border border-teal-800 backdrop-blur-sm">
                                         <h3 className="text-xl font-bold text-teal-300 mb-2">4. Pack Regional Currencies Smartly</h3>
-                                        <p className="text-teal-100/80 leading-relaxed">International budget travelers lose up to 10% of their money to Forex counter markup at airports! Instead, consult our <Link to="/CurrencyGuide" className="text-white underline hover:text-teal-200">Forex & Currency Guide</Link> to carry the right multi-currency cards with zero markup.</p>
+                                        <p className="text-teal-100/80 leading-relaxed">International budget travelers lose up to 10% of their money to Forex counter markup at airports! Instead, consult our <Link to="/currency-guide" className="text-white underline hover:text-teal-200">Forex & Currency Guide</Link> to carry the right multi-currency cards with zero markup.</p>
                                     </div>
                                 </div>
                             </div>
@@ -433,7 +433,7 @@ const BudgetTourPackages = () => {
                     <div className="container mx-auto px-4 max-w-5xl">
                         <h3 className="text-2xl font-bold mb-6 text-foreground">Helpful Budget Travel Guides</h3>
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-                            <Link to="/best-time-to-visit-goa" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm">
+                            <Link to="/destinations/goa" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm">
                                 🏖️ Best Time to Visit Goa
                             </Link>
                             <Link to="/budget-tour-packages" className="px-4 py-3 bg-card border rounded-lg text-sm text-center hover:bg-teal-50 hover:border-teal-200 transition-all font-medium text-muted-foreground hover:text-teal-700 shadow-sm">

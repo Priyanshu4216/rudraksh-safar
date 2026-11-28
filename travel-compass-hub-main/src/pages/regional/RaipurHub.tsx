@@ -59,7 +59,7 @@ const RaipurHub = () => {
                             <p className="flex justify-between"><span>Best Time:</span> <strong>June - Sep</strong></p>
                         </div>
                         <Button asChild className="w-full" variant="secondary">
-                            <Link to="/tour-packages-from-raipur/spiti-valley">View Raipur ↔ Spiti Guide</Link>
+                            <Link to="/spiti-valley-tour-package">View Raipur ↔ Spiti Guide</Link>
                         </Button>
                     </div>
 
@@ -73,7 +73,7 @@ const RaipurHub = () => {
                             <p className="flex justify-between"><span>Best Time:</span> <strong>April - Nov</strong></p>
                         </div>
                         <Button asChild className="w-full" variant="secondary">
-                            <Link to="/tour-packages-from-raipur/kashmir">View Raipur ↔ Kashmir Guide</Link>
+                            <Link to="/domestic-tours/kashmir-from-raipur">View Raipur ↔ Kashmir Guide</Link>
                         </Button>
                     </div>
 
@@ -87,7 +87,7 @@ const RaipurHub = () => {
                             <p className="flex justify-between"><span>Best Time:</span> <strong>May - Oct</strong></p>
                         </div>
                         <Button asChild className="w-full" variant="secondary">
-                            <Link to="/tour-packages-from-raipur/ladakh">View Raipur ↔ Ladakh Guide</Link>
+                            <Link to="/domestic-tours/ladakh">View Raipur ↔ Ladakh Guide</Link>
                         </Button>
                     </div>
 

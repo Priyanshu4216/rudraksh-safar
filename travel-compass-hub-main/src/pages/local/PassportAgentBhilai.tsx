@@ -69,7 +69,7 @@ const PassportAgentBhilai = () => {
                     <div className="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1974')] bg-cover bg-center"></div>
                     <div className="container mx-auto px-4 relative z-10 text-center">
                         <div className="flex justify-center mb-6">
-                            <Breadcrumbs items={[{ label: 'Home', path: '/' }, { label: 'Passport Agent', path: '/passport-agent-bhilai' }]} />
+                            <Breadcrumbs items={[{ label: 'Home', path: '/' }, { label: 'Passport Agent', path: '/travel-services/passport-assistance' }]} />
                         </div>
                         <div className="inline-flex items-center gap-2 bg-blue-800 border border-blue-700 px-4 py-1.5 rounded-full mb-6">
                             <BookOpen className="w-4 h-4 text-blue-300" />

@@ -119,7 +119,7 @@ const ThailandCityGuide = () => {
                             </div>
                             {city.id === 'pattaya' ? (
                                 <Button className="w-full bg-orange-600 hover:bg-orange-700 text-white rounded-full h-12 text-lg" asChild>
-                                    <Link to="/package/thailand">View Pattaya Package</Link>
+                                    <Link to="/destinations/thailand">View Pattaya Package</Link>
                                 </Button>
                             ) : (
                                 <Button className="w-full bg-orange-600 hover:bg-orange-700 text-white rounded-full h-12 text-lg" asChild>

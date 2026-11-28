@@ -287,7 +287,7 @@ const PackageDetails = ({ packageIdOverride }: PackageDetailsProps = {}) => {
         title={seoTitle}
         description={seoDescription}
         keywords={`${pkg.title} tour package, ${pkg.title} tour packages from ${HOME_CITY}, ${pkg.location} tour from ${HOME_CITY}, ${pkg.tag} tour package, ${budgetKeywords}, best time to visit ${pkg.location}, ${pkg.famousPlaces.slice(0, 4).join(', ')}${extraSeoKeywords ? `, ${extraSeoKeywords}` : ''}`}
-        canonicalUrl={`https://rudrakshsafar.com/packages/${pkg.id}`}
+        canonicalUrl={`https://rudrakshsafar.com/package/${pkg.id}`}
         ogImage={pkg.image}
         ogType="product"
         structuredData={structuredData}

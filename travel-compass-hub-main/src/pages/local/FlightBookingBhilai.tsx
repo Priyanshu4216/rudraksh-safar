@@ -412,7 +412,7 @@ const FlightBookingBhilai = () => {
                                 <Link to="/visa-agent-bhilai">Visa Assistance</Link>
                             </Button>
                             <Button variant="outline" asChild className="rounded-full">
-                                <Link to="/passport-agent-bhilai">Passport Services</Link>
+                                <Link to="/travel-services/passport-assistance">Passport Services</Link>
                             </Button>
                             <Button variant="outline" asChild className="rounded-full">
                                 <Link to="/tour-packages-from-bhilai/international-tours">International Packages</Link>

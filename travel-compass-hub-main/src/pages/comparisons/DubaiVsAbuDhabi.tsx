@@ -113,10 +113,10 @@ const DubaiVsAbuDhabi = () => {
                                     <tr>
                                         <td className="p-4 font-bold flex items-center gap-2"><Palmtree className="w-4 h-4" /> Must-Dos</td>
                                         <td className="p-4">
-                                            <Link to="/uae/burj-khalifa" className="underline text-blue-600">Burj Khalifa</Link>, Desert Safari, Palm Jumeirah.
+                                            <Link to="/international-tours/dubai" className="underline text-blue-600">Burj Khalifa</Link>, Desert Safari, Palm Jumeirah.
                                         </td>
                                         <td className="p-4">
-                                            <Link to="/uae/sheikh-zayed-mosque" className="underline text-emerald-600">Grand Mosque</Link>, <Link to="/uae/ferrari-world" className="underline text-emerald-600">Ferrari World</Link>.
+                                            <Link to="/international-tours/dubai" className="underline text-emerald-600">Grand Mosque</Link>, <Link to="/international-tours/dubai" className="underline text-emerald-600">Ferrari World</Link>.
                                         </td>
                                     </tr>
                                 </tbody>

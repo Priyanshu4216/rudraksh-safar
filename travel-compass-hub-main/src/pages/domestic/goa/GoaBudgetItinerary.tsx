@@ -114,9 +114,9 @@ const GoaBudgetItinerary = () => {
             <ContentSection className="border-t">
                 <h4 className="font-bold mb-4">Related Links</h4>
                 <div className="flex flex-wrap gap-4 text-indigo-600">
-                    <Link to="/domestic-tours/goa-from-bhilai" className="hover:underline">Main Goa Guide</Link>
+                    <Link to="/domestic-tours/goa" className="hover:underline">Main Goa Guide</Link>
                     <Link to="/domestic-tours/goa-trip-under-10000" className="hover:underline">Cost Breakdown</Link>
-                    <Link to="/domestic-tours/goa-package-from-durg" className="hover:underline">Train Info</Link>
+                    <Link to="/domestic-tours/goa" className="hover:underline">Train Info</Link>
                 </div>
             </ContentSection>
 
