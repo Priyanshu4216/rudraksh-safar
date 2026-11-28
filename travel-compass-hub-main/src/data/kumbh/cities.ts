@@ -584,7 +584,7 @@ export const CHHATTISGARH_CITIES: CityData[] = [
   }
 ];
 
-const prioritySlugs = new Set(CHHATTISGARH_CITIES.map(c => c.slug));
+const prioritySlugs = new Set([...CHHATTISGARH_CITIES.map(c => c.slug), 'from-srinagar']);
 const stateCities = buildAllIndiaCityList(prioritySlugs);
 const stateCitySlugs = new Set([...prioritySlugs, ...stateCities.map(c => c.slug)]);
 const extraTopCities = GENERATED_TOP_95_CITIES.filter(c => !stateCitySlugs.has(c.slug));
