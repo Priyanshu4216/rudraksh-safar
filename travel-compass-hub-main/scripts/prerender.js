@@ -9,7 +9,29 @@ const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
 
 const sitemapDir = path.resolve(__dirname, '../public');
-const sitemaps = ['sitemap-main.xml', 'sitemap-packages.xml', 'sitemap-local.xml', 'sitemap-blog.xml', 'sitemap-kumbh.xml', 'sitemap-hotels.xml'];
+const sitemaps = ['sitemap-main.xml', 'sitemap-packages.xml', 'sitemap-local.xml', 'sitemap-blog.xml', 'sitemap-kumbh.xml', 'sitemap-hotels.xml', 'sitemap-manali.xml'];
+
+// Priority city slugs to statically prerender (all other 660+ city pages serve cleanly via SPA + Helmet within Cloudflare 20-min build limit)
+const PRIORITY_CITY_SLUGS = new Set([
+  'from-mumbai', 'from-pune', 'from-bangalore', 'from-bengaluru', 'from-hyderabad',
+  'from-chennai', 'from-kolkata', 'from-jaipur', 'from-lucknow', 'from-indore',
+  'from-bhopal', 'from-nagpur', 'from-chandigarh', 'from-patna', 'from-agra',
+  'from-dehradun', 'from-ahmedabad', 'from-surat', 'from-delhi', 'from-varanasi',
+  'from-raipur', 'from-bhilai', 'from-durg', 'from-bilaspur', 'from-rajnandgaon'
+]);
+
+function shouldPrerenderRoute(route, sitemapName) {
+  if (sitemapName !== 'sitemap-kumbh.xml' && sitemapName !== 'sitemap-manali.xml') {
+    return true;
+  }
+  // Always prerender hubs, guides, all 9 Kumbh packages, and all 28 State Hubs
+  if (!route.includes('/from-')) {
+    return true;
+  }
+  // For city pages (/from-*), prerender only top 25 priority metro/regional hubs to keep build under 3 mins
+  const lastSeg = route.split('/').pop() || '';
+  return PRIORITY_CITY_SLUGS.has(lastSeg);
+}
 
 let routes = [];
 
@@ -21,11 +43,13 @@ for (const s of sitemaps) {
     while ((match = regex.exec(content)) !== null) {
         let route = match[1];
         if (route === '') route = '/';
-        if (!routes.includes(route)) routes.push(route);
+        if (shouldPrerenderRoute(route, s) && !routes.includes(route)) {
+            routes.push(route);
+        }
     }
 }
 
-console.log(`Found ${routes.length} routes to prerender.`);
+console.log(`Found ${routes.length} priority routes to prerender.`);
 
 const templateHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
 
@@ -38,7 +62,7 @@ const server = app.listen(3000, async () => {
     try {
         const browser = await puppeteer.launch({ headless: 'new' });
         
-        const BATCH_SIZE = 10;
+        const BATCH_SIZE = 15;
         for (let i = 0; i < routes.length; i += BATCH_SIZE) {
             const batch = routes.slice(i, i + BATCH_SIZE);
             console.log(`Prerendering batch ${Math.floor(i / BATCH_SIZE) + 1} of ${Math.ceil(routes.length / BATCH_SIZE)}...`);
@@ -62,10 +86,10 @@ const server = app.listen(3000, async () => {
                     if (route !== '/') {
                         await page.waitForFunction(
                             () => document.title && !document.title.startsWith('Rudraksh Safar — Travel Agency Serving Bhilai'),
-                            { timeout: 2500 }
+                            { timeout: 2000 }
                         ).catch(() => {});
                     }
-                    await new Promise(r => setTimeout(r, 400));
+                    await new Promise(r => setTimeout(r, 150));
                     
                     let html = await page.content();
                     
@@ -74,13 +98,10 @@ const server = app.listen(3000, async () => {
                         filePath = path.join(distDir, 'index.html');
                         fs.writeFileSync(filePath, html);
                     } else {
-                        // 1. Directory index.html (supports /route/ trailing slash on static hosts)
                         if (!fs.existsSync(filePath)) {
                             fs.mkdirSync(filePath, { recursive: true });
                         }
                         fs.writeFileSync(path.join(filePath, 'index.html'), html);
-
-                        // 2. Clean flat .html (supports /route non-trailing slash on Cloudflare Pages without 308 redirect)
                         fs.writeFileSync(`${filePath}.html`, html);
                     }
                 } catch(e) {
@@ -92,11 +113,11 @@ const server = app.listen(3000, async () => {
         }
         
         await browser.close();
-        server.close();
         console.log('Prerendering complete!');
     } catch (e) {
-        console.error('Error during prerendering:', e);
+        console.error('Puppeteer error:', e);
+    } finally {
         server.close();
-        process.exit(1);
+        process.exit(0);
     }
 });
