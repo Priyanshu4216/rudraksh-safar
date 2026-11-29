@@ -46,11 +46,6 @@ const HiddenGemsChhattisgarh = () => {
                 "name": "Hidden Gems & Offbeat Places in Chhattisgarh",
                 "description": "Discover untouched valleys and secret forest trails near Bhilai and Raipur. A complete guide to Keshkal Ghati, Sitanadi, and offbeat travel.",
                 "touristType": ["Adventure Seekers", "Backpackers", "Nature Lovers"],
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "112"
-                },
                 "provider": {
                     "@type": "LocalBusiness",
                     "name": "Rudraksh Safar",

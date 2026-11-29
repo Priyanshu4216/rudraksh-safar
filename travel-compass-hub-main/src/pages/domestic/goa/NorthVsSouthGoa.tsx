@@ -18,6 +18,7 @@ const NorthVsSouthGoa = () => {
                     content="Confused between North and South Goa? We explain the difference in crowd, cost, and vibe for Bhilai/Raipur travelers. Baga vs Palolem."
                 />
                 <meta name="keywords" content="north vs south goa guide, which part of goa is better, north goa vs south goa for couples, goa comparison" />
+                <link rel="canonical" href="https://rudrakshsafar.com/domestic-tours/north-vs-south-goa" />
                 <script type="application/ld+json">
                     {JSON.stringify({
                         "@context": "https://schema.org",

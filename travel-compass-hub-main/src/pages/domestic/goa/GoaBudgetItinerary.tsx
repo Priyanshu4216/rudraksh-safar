@@ -18,6 +18,7 @@ const GoaBudgetItinerary = () => {
                     content="The ultimate day-by-day Goa budget itinerary for travelers from Bhilai, Raipur & Durg. Save money on scooty, food, and stay. Perfect 4-day plan."
                 />
                 <meta name="keywords" content="goa budget itinerary, cheap goa trip plan, 4 day goa itinerary from bhilai, goa backpacker guide" />
+                <link rel="canonical" href="https://rudrakshsafar.com/domestic-tours/goa-budget-itinerary" />
                 <script type="application/ld+json">
                     {JSON.stringify({
                         "@context": "https://schema.org",

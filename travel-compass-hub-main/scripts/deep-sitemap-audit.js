@@ -41,7 +41,9 @@ const sitemaps = [
     'sitemap-packages.xml',
     'sitemap-local.xml',
     'sitemap-blog.xml',
-    'sitemap-kumbh.xml'
+    'sitemap-kumbh.xml',
+    'sitemap-hotels.xml',
+    'sitemap-manali.xml'
 ];
 
 const sitemapUrls = new Map(); // url -> sitemap filename

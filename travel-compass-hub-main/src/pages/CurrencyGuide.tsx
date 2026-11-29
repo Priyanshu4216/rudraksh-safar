@@ -95,7 +95,7 @@ const CurrencyGuide = () => {
         title="Currency & Money Guide for Indian Travellers (UPI, Forex & Cards) | Rudraksh Safar"
         description="The definitive money guide for Indian international travellers. Learn how to carry money (Cash vs Card vs UPI), avoid forex markups, and plan your travel budget."
         keywords="currency exchange guide india, upi abroad list 2026, best forex card for indian travellers, how much cash to carry abroad, currency planning guide"
-        canonicalUrl="https://rudrakshsafar.com/currency-guide mb-4"
+        canonicalUrl="https://rudrakshsafar.com/currency-guide"
         structuredData={{
           "@context": "https://schema.org",
           "@graph": [

@@ -46,11 +46,6 @@ const WaterfallsNearBhilai = () => {
                 "name": "Waterfalls Near Bhilai & Raipur",
                 "description": "Discover the most majestic waterfalls near Bhilai and Raipur, including Ghatarani, Jatmai, and Chitrakote. Complete guide with timings and routes.",
                 "touristType": ["Nature Lovers", "Adventure Seekers"],
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.9",
-                    "reviewCount": "215"
-                },
                 "provider": {
                     "@type": "LocalBusiness",
                     "name": "Rudraksh Safar",

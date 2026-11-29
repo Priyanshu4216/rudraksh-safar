@@ -44,11 +44,6 @@ const PicnicSpotsBhilai = () => {
                 "name": "Picnic Spots Near Bhilai, Raipur & Durg",
                 "description": "Discover the best picnic spots near Bhilai, Raipur, and Durg. From Maitri Bagh to Ghatarani Waterfalls and hidden gems like Kuthrel Dam.",
                 "touristType": ["Family", "Nature Lovers", "Friends"],
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "124"
-                },
                 "provider": {
                     "@type": "LocalBusiness",
                     "name": "Rudraksh Safar",

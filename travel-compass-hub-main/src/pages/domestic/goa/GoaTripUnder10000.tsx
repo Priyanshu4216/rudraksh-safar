@@ -18,6 +18,7 @@ const GoaTripUnder10000 = () => {
                     content="How to plan a 4-day Goa trip from Chhattisgarh for under ₹10,000. Real cost breakdown: Train, Hostel, Scooty, and Food. Honest budget guide."
                 />
                 <meta name="keywords" content="goa trip under 10000 from bhilai, cheap goa package from chhattisgarh, budget goa trip plan" />
+                <link rel="canonical" href="https://rudrakshsafar.com/domestic-tours/goa-trip-under-10000" />
                 <script type="application/ld+json">
                     {JSON.stringify({
                         "@context": "https://schema.org",

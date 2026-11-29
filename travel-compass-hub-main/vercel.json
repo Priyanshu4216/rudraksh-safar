@@ -947,6 +947,321 @@
       "source": "/international-tours/europe-from-bilaspur",
       "destination": "/international-packages",
       "permanent": true
+    },
+    {
+      "source": "/package/chardham",
+      "destination": "/chardham-yatra-package",
+      "permanent": true
+    },
+    {
+      "source": "/domestic-tours/rajasthan-from-bhilai",
+      "destination": "/domestic-tours/rajasthan",
+      "permanent": true
+    },
+    {
+      "source": "/international-tours/nepal-from-bhilai",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/uae/dubai-frame",
+      "destination": "/dubai/dubai-frame",
+      "permanent": true
+    },
+    {
+      "source": "/uae/museum-of-the-future",
+      "destination": "/dubai/museum-of-the-future",
+      "permanent": true
+    },
+    {
+      "source": "/uae/desert-safari",
+      "destination": "/dubai/desert-safari",
+      "permanent": true
+    },
+    {
+      "source": "/packages/manali",
+      "destination": "/domestic-tours/manali",
+      "permanent": true
+    },
+    {
+      "source": "/packages/kashmir",
+      "destination": "/domestic-tours/kashmir",
+      "permanent": true
+    },
+    {
+      "source": "/packages/ladakh",
+      "destination": "/domestic-tours/ladakh",
+      "permanent": true
+    },
+    {
+      "source": "/packages/kerala-honeymoon",
+      "destination": "/domestic-tours/kerala",
+      "permanent": true
+    },
+    {
+      "source": "/packages/munnar",
+      "destination": "/domestic-tours/kerala",
+      "permanent": true
+    },
+    {
+      "source": "/packages/spiti",
+      "destination": "/spiti-valley-tour-package",
+      "permanent": true
+    },
+    {
+      "source": "/packages/kodaikanal",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/packages/haridwar-rishikesh",
+      "destination": "/domestic-tours/haridwar-rishikesh",
+      "permanent": true
+    },
+    {
+      "source": "/packages/gangtok-darjeeling",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/packages/shimla-manali",
+      "destination": "/domestic-tours/manali",
+      "permanent": true
+    },
+    {
+      "source": "/packages/udaipur-honeymoon",
+      "destination": "/domestic-tours/rajasthan",
+      "permanent": true
+    },
+    {
+      "source": "/packages/thailand",
+      "destination": "/international-tours/thailand",
+      "permanent": true
+    },
+    {
+      "source": "/packages/phuket",
+      "destination": "/destinations/thailand/phuket",
+      "permanent": true
+    },
+    {
+      "source": "/packages/singapore",
+      "destination": "/international-tours/singapore",
+      "permanent": true
+    },
+    {
+      "source": "/packages/singapore-family",
+      "destination": "/international-tours/singapore",
+      "permanent": true
+    },
+    {
+      "source": "/packages/bali",
+      "destination": "/international-tours/bali",
+      "permanent": true
+    },
+    {
+      "source": "/packages/bali-honeymoon",
+      "destination": "/international-tours/bali",
+      "permanent": true
+    },
+    {
+      "source": "/packages/malaysia",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/packages/maldives-honeymoon",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/packages/nepal-trekking",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/packages/dubai-desert-safari",
+      "destination": "/international-tours/dubai",
+      "permanent": true
+    },
+    {
+      "source": "/packages/paris-honeymoon",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/packages/switzerland-honeymoon",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/packages/europe-honeymoon",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/about-rudraksh-safar",
+      "permanent": true
+    },
+    {
+      "source": "/visa",
+      "destination": "/travel-services/visa-assistance",
+      "permanent": true
+    },
+    {
+      "source": "/hotel",
+      "destination": "/hotels",
+      "permanent": true
+    },
+    {
+      "source": "/authors",
+      "destination": "/about-rudraksh-safar",
+      "permanent": true
+    },
+    {
+      "source": "/packages",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/domestic",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/goa",
+      "destination": "/domestic-tours/goa",
+      "permanent": true
+    },
+    {
+      "source": "/kashmir",
+      "destination": "/domestic-tours/kashmir",
+      "permanent": true
+    },
+    {
+      "source": "/ladakh",
+      "destination": "/domestic-tours/ladakh",
+      "permanent": true
+    },
+    {
+      "source": "/manali",
+      "destination": "/domestic-tours/manali",
+      "permanent": true
+    },
+    {
+      "source": "/dubai",
+      "destination": "/international-tours/dubai",
+      "permanent": true
+    },
+    {
+      "source": "/thailand",
+      "destination": "/international-tours/thailand",
+      "permanent": true
+    },
+    {
+      "source": "/singapore",
+      "destination": "/international-tours/singapore",
+      "permanent": true
+    },
+    {
+      "source": "/srilanka",
+      "destination": "/international-tours/srilanka",
+      "permanent": true
+    },
+    {
+      "source": "/chardham",
+      "destination": "/chardham-yatra-package",
+      "permanent": true
+    },
+    {
+      "source": "/uae",
+      "destination": "/destinations/uae",
+      "permanent": true
+    },
+    {
+      "source": "/abu-dhabi",
+      "destination": "/destinations/uae",
+      "permanent": true
+    },
+    {
+      "source": "/nepal",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/maldives",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/mauritius",
+      "destination": "/international-packages",
+      "permanent": true
+    },
+    {
+      "source": "/spiti",
+      "destination": "/spiti-valley-tour-package",
+      "permanent": true
+    },
+    {
+      "source": "/kodaikanal",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/munnar",
+      "destination": "/domestic-tours/kerala",
+      "permanent": true
+    },
+    {
+      "source": "/darjeeling",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/BeachHolidayPackages",
+      "destination": "/beach-holiday-packages",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/goa",
+      "destination": "/domestic-tours/goa",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/kerala",
+      "destination": "/domestic-tours/kerala",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/ladakh",
+      "destination": "/domestic-tours/ladakh",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/rishikesh",
+      "destination": "/domestic-tours/haridwar-rishikesh",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/jaipur",
+      "destination": "/domestic-tours/rajasthan",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/shimla",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/darjeeling",
+      "destination": "/domestic-packages",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/maldives",
+      "destination": "/international-packages",
+      "permanent": true
     }
   ],
   "rewrites": [

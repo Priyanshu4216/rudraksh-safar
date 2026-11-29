@@ -46,11 +46,6 @@ const DamsAndLakesNearBhilai = () => {
                 "name": "Dams & Lakes Near Bhilai",
                 "description": "Discover the most beautiful dams and lakes near Bhilai, including Tandula Dam, Gangrel Dam, and Kuthrel Dam. Detailed guide on water sports and boating.",
                 "touristType": ["Family", "Nature Lovers", "Adventure Seekers"],
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": "4.8",
-                    "reviewCount": "250"
-                },
                 "provider": {
                     "@type": "LocalBusiness",
                     "name": "Rudraksh Safar",

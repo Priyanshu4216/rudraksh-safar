@@ -18,6 +18,7 @@ const TrainVsFlightGoa = () => {
                     content="Should you take the train or flight to Goa from Chhattisgarh? Detailed comparison of cost, time, and comfort. Durg to Madgaon vs Raipur to Dabolim."
                 />
                 <meta name="keywords" content="train vs flight to goa from cg, raipur to goa flight vs train, durg to goa train duration, travel advice goa from bhilai" />
+                <link rel="canonical" href="https://rudrakshsafar.com/domestic-tours/train-vs-flight-goa" />
             </Helmet>
 
             <div className="container py-4">

@@ -18,6 +18,7 @@ const GoaCheapTripGuide = () => {
                     content="Local guide to a cheap Goa trip from Bhilai & Raipur. Save ₹5000+ with our tips on trains, food, duty-free prices, and off-season booking."
                 />
                 <meta name="keywords" content="cheap goa trip guide, how to plan cheap goa trip from raipur, budget travel hacks goa" />
+                <link rel="canonical" href="https://rudrakshsafar.com/domestic-tours/goa-cheap-trip-guide" />
                 <script type="application/ld+json">
                     {JSON.stringify({
                         "@context": "https://schema.org",

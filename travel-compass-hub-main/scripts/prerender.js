@@ -21,6 +21,12 @@ const PRIORITY_CITY_SLUGS = new Set([
 ]);
 
 function shouldPrerenderRoute(route, sitemapName) {
+  // Never overwrite dist/index.html with prerendered '/' HTML, because dist/index.html is the SPA fallback
+  // for all non-prerendered dynamic routes (e.g. 660+ city pages). Baking homepage canonical & H1 into
+  // dist/index.html causes Googlebot to treat non-prerendered routes as duplicates of '/'.
+  if (route === '/') {
+    return false;
+  }
   if (sitemapName !== 'sitemap-kumbh.xml' && sitemapName !== 'sitemap-manali.xml') {
     return true;
   }
@@ -94,14 +100,13 @@ const server = app.listen(3000, async () => {
                     let html = await page.content();
                     
                     let filePath = path.join(distDir, route);
-                    if (route === '/') {
-                        filePath = path.join(distDir, 'index.html');
-                        fs.writeFileSync(filePath, html);
-                    } else {
-                        if (!fs.existsSync(filePath)) {
-                            fs.mkdirSync(filePath, { recursive: true });
+                    if (route !== '/') {
+                        const parentDir = path.dirname(filePath);
+                        if (!fs.existsSync(parentDir)) {
+                            fs.mkdirSync(parentDir, { recursive: true });
                         }
-                        fs.writeFileSync(path.join(filePath, 'index.html'), html);
+                        // Write only <route>.html (not <route>/index.html) so Cloudflare Pages / Vercel
+                        // 301-redirects trailing-slash requests (/route/ -> /route) instead of serving 200 OK duplicates.
                         fs.writeFileSync(`${filePath}.html`, html);
                     }
                 } catch(e) {
