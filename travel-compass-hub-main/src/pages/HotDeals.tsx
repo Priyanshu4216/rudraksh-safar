@@ -46,8 +46,9 @@ import pattayaHero from "@/assets/hot-deals-pattaya-hero.jpg";
 import coralIslandImg from "@/assets/hot-deals-coral-island.jpg";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import LastUpdated from "@/components/LastUpdated";
+import { CONTACT } from '@/config/contact';
 
-const PHONE_NUMBER = "919203650311";
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const PATTAYA_PDF_HREF = "/downloads/Pattaya_New_Rudraksh_Safar.pdf";
 

@@ -25,6 +25,7 @@ import {
   Bed,
   Users
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const ManaliKasolStateSilo: React.FC = () => {
   const { stateSlug } = useParams<{ stateSlug: string }>();
@@ -37,7 +38,7 @@ const ManaliKasolStateSilo: React.FC = () => {
   const stateCities = getManaliCitiesForState(state.slug, state.nameEn);
   const canonicalUrl = `https://rudrakshsafar.com/manali-kasol-strangers-trip/state/${state.slug}`;
   const officialPdfUrl = '/Pdf/Rudraksh_Safar_Manali_Kasol_5999.pdf';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const [groupSize, setGroupSize] = useState('1');
 

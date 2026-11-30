@@ -51,15 +51,6 @@ const SecurityProvider = ({ children }: { children: React.ReactNode }) => {
       }
     };
 
-    // Disable drag on images
-    const handleDragStart = (e: DragEvent) => {
-      const target = e.target as HTMLElement;
-      if (target.tagName === 'IMG') {
-        e.preventDefault();
-        return false;
-      }
-    };
-
     // Detect DevTools open (basic detection)
     const detectDevTools = () => {
       const threshold = 160;
@@ -84,31 +75,16 @@ const SecurityProvider = ({ children }: { children: React.ReactNode }) => {
     document.addEventListener('keydown', handleKeyDown);
     document.addEventListener('keyup', handleKeyUp);
     document.addEventListener('selectstart', handleSelectStart);
-    document.addEventListener('dragstart', handleDragStart);
     window.addEventListener('resize', detectDevTools);
 
     // Add CSS to prevent text selection on protected elements
     const style = document.createElement('style');
     style.textContent = `
-      img {
-        -webkit-user-drag: none;
-        -khtml-user-drag: none;
-        -moz-user-drag: none;
-        -o-user-drag: none;
-        user-drag: none;
-        pointer-events: auto;
-      }
       .no-select {
         -webkit-user-select: none;
         -moz-user-select: none;
         -ms-user-select: none;
         user-select: none;
-      }
-      /* Prevent printing */
-      @media print {
-        body {
-          display: none !important;
-        }
       }
     `;
     document.head.appendChild(style);
@@ -122,7 +98,6 @@ const SecurityProvider = ({ children }: { children: React.ReactNode }) => {
       document.removeEventListener('keydown', handleKeyDown);
       document.removeEventListener('keyup', handleKeyUp);
       document.removeEventListener('selectstart', handleSelectStart);
-      document.removeEventListener('dragstart', handleDragStart);
       window.removeEventListener('resize', detectDevTools);
       document.head.removeChild(style);
     };

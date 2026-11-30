@@ -4,6 +4,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { ShieldAlert, Info, Scale, FileText, Globe, Plane, Hotel, CreditCard, Clock, AlertTriangle } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { CONTACT } from '@/config/contact';
 
 const LegalDisclaimer = () => {
     return (
@@ -256,7 +257,7 @@ const LegalDisclaimer = () => {
 
                         <div className="text-center text-sm text-muted-foreground pt-8">
                             <p>This disclaimer was last updated in <strong>September 2026</strong>. All disputes are subject to the exclusive jurisdiction of courts in <strong>Durg, Chhattisgarh, India</strong> and are governed by Indian law.</p>
-                            <p className="mt-2">For queries: <strong>rudrakshsafar@gmail.com</strong> | <strong>+91 92036 50311</strong></p>
+                            <p className="mt-2">For queries: <strong>rudrakshsafar@gmail.com</strong> | <strong>{CONTACT.phoneDisplay}</strong></p>
                         </div>
                     </div>
                 </div>

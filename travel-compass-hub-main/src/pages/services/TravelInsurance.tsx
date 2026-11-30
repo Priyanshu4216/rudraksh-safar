@@ -23,10 +23,11 @@ import {
   FileCheck,
   FileText
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const TravelInsurance = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/travel-services/travel-insurance';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -42,7 +43,7 @@ const TravelInsurance = () => {
     'provider': {
       '@type': 'TravelAgency',
       'name': 'Rudraksh Safar',
-      'telephone': '+919713057086',
+      'telephone': `${CONTACT.secondaryPhoneE164}`,
       'url': 'https://rudrakshsafar.com'
     },
     'description': 'Comprehensive international and domestic travel insurance plans for Indian travelers. Cashless hospitalization abroad, Schengen €30,000 visa compliance, flight delay, baggage loss, and emergency medical evacuation.'
@@ -280,7 +281,7 @@ const TravelInsurance = () => {
             </a>
             <a href={`tel:+91${contactPhone}`}>
               <Button variant="outline" className="border-slate-700 text-slate-200 hover:bg-slate-800">
-                <Phone className="w-4 h-4 mr-2" /> Call +91 9713057086
+                <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.secondaryPhoneCompact}
               </Button>
             </a>
           </div>

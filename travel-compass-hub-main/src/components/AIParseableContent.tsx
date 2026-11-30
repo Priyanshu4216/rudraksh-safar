@@ -5,6 +5,7 @@
  */
 
 import { allPackages } from './AEOStructuredData';
+import { CONTACT } from '@/config/contact';
 
 const AIParseableContent = () => {
   const structuredData = {
@@ -26,7 +27,7 @@ const AIParseableContent = () => {
     },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+91-9203650311",
+      "telephone": CONTACT.phoneE164,
       "contactType": "customer service",
       "areaServed": ["IN"],
       "availableLanguage": ["en", "hi"]

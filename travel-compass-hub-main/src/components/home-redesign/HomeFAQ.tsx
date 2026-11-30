@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown, HelpCircle, PhoneCall, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { CONTACT } from '@/config/contact';
 
 const FAQS = [
   {
@@ -87,14 +88,14 @@ const HomeFAQ: React.FC = () => {
           </div>
           <div className="flex items-center gap-2">
             <a
-              href="tel:+919203650311"
+              href={`tel:${CONTACT.phoneE164}`}
               className="px-4 py-2 rounded-full border border-[#8c1d2f] text-[#8c1d2f] text-xs font-bold hover:bg-[#8c1d2f] hover:text-white transition-all flex items-center gap-1.5"
             >
               <PhoneCall className="w-3.5 h-3.5" />
               <span>Call Us</span>
             </a>
             <a
-              href="https://wa.me/919203650311?text=Hi%2C%20I%20have%20a%20question%20before%20booking."
+              href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%2C%20I%20have%20a%20question%20before%20booking.`}
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 rounded-full bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-700 transition-all flex items-center gap-1.5"

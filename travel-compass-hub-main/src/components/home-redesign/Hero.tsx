@@ -19,6 +19,7 @@ import {
   Compass,
   Plane
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 interface Slide {
   id: string;
@@ -275,7 +276,7 @@ const Hero: React.FC = () => {
 
   const getWhatsAppUrl = () => {
     const message = `Hi Rudraksh Safar, I want a ${selectedTab.toUpperCase()} trip quote from ${selectedCity} around ${selectedMonth} for ${travelerCount}. Please share itinerary and price options.`;
-    return `https://wa.me/919203650311?text=${encodeURIComponent(message)}`;
+    return `https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(message)}`;
   };
 
   const activeSlide = SLIDES[currentSlide];
@@ -381,7 +382,7 @@ const Hero: React.FC = () => {
                         </Link>
 
                         <a
-                          href={`https://wa.me/919203650311?text=${encodeURIComponent(`Hi Rudraksh Safar, I am looking for quotation for ${slide.title} (${slide.subtitle}). Please send detailed day-wise itinerary.`)}`}
+                          href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(`Hi Rudraksh Safar, I am looking for quotation for ${slide.title} (${slide.subtitle}). Please send detailed day-wise itinerary.`)}`}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="px-5 sm:px-6 py-3 rounded-full bg-emerald-600/90 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm backdrop-blur-md border border-white/25 shadow-lg transition-all duration-300 hover:scale-105 flex items-center gap-2"

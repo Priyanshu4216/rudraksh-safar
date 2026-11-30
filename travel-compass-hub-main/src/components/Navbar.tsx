@@ -6,6 +6,7 @@ import { CurrencySelector } from './CurrencySelector';
 import { useTheme } from './ThemeProvider';
 import logoTransparent from '@/assets/dark_mode_web_logo_crop-removebg-preview.png';
 import { Helmet } from 'react-helmet-async';
+import { CONTACT } from '@/config/contact';
 
 // Clean, uncluttered navigation links (Flights, Hotel Booking, My Bookings moved into Services/clean dropdowns)
 const navLinks = [
@@ -152,22 +153,8 @@ const Navbar = forwardRef<HTMLElement>((_, ref) => {
     setOpenDropdown(null);
   };
 
-  const navSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'ItemList',
-    itemListElement: navLinks.map((link, index) => ({
-      '@type': 'SiteNavigationElement',
-      position: index + 1,
-      name: link.name,
-      url: `https://rudrakshsafar.com${link.href.startsWith('#') ? '/' + link.href : link.href}`,
-    })),
-  };
-
   return (
     <header ref={ref} className="fixed top-0 left-0 right-0 z-[100]">
-      <Helmet>
-        <script type="application/ld+json">{JSON.stringify(navSchema)}</script>
-      </Helmet>
 
       {/* Topmost Utility Bar: Phone Numbers & Live Status (Above Logo) */}
       <div className="w-full bg-gradient-to-r from-[#8c1d2f] via-[#a8253a] to-[#c2392b] text-white text-[11px] sm:text-xs py-1 px-3 sm:px-6 border-b border-white/10 shadow-xs">
@@ -179,12 +166,12 @@ const Navbar = forwardRef<HTMLElement>((_, ref) => {
             </span>
             <span className="font-medium text-white/95">
               Planners Online · Call{' '}
-              <a href="tel:+919203650311" className="font-bold underline hover:text-amber-200">
-                +91 92036 50311
+              <a href={`tel:${CONTACT.phoneE164}`} className="font-bold underline hover:text-amber-200">
+                {CONTACT.phoneDisplay}
               </a>{' '}
               /{' '}
-              <a href="tel:+919229150311" className="font-bold underline hover:text-amber-200">
-                +91 97130 57086
+              <a href={`tel:${CONTACT.secondaryPhoneE164}`} className="font-bold underline hover:text-amber-200">
+                {CONTACT.secondaryPhoneDisplay}
               </a>
             </span>
           </div>
@@ -327,7 +314,7 @@ const Navbar = forwardRef<HTMLElement>((_, ref) => {
             <CurrencySelector />
             <ThemeToggle />
             <a
-              href="https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar%2C%20I%20would%20like%20to%20plan%20a%20trip."
+              href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%2C%20I%20would%20like%20to%20plan%20a%20trip.`}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-md transition-all active:scale-95 ml-1"
@@ -487,7 +474,7 @@ const Navbar = forwardRef<HTMLElement>((_, ref) => {
             {/* Mobile Quick Contacts Footer */}
             <div className="pt-4 mt-3 border-t border-white/10 flex items-center justify-between gap-3">
               <a
-                href="https://wa.me/919713057086?text=Hi%20Rudraksh%20Safar%2C%20I%20would%20like%20to%20plan%20a%20trip."
+                href={`https://wa.me/91${CONTACT.secondaryPhoneCompact}?text=Hi%20Rudraksh%20Safar%2C%20I%20would%20like%20to%20plan%20a%20trip.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-md transition-colors"
@@ -496,7 +483,7 @@ const Navbar = forwardRef<HTMLElement>((_, ref) => {
                 <span>WhatsApp</span>
               </a>
               <a
-                href="tel:+919713057086"
+                href={`tel:${CONTACT.secondaryPhoneE164}`}
                 className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-white/15 hover:bg-white/20 text-white font-bold text-xs border border-white/20 transition-colors"
               >
                 <Phone className="w-4 h-4" />

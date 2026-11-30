@@ -15,6 +15,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import { Link } from 'react-router-dom';
 import { domesticPackages } from '@/pages/DomesticPackages';
 import { internationalPackages } from '@/pages/InternationalPackages';
+import { CONTACT } from '@/config/contact';
 const HoneymoonPackagesFromBhilai = () => {
 
 
@@ -78,7 +79,7 @@ const HoneymoonPackagesFromBhilai = () => {
         "provider": {
             "@type": "TravelAgency",
             "name": "Rudraksh Safar",
-            "telephone": "+919203650311",
+            "telephone": CONTACT.phoneE164,
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Shop No. 04, New Civic Centre",

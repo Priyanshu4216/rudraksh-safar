@@ -11,8 +11,9 @@ import { FileCheck, Clock, Banknote, AlertCircle, FileText, Plane, Calendar, Mes
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
+import { CONTACT } from '@/config/contact';
 
-const PHONE_NUMBER = '919203650311';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const faqSchema = {
   "@context": "https://schema.org",

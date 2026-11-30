@@ -5,6 +5,7 @@ import ContactSection from '@/components/ContactSection';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import { MapPin, Clock, Phone, Mail, Award, ShieldCheck, HeartHandshake } from 'lucide-react';
 import FAQSection from '@/components/seo/FAQSection';
+import { CONTACT } from '@/config/contact';
 
 const Contact = () => {
     const faqs = [
@@ -44,7 +45,7 @@ const Contact = () => {
                             "@type": "TravelAgency",
                             "name": "Rudraksh Safar",
                             "image": "https://rudrakshsafar.com/logo.png",
-                            "telephone": "+919203650311",
+                            "telephone": CONTACT.phoneE164,
                             "email": "rudrakshsafar@gmail.com",
                             "address": {
                                 "@type": "PostalAddress",
@@ -58,7 +59,7 @@ const Contact = () => {
                                 {
                                     "@type": "TravelAgency",
                                     "name": "Sanjeev Enterprises (Associate Office)",
-                                    "telephone": "+919229150311",
+                                    "telephone": CONTACT.phoneE164,
                                     "address": {
                                         "@type": "PostalAddress",
                                         "streetAddress": "GE Road, In Front of Petrol Pump",
@@ -196,7 +197,7 @@ const Contact = () => {
                                             <div>
                                                 <span className="block font-bold text-foreground">Main Office (Rudraksh Safar)</span>
                                                 <span className="text-muted-foreground text-sm block">Shop No. 106, Satya Shanti Complex,<br />Near Amantran Hotel, Supela, Chhattisgarh 490021</span>
-                                                <span className="text-primary text-sm font-semibold block mt-1">+91 92036 50311</span>
+                                                <span className="text-primary text-sm font-semibold block mt-1">{CONTACT.phoneDisplay}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -207,7 +208,7 @@ const Contact = () => {
                                             <div>
                                                 <span className="block font-bold text-foreground">Associate Office (Sanjeev Enterprises)</span>
                                                 <span className="text-muted-foreground text-sm block">GE Road, In Front of Petrol Pump,<br />Bhilai-3, Durg, Chhattisgarh 490021</span>
-                                                <span className="text-primary text-sm font-semibold block mt-1">+91 92291 50311</span>
+                                                <span className="text-primary text-sm font-semibold block mt-1">{CONTACT.phoneDisplay}</span>
                                             </div>
                                         </div>
                                     </div>

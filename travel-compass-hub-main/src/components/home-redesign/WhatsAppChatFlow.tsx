@@ -1,5 +1,6 @@
 import React from 'react';
 import { MessageCircle, CheckCheck, Clock, ShieldCheck, PhoneCall, Sparkles } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const STEPS = [
   { num: '01', title: 'Discover Your Trip', desc: 'Pick by destination, travel mood, month or your departure city.' },
@@ -49,7 +50,7 @@ const WhatsAppChatFlow: React.FC = () => {
 
             <div className="pt-2">
               <a
-                href="https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar%2C%20I%20would%20like%20to%20plan%20a%20trip.%20Please%20guide%20me."
+                href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%2C%20I%20would%20like%20to%20plan%20a%20trip.%20Please%20guide%20me.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold text-sm shadow-xl transition-all duration-300 hover:scale-105 active:scale-95"

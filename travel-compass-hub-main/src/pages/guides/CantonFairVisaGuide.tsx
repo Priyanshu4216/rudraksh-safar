@@ -22,10 +22,11 @@ import {
   HelpCircle,
   ExternalLink
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const CantonFairVisaGuide = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/canton-fair-visa-for-indians';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },

@@ -24,10 +24,11 @@ import {
   Flame,
   Info
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const ManaliInWinter = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/manali-in-winter';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },

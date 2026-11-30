@@ -1,5 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
+import { CONTACT } from '@/config/contact';
 
 interface BilaspurSchemaProps {
   title: string;
@@ -26,7 +27,7 @@ export const BilaspurSchema: React.FC<BilaspurSchemaProps> = ({
     "image": "https://rudrakshsafar.com/logo.png",
     "@id": "https://rudrakshsafar.com/#travelagency",
     "url": "https://rudrakshsafar.com/",
-    "telephone": "+91-9203650311",
+    "telephone": CONTACT.phoneE164,
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3",

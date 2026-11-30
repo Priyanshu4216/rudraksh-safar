@@ -13,6 +13,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import { b2bSectorsData, B2BSectorData } from '@/data/b2b/destinationsData';
+import { CONTACT } from '@/config/contact';
 
 interface B2BDestinationMasterProps {
     sector?: string;
@@ -38,7 +39,7 @@ const B2BDestinationMaster: React.FC<B2BDestinationMasterProps> = ({ sector: pro
         e.preventDefault();
         setIsSubmitted(true);
         const textMsg = `*New B2B Quotation Request for ${data.name}*%0A%0A*Agency:* ${encodeURIComponent(formData.agencyName)}%0A*Contact:* ${encodeURIComponent(formData.contactPerson)}%0A*WhatsApp:* ${encodeURIComponent(formData.phone)}%0A*Email:* ${encodeURIComponent(formData.email)}%0A*City:* ${encodeURIComponent(formData.city)}%0A*Expected Pax:* ${encodeURIComponent(formData.paxCount)}%0A*Travel Month:* ${encodeURIComponent(formData.travelDate || 'Flexible')}`;
-        window.open(`https://wa.me/919203650311?text=${textMsg}`, '_blank');
+        window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=${textMsg}`, '_blank');
     };
 
     const breadcrumbItems = [
@@ -66,7 +67,7 @@ const B2BDestinationMaster: React.FC<B2BDestinationMasterProps> = ({ sector: pro
                                 "url": "https://rudrakshsafar.com/b2b-travel-partners",
                                 "logo": "https://rudrakshsafar.com/favicon.png",
                                 "taxID": "22AGBPC7350G1ZZ",
-                                "telephone": "+919203650311",
+                                "telephone": CONTACT.phoneE164,
                                 "email": "rudrakshsafar@gmail.com",
                                 "address": {
                                     "@type": "PostalAddress",
@@ -199,12 +200,12 @@ const B2BDestinationMaster: React.FC<B2BDestinationMasterProps> = ({ sector: pro
                                 <Send className="w-4 h-4" /> Request Instant Net Quote
                             </a>
                             <a 
-                                href={`https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar%20B2B%20Team,%20please%20share%20wholesale%20rates%20and%20contract%20tariffs%20for%20${encodeURIComponent(data.name)}.`}
+                                href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%20B2B%20Team,%20please%20share%20wholesale%20rates%20and%20contract%20tariffs%20for%20${encodeURIComponent(data.name)}.`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-3.5 rounded-xl text-sm shadow-lg flex items-center justify-center gap-2 transition-all"
                             >
-                                <MessageSquare className="w-4 h-4" /> WhatsApp B2B Desk (+91 9203650311)
+                                <MessageSquare className="w-4 h-4" /> WhatsApp B2B Desk (+91 {CONTACT.phoneLocalDigits})
                             </a>
                         </div>
                     </div>
@@ -375,7 +376,7 @@ const B2BDestinationMaster: React.FC<B2BDestinationMasterProps> = ({ sector: pro
                             </p>
                         </div>
                         <a 
-                            href={`https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar,%20please%20send%20the%20complete%20word/pdf%20day-wise%20itinerary%20for%20${encodeURIComponent(data.name)}`}
+                            href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar,%20please%20send%20the%20complete%20word/pdf%20day-wise%20itinerary%20for%20${encodeURIComponent(data.name)}`}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold px-5 py-2.5 rounded-xl transition-all shadow shrink-0"
@@ -441,7 +442,7 @@ const B2BDestinationMaster: React.FC<B2BDestinationMasterProps> = ({ sector: pro
                                         <td className="p-4 font-bold text-emerald-700 text-sm">{tier.estimatedNet}</td>
                                         <td className="p-4 text-center">
                                             <a 
-                                                href={`https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar,%20I%20need%20the%20exact%20net%20quote%20for%20${encodeURIComponent(data.name)}%20(${encodeURIComponent(tier.packageType)}).`}
+                                                href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar,%20I%20need%20the%20exact%20net%20quote%20for%20${encodeURIComponent(data.name)}%20(${encodeURIComponent(tier.packageType)}).`}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 className="inline-flex items-center gap-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[11px] px-3 py-1.5 rounded-lg transition-colors"
@@ -503,7 +504,7 @@ const B2BDestinationMaster: React.FC<B2BDestinationMasterProps> = ({ sector: pro
                                     Your inquiry for {data.name} has been sent to our B2B desk on WhatsApp. Click below if WhatsApp didn't launch automatically:
                                 </p>
                                 <a 
-                                    href="https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar%20B2B%20Desk,%20I%20have%20submitted%20a%20quotation%20request%20online."
+                                    href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%20B2B%20Desk,%20I%20have%20submitted%20a%20quotation%20request%20online.`}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-6 py-3 rounded-xl transition-all shadow"

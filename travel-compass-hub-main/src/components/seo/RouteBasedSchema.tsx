@@ -2,6 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
 import { getPrice } from '@/utils/getPrice';
+import { CONTACT } from '@/config/contact';
 
 const RouteBasedSchema = () => {
     const location = useLocation();
@@ -23,7 +24,7 @@ const RouteBasedSchema = () => {
             "@type": "TravelAgency",
             "name": `Rudraksh Safar ${city}`,
             "url": currentUrl,
-            "telephone": "+919203650311",
+            "telephone": CONTACT.phoneE164,
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": city,
@@ -83,7 +84,8 @@ const RouteBasedSchema = () => {
     const segments = path.split('/').filter(p => p);
     let breadcrumbSchema = null;
     
-    if (segments.length > 0) {
+    const hasDedicatedBreadcrumbs = ['/kumbh-mela-2027', '/hi/kumbh-mela-2027', '/hotels/', '/bilaspur', '/chardham', '/kedarnath', '/badrinath', '/gangotri', '/yamunotri', '/destinations/', '/domestic-tours/', '/international-tours/', '/manali-kasol-strangers-trip'].some(prefix => path.startsWith(prefix));
+    if (segments.length > 0 && !hasDedicatedBreadcrumbs) {
         const itemListElement = [{
             "@type": "ListItem",
             "position": 1,

@@ -26,10 +26,11 @@ import {
   HelpCircle,
   Crown
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const RajasthanMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/domestic-tours/rajasthan';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -349,7 +350,7 @@ const RajasthanMaster = () => {
             </a>
             <a href={`tel:+91${contactPhone}`}>
               <Button variant="outline" className="border-slate-700 text-slate-200 hover:bg-slate-800">
-                <Phone className="w-4 h-4 mr-2" /> Call +91 9713057086
+                <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.secondaryPhoneCompact}
               </Button>
             </a>
           </div>

@@ -6,6 +6,7 @@ import {
   ArrowRight, MessageCircle, Star, Clock,
   CheckCircle2, Sparkles, TrendingUp, Shield
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 interface MoodMatch {
   title: string;
@@ -314,7 +315,7 @@ const MoodTripMatcher: React.FC = () => {
 
   const getWhatsAppInquiry = () => {
     const text = `Hi Rudraksh Safar! I'm travelling as a ${selectedWho} and looking for a ${selectedMood} trip — specifically interested in "${currentMatch.title}" (${currentMatch.startingPrice}/person). Please send me a customised itinerary and quote. 🙏`;
-    return `https://wa.me/919203650311?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(text)}`;
   };
 
   const renderStars = (rating: number) => {

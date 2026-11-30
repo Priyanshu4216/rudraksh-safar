@@ -12,6 +12,7 @@ import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import CustomerGallery from '@/components/CustomerGallery';
 import TrustBadges from '@/components/TrustBadges';
 import LocalCoverage from '@/components/LocalCoverage';
+import { CONTACT } from '@/config/contact';
 
 const TravelAgentBilaspur = () => {
     // LocalBusiness Schema - Optimized for Bilaspur
@@ -48,7 +49,7 @@ const TravelAgentBilaspur = () => {
         "@id": "https://rudrakshsafar.com/#travelagency",
         "name": "Rudraksh Safar",
         "image": "https://rudrakshsafar.com/logo.png",
-        "telephone": "+919203650311",
+        "telephone": CONTACT.phoneE164,
         "email": "rudrakshsafar@gmail.com",
                         "address": {
             "@type": "PostalAddress",

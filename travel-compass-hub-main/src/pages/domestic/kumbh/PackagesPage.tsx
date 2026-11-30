@@ -4,7 +4,8 @@ import { Link, useNavigate } from 'react-router-dom';
 import { KumbhLayout } from '@/components/kumbh/KumbhLayout';
 import { KumbhCityLinksSection } from '@/components/kumbh/KumbhCityLinksSection';
 import { KumbhPackageCardsGrid } from '@/components/kumbh/KumbhPackageCardsGrid';
-import { KumbhArticleSchema } from '@/components/kumbh/seo/KumbhArticleSchema';
+import { KumbhFAQSchema } from '@/components/kumbh/seo/KumbhFAQSchema';
+import { getKumbhFAQs } from '@/data/kumbh/faq';
 import { KUMBH_PACKAGES } from '@/data/kumbh/packages';
 import { KUMBH_DISCLAIMERS } from '@/data/kumbh/disclaimers';
 import { KUMBH_SITE } from '@/data/kumbh/site';
@@ -32,16 +33,42 @@ interface PackagesPageProps {
 const PackagesPage: React.FC<PackagesPageProps> = ({ lang = 'en' }) => {
   const isHi = lang === 'hi';
   const navigate = useNavigate();
+  const faqs = getKumbhFAQs().slice(0, 6);
+
+  const canonicalUrl = isHi
+    ? 'https://rudrakshsafar.com/hi/kumbh-mela-2027/packages'
+    : 'https://rudrakshsafar.com/kumbh-mela-2027/packages';
+
+  const collectionSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: isHi ? 'हरिद्वार कुंभ मेला 2027 टूर पैकेज' : 'Haridwar Kumbh Mela 2027 Tour Packages',
+    url: canonicalUrl,
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: KUMBH_PACKAGES.map((pkg, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        item: {
+          '@type': 'TouristTrip',
+          name: isHi ? pkg.titleHi : pkg.titleEn,
+          url: `${KUMBH_SITE.canonicalBase}${isHi ? '/hi' : ''}/kumbh-mela-2027/packages/${pkg.slug}`,
+          offers: {
+            '@type': 'Offer',
+            price: String(pkg.priceStarting || '').replace(/[^0-9]/g, '') || '4199',
+            priceCurrency: 'INR',
+            availability: 'https://schema.org/InStock'
+          }
+        }
+      }))
+    }
+  };
 
   const breadcrumbs = [
     { name: isHi ? 'होम' : 'Home', url: '/' },
     { name: isHi ? 'हरिद्वार कुंभ 2027' : 'Haridwar Kumbh 2027', url: isHi ? '/hi/kumbh-mela-2027' : '/kumbh-mela-2027' },
     { name: isHi ? 'कुंभ यात्रा पैकेज' : 'Tour Packages', url: isHi ? '/hi/kumbh-mela-2027/packages' : '/kumbh-mela-2027/packages' }
   ];
-
-  const canonicalUrl = isHi
-    ? 'https://rudrakshsafar.com/hi/kumbh-mela-2027/packages'
-    : 'https://rudrakshsafar.com/kumbh-mela-2027/packages';
 
   // State for saved favorites (UI interaction)
   const [favorites, setFavorites] = useState<Record<string, boolean>>({});
@@ -76,15 +103,15 @@ const PackagesPage: React.FC<PackagesPageProps> = ({ lang = 'en' }) => {
       <Helmet>
         <title>
           {isHi
-            ? "हरिद्वार कुंभ मेला 2027 टूर पैकेज: 1N/2D से 4N/5D आधिकारिक यात्रा कार्यक्रम | रुद्राक्ष सफ़र"
-            : "Haridwar Kumbh Mela 2027 Tour Packages: 1N/2D to 4N/5D Itineraries | Rudraksh Safar"}
+            ? "हरिद्वार कुंभ मेला 2027 टूर पैकेज: 1N/2D से 4N/5D यात्रा कार्यक्रम | रुद्राक्ष सफ़र"
+            : "Haridwar Kumbh 2027 Packages: 1N–5D | Rudraksh Safar"}
         </title>
         <meta
           name="description"
           content={
             isHi
               ? "हरिद्वार कुंभ मेला 2027 के 9 सत्यापित यात्रा पैकेज: 1N/2D कुंभ दर्शन ₹4,199 से, सीनियर सिटीजन स्पेशल, ऋषिकेश, नीम करोली कैंची धाम नैनीताल, मसूरी, देवप्रयाग एवं नीलकंठ महादेव। विस्तृत कार्यक्रम व पीडीएफ।"
-              : "Explore 9 verified Haridwar Kumbh Mela 2027 tour packages: 1N/2D starting ₹4,199, Senior Citizen Special, Rishikesh, Neem Karoli Kainchi Dham Nainital, Mussoorie, Devprayag & Neelkanth Mahadev. PDF itineraries & booking."
+              : "Explore 9 Haridwar Kumbh Mela 2027 packages from ₹4,199*. Senior Citizen Special, Rishikesh, Kainchi Dham & Mussoorie itineraries with stays and meals."
           }
         />
         <meta
@@ -101,25 +128,25 @@ const PackagesPage: React.FC<PackagesPageProps> = ({ lang = 'en' }) => {
           content={
             isHi
               ? "हरिद्वार कुंभ 2027 के 9 विशेष टूर पैकेज। पवित्र गंगा स्नान, हर की पौड़ी गंगा आरती, नीम करोली कैंची धाम, ऋषिकेश व सात्विक भोजन व्यवस्था।"
-              : "9 official Haridwar Kumbh 2027 pilgrimage packages: Senior citizen, Rishikesh, Neem Karoli Kainchi Dham, Devprayag & Mussoorie with holy Ganga snan."
+              : "9 Haridwar Kumbh 2027 pilgrimage packages: Senior citizen, Rishikesh, Kainchi Dham, Devprayag & Mussoorie with Ganga snan."
           }
         />
         <meta property="og:url" content={canonicalUrl} />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://rudrakshsafar.com/og-image.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={isHi ? "हरिद्वार कुंभ मेला 2027 टूर पैकेज | रुद्राक्ष सफ़र" : "Haridwar Kumbh 2027 Packages | Rudraksh Safar"} />
+        <meta name="twitter:description" content="Explore 9 Haridwar Kumbh Mela 2027 packages from ₹4,199* with hotel stay, sattvic meals, and Ganga snan." />
+        <meta name="twitter:image" content="https://rudrakshsafar.com/og-image.png" />
+        <script type="application/ld+json">{JSON.stringify(collectionSchema)}</script>
       </Helmet>
-
-      <KumbhArticleSchema
-        headline={isHi ? "हरिद्वार कुंभ मेला 2027 टूर पैकेज एवं यात्रा कार्यक्रम" : "Haridwar Kumbh Mela 2027 Tour Packages & Itineraries"}
-        description="Official verified pilgrimage tour packages for Haridwar Ardh Kumbh 2027 featuring 1N/2D to 4N/5D itineraries with Rishikesh, Neem Karoli Kainchi Dham Nainital, Mussoorie, Devprayag, and Neelkanth Mahadev."
-        url={canonicalUrl}
-        lang={lang}
-      />
+      <KumbhFAQSchema faqs={faqs} lang={lang} />
 
       {/* Header */}
       <header className="mb-8">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-600/10 border border-orange-600/30 text-orange-600 dark:text-orange-400 text-xs font-bold uppercase tracking-wider mb-4">
           <Sparkles className="w-3.5 h-3.5" />
-          <span>{isHi ? "आधिकारिक कुंभ 2027 यात्रा कार्यक्रम" : "Official Kumbh 2027 Itineraries"}</span>
+          <span>{isHi ? "हरिद्वार कुंभ 2027 यात्रा कार्यक्रम" : "Haridwar Kumbh 2027 Itineraries by Rudraksh Safar"}</span>
         </div>
 
         <h1 className="text-3xl md:text-5xl font-serif font-bold text-foreground mb-4">
@@ -143,6 +170,11 @@ const PackagesPage: React.FC<PackagesPageProps> = ({ lang = 'en' }) => {
       {/* Modern Package Cards Grid (Inspired by Modern Travel UI) */}
       <section className="my-10" aria-label="Kumbh Tour Packages Cards">
         <KumbhPackageCardsGrid lang={lang} />
+        <p className="text-xs text-muted-foreground mt-4 text-center">
+          {isHi
+            ? "* शुरुआती कीमतें प्रति व्यक्ति (डबल/क्वाड शेयरिंग) पर आधारित हैं और स्नान तिथि, होटल श्रेणी तथा करों के अनुसार भिन्न हो सकती हैं।"
+            : "* Starting prices are per person on twin/quad-sharing basis and vary by Snan date, hotel category, and applicable taxes."}
+        </p>
       </section>
 
       {/* Chhattisgarh City Silo Showcase */}
@@ -295,6 +327,26 @@ const PackagesPage: React.FC<PackagesPageProps> = ({ lang = 'en' }) => {
               <span>{isHi ? "व्हाट्सएप पर तत्काल विवरण प्राप्त करें" : "Receive Instant Quote on WhatsApp"}</span>
             </button>
           </form>
+        </div>
+      </section>
+
+      {/* Frequently Asked Questions (AEO) */}
+      <section id="faqs" className="my-12 p-6 md:p-8 rounded-2xl border border-border bg-card">
+        <h2 className="text-2xl font-serif font-bold text-foreground mb-6">
+          {isHi ? "कुंभ 2027 पैकेज से जुड़े सामान्य प्रश्न" : "Haridwar Kumbh 2027 Package FAQs"}
+        </h2>
+        <div className="space-y-4">
+          {faqs.map((faq, idx) => (
+            <details key={idx} className="group rounded-xl border border-border/70 bg-background p-4">
+              <summary className="font-semibold text-sm md:text-base text-foreground cursor-pointer list-none flex items-center justify-between gap-3">
+                <span>{isHi ? faq.questionHi : faq.questionEn}</span>
+                <span className="text-primary font-bold">+</span>
+              </summary>
+              <p className="mt-3 text-xs md:text-sm text-muted-foreground leading-relaxed">
+                {isHi ? faq.answerHi : faq.answerEn}
+              </p>
+            </details>
+          ))}
         </div>
       </section>
 

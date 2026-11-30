@@ -4,6 +4,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
+import { CONTACT } from '@/config/contact';
 
 const TrainBookingFAQ = () => {
     const faqs = [
@@ -158,7 +159,7 @@ const TrainBookingFAQ = () => {
         },
         {
             question: "How to contact you for urgent booking?",
-            answer: "For urgent inquiries, call or WhatsApp us at <b>+91-9203650311</b>. We are available to assist with last-minute travel plans from Bhilai, Durg, and Raipur."
+            answer: `For urgent inquiries, call or WhatsApp us at <b>${CONTACT.phoneE164}</b>. We are available to assist with last-minute travel plans from Bhilai, Durg, and Raipur.`
         },
 
         // SECTION 8: INTERNAL LINK BOOSTERS

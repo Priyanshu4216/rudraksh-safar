@@ -2,20 +2,26 @@ import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { ALL_KUMBH_CITIES } from '@/data/kumbh/cities';
 import { ALL_INDIA_STATES, getCitiesForState } from '@/data/kumbh/allIndiaCities';
+import { NASHIK_PHASE1_CITIES, isNashikCityIndexable } from '@/data/nashik';
+import { waHref } from '@/config/contact';
+import type { KumbhHub } from '@/data/nashik/types';
 import { Search, MapPin, ArrowRight } from 'lucide-react';
 
 interface KumbhCityLinksSectionProps {
+  hub?: KumbhHub;
   lang?: 'en' | 'hi';
   currentCitySlug?: string;
   currentStateSlug?: string;
 }
 
 export const KumbhCityLinksSection: React.FC<KumbhCityLinksSectionProps> = ({
+  hub = 'haridwar',
   lang = 'en',
   currentCitySlug,
   currentStateSlug
 }) => {
   const isHi = lang === 'hi';
+  const isNashik = hub === 'nashik';
   const [isOpen, setIsOpen] = useState(true);
   const [selectedStateSlug, setSelectedStateSlug] = useState<string>(currentStateSlug || 'all-top');
   const [searchQuery, setSearchQuery] = useState('');
@@ -43,6 +49,71 @@ export const KumbhCityLinksSection: React.FC<KumbhCityLinksSectionProps> = ({
     // Default: Top 75 ranked cities across India
     return ALL_KUMBH_CITIES.slice(0, 75);
   }, [searchQuery, activeState]);
+
+  if (isNashik) {
+    return (
+      <section
+        className="my-10"
+        aria-label={isHi ? 'छत्तीसगढ़ और मध्य भारत से नासिक कुंभ 2027 प्रस्थान' : 'Nashik Simhastha Kumbh 2027 departures from Chhattisgarh & Central India'}
+      >
+        <div className="p-5 rounded-2xl border border-teal-600/30 bg-teal-600/5">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400 mb-3">
+            <MapPin className="w-4 h-4" />
+            <span>
+              {isHi
+                ? 'छत्तीसगढ़ एवं मध्य भारत प्रस्थान शहर (Phase 1)'
+                : 'Chhattisgarh & Central India Departure Cities (Phase 1)'}
+            </span>
+          </div>
+          <p className="text-xs text-muted-foreground mb-4">
+            {isHi
+              ? 'अपने शहर से ट्रेन, बस और ठहरने की योजना के लिए नीचे शहर चुनें।'
+              : 'Select your departure city to enquire about verified train, road, and stay options for Nashik-Trimbakeshwar Simhastha 2027.'}
+          </p>
+          <div className="flex flex-wrap gap-2.5">
+            {NASHIK_PHASE1_CITIES.map((city) => {
+              const indexable = isNashikCityIndexable(city);
+              const cityUrl = isHi
+                ? `/hi/kumbh-mela-2027/nashik/packages/from-${city.slug}`
+                : `/kumbh-mela-2027/nashik/packages/from-${city.slug}`;
+
+              if (indexable) {
+                return (
+                  <Link
+                    key={city.slug}
+                    to={cityUrl}
+                    className={`px-4 py-2 rounded-full border text-xs sm:text-sm font-medium transition-all ${
+                      currentCitySlug === city.slug
+                        ? 'border-teal-700 bg-teal-700 text-white shadow-sm'
+                        : 'border-border/90 bg-card text-foreground/90 hover:border-teal-600 hover:bg-teal-600/5 hover:text-teal-700 dark:hover:text-teal-400'
+                    }`}
+                  >
+                    {isHi ? `${city.nameHi} से` : `From ${city.nameEn}`}
+                  </Link>
+                );
+              }
+
+              const enquiryText = isHi
+                ? `नमस्ते रुद्राक्ष सफ़र, मुझे ${city.nameHi} से नासिक-त्र्यंबकेश्वर सिंहस्थ कुंभ 2027 की यात्रा जानकारी चाहिए।`
+                : `Hi Rudraksh Safar, I want Nashik-Trimbakeshwar Simhastha Kumbh 2027 travel details from ${city.nameEn}.`;
+
+              return (
+                <a
+                  key={city.slug}
+                  href={waHref(enquiryText)}
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="px-4 py-2 rounded-full border border-border/90 bg-card text-foreground/90 hover:border-teal-600 hover:bg-teal-600/5 hover:text-teal-700 dark:hover:text-teal-400 text-xs sm:text-sm font-medium transition-all"
+                >
+                  {isHi ? `${city.nameHi} से (पूछताछ)` : `From ${city.nameEn} (Enquire)`}
+                </a>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section

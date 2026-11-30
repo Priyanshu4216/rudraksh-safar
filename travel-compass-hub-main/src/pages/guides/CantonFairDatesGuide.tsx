@@ -22,10 +22,11 @@ import {
   MessageCircle,
   Sparkles
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const CantonFairDatesGuide = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/canton-fair-dates-and-phases';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },

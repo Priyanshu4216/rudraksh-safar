@@ -12,6 +12,7 @@ import {
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import { Ship, Anchor, Map, Utensils, ShieldCheck, LifeBuoy, CreditCard, Ticket } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const CruiseBookingFAQ = () => {
     const faqCategories = [
@@ -262,7 +263,7 @@ const CruiseBookingFAQ = () => {
                                 <Anchor className="w-5 h-5" />
                                 Plan My Cruise
                             </Link>
-                            <a href="tel:919203650311" className="inline-flex items-center justify-center gap-2 bg-white border border-input text-foreground px-8 py-4 rounded-lg font-semibold hover:bg-muted/50 transition-all">
+                            <a href={`tel:${CONTACT.whatsappDigits}`} className="inline-flex items-center justify-center gap-2 bg-white border border-input text-foreground px-8 py-4 rounded-lg font-semibold hover:bg-muted/50 transition-all">
                                 Call for Cruise Deals
                             </a>
                         </div>

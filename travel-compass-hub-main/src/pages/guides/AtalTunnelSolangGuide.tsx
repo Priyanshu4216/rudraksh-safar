@@ -23,10 +23,11 @@ import {
   Phone,
   MessageCircle
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const AtalTunnelSolangGuide = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/atal-tunnel-solang-guide';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },

@@ -2,8 +2,9 @@ import { HOME_CITY } from '@/lib/travelMeta';
 import { getPrice, formatPrice } from '@/utils/getPrice';
 import pattayaHero from "@/assets/hot-deals-pattaya-hero.jpg";
 import coralIslandImg from "@/assets/hot-deals-coral-island.jpg";
+import { CONTACT } from '@/config/contact';
 
-export const PHONE_NUMBER = '919203650311';
+export const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 export const generatePackageFAQs = (pkg: typeof allPackages[0]) => {
   // If specific AEO FAQs are provided in the package data, use them partially or fully
@@ -33,7 +34,7 @@ export const generatePackageFAQs = (pkg: typeof allPackages[0]) => {
     },
     {
       question: `How do I book this ${pkg.location} tour from Bhilai?`,
-      answer: `Booking is simple! Contact Rudraksh Safar at +91-9203650311 via WhatsApp or call. We serve travelers from Bhilai, Raipur, Durg, and all of Chhattisgarh. We handle all arrangements from your doorstep including pickup, flights, hotels, and complete tour management.`
+      answer: `Booking is simple! Contact Rudraksh Safar at ${CONTACT.phoneE164} via WhatsApp or call. We serve travelers from Bhilai, Raipur, Durg, and all of Chhattisgarh. We handle all arrangements from your doorstep including pickup, flights, hotels, and complete tour management.`
     },
     {
       question: `Can I customize the ${pkg.title} itinerary?`,

@@ -17,6 +17,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { CONTACT } from '@/config/contact';
 
 const DamsAndLakesNearBhilai = () => {
     const { scrollYProgress } = useScroll();
@@ -50,7 +51,7 @@ const DamsAndLakesNearBhilai = () => {
                     "@type": "LocalBusiness",
                     "name": "Rudraksh Safar",
                     "url": "https://rudrakshsafar.com",
-                    "telephone": "+919203650311",
+                    "telephone": CONTACT.phoneE164,
                     "priceRange": "₹-₹₹"
                 }
             },

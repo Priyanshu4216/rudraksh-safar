@@ -5,13 +5,16 @@ import Footer from '@/components/Footer';
 import { BreadcrumbCrumb, KumbhBreadcrumbSchema } from './seo/KumbhBreadcrumbSchema';
 import { KumbhStickyMobileCTA } from './KumbhStickyMobileCTA';
 import { KUMBH_DISCLAIMERS } from '@/data/kumbh/disclaimers';
-import { OFFICIAL_SOURCES, HARIDWAR_KUMBH_FACTS } from '@/data/kumbh/kumbh2027';
+import { OFFICIAL_SOURCES } from '@/data/kumbh/kumbh2027';
 import { KUMBH_SITE } from '@/data/kumbh/site';
-import { Calendar, CheckCircle2, ChevronRight, Globe, ShieldAlert, BookOpen, ExternalLink } from 'lucide-react';
+import { NASHIK_DISCLAIMERS, NTKMA_PORTAL_URL, NASHIK_DATA_VERIFIED_ON } from '@/data/nashik';
+import type { KumbhHub } from '@/data/nashik/types';
+import { CheckCircle2, ChevronRight, Globe, ShieldAlert, BookOpen, ExternalLink } from 'lucide-react';
 
 interface KumbhLayoutProps {
   children: React.ReactNode;
   breadcrumbs: BreadcrumbCrumb[];
+  hub?: KumbhHub;
   lang?: 'en' | 'hi';
   city?: string;
   preferredSnan?: string;
@@ -20,12 +23,14 @@ interface KumbhLayoutProps {
 export const KumbhLayout: React.FC<KumbhLayoutProps> = ({
   children,
   breadcrumbs,
+  hub = 'haridwar',
   lang = 'en',
   city,
-  preferredSnan
+  preferredSnan,
 }) => {
   const location = useLocation();
   const isHi = lang === 'hi';
+  const isNashik = hub === 'nashik';
 
   // Toggle path between /hi/... and English
   const getLanguageToggleUrl = (): string => {
@@ -35,6 +40,25 @@ export const KumbhLayout: React.FC<KumbhLayoutProps> = ({
       return `/hi${location.pathname}`;
     }
   };
+
+  const verifiedText = isNashik
+    ? isHi
+      ? `अंतिम सत्यापन: 30 नवंबर 2026 · स्रोत: नासिक-त्र्यंबकेश्वर कुंभ मेला प्राधिकरण (NTKMA)`
+      : `Last verified: 30 Nov 2026 · Source: Nashik-Trimbakeshwar Kumbh Mela Authority`
+    : isHi
+      ? `अंतिम सत्यापन: 15 नवंबर 2026 · स्रोत: उत्तराखंड मेला प्रशासन`
+      : `Last verified: 15 Nov 2026 · Source: Uttarakhand Mela Administration`;
+
+  const sourcesList = isNashik
+    ? [
+        {
+          name: 'Nashik-Trimbakeshwar Kumbh Mela Authority (NTKMA)',
+          url: NTKMA_PORTAL_URL,
+          accessedOn: NASHIK_DATA_VERIFIED_ON,
+          details: 'Snan Calendar and Amrut Snan Calendar 2027, Parikrama & Logistics reference.',
+        },
+      ]
+    : OFFICIAL_SOURCES;
 
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col font-sans selection:bg-orange-500/20 selection:text-orange-950 dark:selection:text-orange-200">
@@ -50,23 +74,19 @@ export const KumbhLayout: React.FC<KumbhLayoutProps> = ({
             <div className="flex items-center gap-2 text-muted-foreground flex-wrap">
               <span className="inline-flex items-center gap-1.5 font-medium text-foreground">
                 <CheckCircle2 className="w-3.5 h-3.5 text-green-600 dark:text-green-400" />
-                {isHi ? "सत्यापित सूचना" : "Verified Guide"}:
+                {isHi ? 'सत्यापित सूचना' : 'Verified Guide'}:
               </span>
-              <span>
-                {isHi
-                  ? `अंतिम सत्यापन: 15 नवंबर 2026 · स्रोत: उत्तराखंड मेला प्रशासन`
-                  : `Last verified: 15 Nov 2026 · Source: Uttarakhand Mela Administration`}
-              </span>
+              <span>{verifiedText}</span>
             </div>
 
             <div className="flex items-center gap-4">
               <Link
                 to={getLanguageToggleUrl()}
                 className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-background border border-border hover:border-primary/50 text-foreground font-medium transition-colors text-xs"
-                title={isHi ? "Switch to English" : "हिंदी में पढ़ें"}
+                title={isHi ? 'Switch to English' : 'हिंदी में पढ़ें'}
               >
                 <Globe className="w-3.5 h-3.5 text-primary" />
-                <span>{isHi ? "English Version" : "हिंदी में पढ़ें"}</span>
+                <span>{isHi ? 'English Version' : 'हिंदी में पढ़ें'}</span>
               </Link>
             </div>
           </div>
@@ -96,13 +116,19 @@ export const KumbhLayout: React.FC<KumbhLayoutProps> = ({
         </nav>
 
         {/* Mandatory Mela Administration Compliance Disclaimer Banner */}
-        <aside className="container mx-auto px-4 sm:px-6 mt-4" aria-label="Official Compliance Disclaimer">
+        <aside className="container mx-auto px-4 sm:px-6 mt-4" aria-label="Pilgrim Advisory and Independence Disclaimer">
           <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3.5 text-xs text-amber-950 dark:text-amber-200 flex items-start gap-2.5">
             <ShieldAlert className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
             <p className="leading-relaxed">
-              <strong className="font-semibold">{isHi ? "आधिकारिक सूचना: " : "Official Advisory: "}</strong>
-              {isHi ? KUMBH_DISCLAIMERS.melaAccessHi : KUMBH_DISCLAIMERS.melaAccess}{" "}
-              {isHi ? KUMBH_DISCLAIMERS.independentPublisherHi : KUMBH_DISCLAIMERS.independentPublisher}
+              <strong className="font-semibold">{isHi ? 'तीर्थयात्री सूचना: ' : 'Pilgrim Advisory: '}</strong>
+              {isNashik ? (
+                isHi ? NASHIK_DISCLAIMERS.independenceHi : NASHIK_DISCLAIMERS.independenceEn
+              ) : (
+                <>
+                  {isHi ? KUMBH_DISCLAIMERS.melaAccessHi : KUMBH_DISCLAIMERS.melaAccess}{' '}
+                  {isHi ? KUMBH_DISCLAIMERS.independentPublisherHi : KUMBH_DISCLAIMERS.independentPublisher}
+                </>
+              )}
             </p>
           </div>
         </aside>
@@ -118,33 +144,49 @@ export const KumbhLayout: React.FC<KumbhLayoutProps> = ({
             <div className="space-y-1.5 p-4 rounded-xl bg-muted/20 border border-border/40">
               <h4 className="font-semibold text-foreground flex items-center gap-1.5 text-sm">
                 <BookOpen className="w-4 h-4 text-primary" />
-                {isHi ? "प्रकाशन एवं समीक्षा" : "Editorial & Review Team"}
+                {isHi ? 'प्रकाशन एवं समीक्षा' : 'Editorial & Review Team'}
               </h4>
               <p>
-                <strong>{isHi ? "प्रकाशक" : "Publisher"}:</strong> {KUMBH_SITE.brandName}
+                <strong>{isHi ? 'प्रकाशक' : 'Publisher'}:</strong> {KUMBH_SITE.brandName}
               </p>
               <p>
-                <strong>{isHi ? "संपादकीय डेस्क" : "Editorial Desk"}:</strong> {isHi ? KUMBH_SITE.author.nameHi : KUMBH_SITE.author.name}
+                <strong>{isHi ? 'संपादकीय डेस्क' : 'Editorial Desk'}:</strong>{' '}
+                {isHi ? KUMBH_SITE.author.nameHi : KUMBH_SITE.author.name}
               </p>
               <p>
-                <strong>{isHi ? "धार्मिक परामर्श" : "Tradition Verification"}:</strong> {isHi ? KUMBH_SITE.reviewer.nameHi : KUMBH_SITE.reviewer.name}
+                <strong>{isHi ? 'धार्मिक परामर्श' : 'Tradition Verification'}:</strong>{' '}
+                {isHi ? KUMBH_SITE.reviewer.nameHi : KUMBH_SITE.reviewer.name}
               </p>
               <p className="text-[11px] text-muted-foreground/80">
-                {isHi ? "संशोधन तिथि: 15 नवंबर 2026" : "Content Last Updated: 15 November 2026"}
+                {isNashik
+                  ? isHi
+                    ? 'संशोधन तिथि: 30 नवंबर 2026'
+                    : 'Content Last Updated: 30 November 2026'
+                  : isHi
+                    ? 'संशोधन तिथि: 15 नवंबर 2026'
+                    : 'Content Last Updated: 15 November 2026'}
               </p>
             </div>
 
             <div className="space-y-1.5 p-4 rounded-xl bg-muted/20 border border-border/40 md:col-span-1 lg:col-span-2">
               <h4 className="font-semibold text-foreground flex items-center gap-1.5 text-sm">
                 <ExternalLink className="w-4 h-4 text-primary" />
-                {isHi ? "सत्यापित आधिकारिक स्रोत" : "Official Citations & Sources"}
+                {isHi ? 'सत्यापित स्रोत' : 'Sources & Citations'}
               </h4>
               <ul className="space-y-1.5">
-                {OFFICIAL_SOURCES.map((src, i) => (
+                {sourcesList.map((src, i) => (
                   <li key={i} className="flex items-start gap-1.5">
                     <span className="text-primary font-bold">•</span>
                     <span>
-                      <strong className="text-foreground">{src.name}</strong> ({isHi ? "पहुंच तिथि" : "Accessed"}: {src.accessedOn}) — {src.details}
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-foreground hover:text-primary underline underline-offset-2"
+                      >
+                        {src.name}
+                      </a>{' '}
+                      ({isHi ? 'पहुंच तिथि' : 'Accessed'}: {src.accessedOn}) — {src.details}
                     </span>
                   </li>
                 ))}
@@ -155,9 +197,7 @@ export const KumbhLayout: React.FC<KumbhLayoutProps> = ({
       </main>
 
       <Footer />
-
-      {/* Mobile Sticky WhatsApp / Call Bar */}
-      <KumbhStickyMobileCTA lang={lang} city={city} preferredSnan={preferredSnan} />
+      <KumbhStickyMobileCTA hub={hub} lang={lang} city={city} preferredSnan={preferredSnan} />
     </div>
   );
 };

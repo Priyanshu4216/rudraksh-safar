@@ -133,7 +133,7 @@ const SnanDatesPage: React.FC<SnanDatesPageProps> = ({ lang = 'en' }) => {
       {/* Semantic Full Bathing Table for Crawler Accessibility */}
       <section className="my-12 pt-8 border-t border-border/60">
         <h2 className="text-xl md:text-2xl font-serif font-bold text-foreground mb-4">
-          {isHi ? "संपूर्ण स्नान तिथि तालिका (प्रशासनिक घोषणा)" : "Complete Bathing Schedule Table (Official Schedule)"}
+          {isHi ? "संपूर्ण स्नान तिथि तालिका (प्रशासनिक घोषणा)" : "Complete Bathing Schedule Table (Mela Administration)"}
         </h2>
 
         <div className="overflow-x-auto border border-border rounded-xl">

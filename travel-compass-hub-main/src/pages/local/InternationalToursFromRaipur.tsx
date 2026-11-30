@@ -12,6 +12,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import RelatedServices from '@/components/RelatedServices';
 import { Plane, Globe, ShieldCheck, MapPin } from 'lucide-react';
 import { internationalPackages } from '@/pages/InternationalPackages';
+import { CONTACT } from '@/config/contact';
 
 const InternationalToursFromRaipur = () => {
 
@@ -89,7 +90,7 @@ const InternationalToursFromRaipur = () => {
             "@type": "TravelAgency",
             "name": "Rudraksh Safar",
             "logo": "https://rudrakshsafar.com/logo.png",
-            "telephone": "+919203650311",
+            "telephone": CONTACT.phoneE164,
             "areaServed": {
                 "@type": "City",
                 "name": "Raipur"

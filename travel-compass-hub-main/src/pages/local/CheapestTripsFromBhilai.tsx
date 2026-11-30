@@ -16,6 +16,7 @@ import BudgetEstimator from '@/components/BudgetEstimator';
 import TravelReality from '@/components/TravelReality';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import RelatedServices from '@/components/RelatedServices';
+import { CONTACT } from '@/config/contact';
 
 const CheapestTripsFromBhilai = () => {
     // Hyper-Local Budget Destinations Data with Real Transit Info
@@ -92,7 +93,7 @@ const CheapestTripsFromBhilai = () => {
                 "@id": "https://rudrakshsafar.com/#travelagency",
                 "name": "Rudraksh Safar",
                 "url": "https://rudrakshsafar.com",
-                "telephone": "+919203650311",
+                "telephone": CONTACT.phoneE164,
                 "priceRange": "₹",
                 "areaServed": [
                     { "@type": "Place", "name": "Bhilai" },

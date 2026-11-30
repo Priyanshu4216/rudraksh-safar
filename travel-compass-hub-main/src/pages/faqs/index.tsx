@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { HelpCircle, Plane, Train, Hotel, Car, Globe, FileText, Anchor, MapPin } from 'lucide-react';
 import LeadMagnetCTA from '@/components/conversion/LeadMagnetCTA';
+import { CONTACT } from '@/config/contact';
 
 const FAQHub = () => {
     const faqSchema = {
@@ -120,7 +121,7 @@ const FAQHub = () => {
                             <Link to="/contact" className="btn-primary inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-primary-foreground hover:bg-primary/90">
                                 Contact Us
                             </Link>
-                            <a href="https://wa.me/919203650311" className="inline-flex items-center justify-center px-8 py-3 rounded-full border border-input bg-background hover:bg-accent hover:text-accent-foreground">
+                            <a href={`https://wa.me/${CONTACT.whatsappDigits}`} className="inline-flex items-center justify-center px-8 py-3 rounded-full border border-input bg-background hover:bg-accent hover:text-accent-foreground">
                                 WhatsApp Chat
                             </a>
                         </div>

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Download, Lock, CheckCircle2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { CONTACT } from '@/config/contact';
 
 interface LeadMagnetCTAProps {
     title?: string;
@@ -30,7 +31,7 @@ const LeadMagnetCTA = ({
 
             // In a real app, this would trigger a WhatsApp API message or email dispatch
             // For now, we simulate providing the resource
-            window.open('https://wa.me/919203650311?text=' + encodeURIComponent(`Hi! I just unlocked the ${magnetType} from your website. Can you send me the PDF?`), '_blank');
+            window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=` + encodeURIComponent(`Hi! I just unlocked the ${magnetType} from your website. Can you send me the PDF?`), '_blank');
         }, 800);
     };
 

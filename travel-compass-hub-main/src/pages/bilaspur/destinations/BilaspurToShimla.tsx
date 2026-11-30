@@ -4,6 +4,7 @@ import Footer from '../../../components/Footer';
 import { BilaspurSchema } from '../../../components/seo/BilaspurSchema';
 import { MapPin, Phone, MessageCircle, Calendar, Check, X, Clock, Sun } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { CONTACT } from '@/config/contact';
 
 export const BilaspurToShimla = () => {
   const price = 10500;
@@ -82,7 +83,7 @@ export const BilaspurToShimla = () => {
                 </div>
               </div>
               <div className="flex gap-4">
-                <a href="https://wa.me/919203650311" target="_blank" rel="noopener noreferrer" className="bg-[#25D366] text-white font-bold py-3 px-6 rounded-xl shadow hover:bg-[#128C7E] transition-colors flex items-center gap-2">
+                <a href={`https://wa.me/${CONTACT.whatsappDigits}`} target="_blank" rel="noopener noreferrer" className="bg-[#25D366] text-white font-bold py-3 px-6 rounded-xl shadow hover:bg-[#128C7E] transition-colors flex items-center gap-2">
                   <MessageCircle className="w-5 h-5" /> Get Custom Quote
                 </a>
               </div>
@@ -209,7 +210,7 @@ export const BilaspurToShimla = () => {
                   </ul>
                 </div>
 
-                <a href="tel:9203650311" className="w-full block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl transition-colors mb-3">
+                <a href={`tel:${CONTACT.phoneLocalDigits}`} className="w-full block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl transition-colors mb-3">
                   Call to Book
                 </a>
                 <p className="text-xs text-center text-gray-400">Speak to our Bilaspur travel expert</p>

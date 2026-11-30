@@ -2,6 +2,7 @@
 // Supports Google Gemini, Groq (Llama 3.3 70B), OpenAI (GPT-4o), and Anthropic (Claude 3.5 Sonnet)
 
 import { AiRateLimiter, sanitizeInput, clampNumber } from '@/lib/aiSafety';
+import { CONTACT } from '@/config/contact';
 
 export interface TripRequest {
     packageChoice: string;
@@ -535,7 +536,7 @@ export function formatItineraryForSharing(itinerary: GeneratedItinerary, trip: T
     out += `\n📞 CONTACT RUDRAKSH SAFAR:\n`;
     out += `Main Office: Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai, CG - 490021\n`;
     out += `Associate Office: Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3, Durg 490021\n`;
-    out += `Phone: +91 92036 50311 (Office) | +91 92291 50311 (Sanjeev Chaudhary) | +91 97130 57086 (Priyanshu Chaudhary)\n`;
+    out += `Phone: {CONTACT.phoneDisplay} (Office) | {CONTACT.phoneDisplay} (Sanjeev Chaudhary) | {CONTACT.secondaryPhoneDisplay} (Priyanshu Chaudhary)\n`;
     out += `Email: rudrakshsafar@gmail.com | Web: https://rudrakshsafar.com\n`;
 
     return out;
@@ -545,7 +546,7 @@ export function formatItineraryForSharing(itinerary: GeneratedItinerary, trip: T
  * Builds formatted WhatsApp Inquiry URL
  */
 export function buildWhatsAppInquiryUrl(trip: TripRequest, itinerary?: GeneratedItinerary): string {
-    const phoneNumber = "919203650311";
+    const phoneNumber = CONTACT.whatsappDigits;
     const vibes = trip.vibes.length > 0 ? trip.vibes.join(', ') : 'Standard';
 
     let text = `*New Trip Inquiry from Website (AI Planner)* 🚀✨\n\n` +

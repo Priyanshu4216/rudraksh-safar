@@ -8,6 +8,7 @@ import {
 import { BookingStepper } from '../components/BookingStepper';
 import { supabase } from '../lib/supabase';
 import logoLight from '../assets/logo-light.png';
+import { CONTACT } from '@/config/contact';
 
 export const BookingConfirmation = () => {
   const [searchParams] = useSearchParams();
@@ -43,7 +44,7 @@ export const BookingConfirmation = () => {
               firstName: 'Priyanshu',
               lastName: 'Chaudhary',
               email: 'rudrakshsafar@gmail.com',
-              phone: '+91 97130 57086',
+              phone: `${CONTACT.secondaryPhoneDisplay}`,
               gstin: '22AAAAA0000A1Z5',
               roomName: 'Luxury Lake View Suite',
               boardName: 'Complimentary Buffet Breakfast Included',
@@ -64,7 +65,7 @@ export const BookingConfirmation = () => {
             firstName: 'Priyanshu',
             lastName: 'Chaudhary',
             email: 'rudrakshsafar@gmail.com',
-            phone: '+91 97130 57086',
+            phone: `${CONTACT.secondaryPhoneDisplay}`,
             gstin: '22AAAAA0000A1Z5',
             specialRequests: 'High floor with Lake Pichola view'
           });
@@ -468,7 +469,7 @@ export const BookingConfirmation = () => {
 
             <div class="support-box">
               <div class="support-text">
-                📞 <b>Customer Care:</b> 9203650311 &nbsp;|&nbsp; ✉️ <b>Support Email:</b> rudrakshsafar@gmail.com
+                📞 <b>Customer Care:</b> ${CONTACT.phoneLocalDigits} &nbsp;|&nbsp; ✉️ <b>Support Email:</b> rudrakshsafar@gmail.com
               </div>
               <div style="font-size:11px; color:#3b82f6; font-weight:700;">24/7 Helpline</div>
             </div>
@@ -798,7 +799,7 @@ export const BookingConfirmation = () => {
               </h3>
               <div className="space-y-1.5 text-xs text-blue-800 font-medium">
                 <p className="flex items-center gap-2">
-                  <span className="font-bold">Customer Care:</span> 9203650311
+                  <span className="font-bold">Customer Care:</span> {CONTACT.phoneLocalDigits}
                 </p>
                 <p className="flex items-center gap-2">
                   <span className="font-bold">Support Email:</span> rudrakshsafar@gmail.com

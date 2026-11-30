@@ -8,6 +8,7 @@ import { Link } from 'react-router-dom';
 import { MapPin, Calendar, Clock, Shield, CheckCircle, Info, Phone, Star, Mountain, ArrowRight } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import AnimatedSection from '@/components/AnimatedSection';
+import { CONTACT } from '@/config/contact';
 
 const LadakhPillar = () => {
     const heroImage = "/images/ladakh/ladakh-img-12.webp"; // Placeholder - high quality Ladakh image
@@ -19,7 +20,7 @@ const LadakhPillar = () => {
         "description": "Premium Ladakh Tour Packages from Delhi. Expert-led road trips via Manali and Srinagar. Best price guarantee for 2026 expeditions.",
         "url": "https://rudrakshsafar.com/domestic-tours/ladakh",
         "image": heroImage,
-        "telephone": "+91-9203650311",
+        "telephone": CONTACT.phoneE164,
         "priceRange": "₹₹",
         "address": {
             "@type": "PostalAddress",
@@ -269,7 +270,7 @@ const LadakhPillar = () => {
                                     Whether you want a budget trip or a luxury glamping experience, we customize packages from Bhilai, Raipur, and Delhi.
                                 </p>
                                 <Button variant="default" className="gap-2">
-                                    <Phone className="w-4 h-4" /> Call Expert: +91-9203650311
+                                    <Phone className="w-4 h-4" /> Call Expert: {CONTACT.phoneE164}
                                 </Button>
                             </div>
                         </section>

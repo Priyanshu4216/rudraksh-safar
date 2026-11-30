@@ -6,6 +6,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import PageLoader from '@/components/PageLoader';
 import AnimatedSection from '@/components/AnimatedSection';
+import { CONTACT } from '@/config/contact';
 
 const PrivacyPolicy = () => {
   const [isLoading, setIsLoading] = useState(true);
@@ -229,7 +230,7 @@ const PrivacyPolicy = () => {
                 <strong>Rudraksh Safar — Grievance Officer</strong><br />
                 GE Road, Bhilai 3, Chhattisgarh – 490021<br />
                 Email: rudrakshsafar@gmail.com<br />
-                Phone / WhatsApp: +91 92036 50311<br />
+                Phone / WhatsApp: {CONTACT.phoneDisplay}<br />
                 <em>Response Time: Within 30 days of complaint receipt</em>
               </p>
             </div>

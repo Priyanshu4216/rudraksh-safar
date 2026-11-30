@@ -6,6 +6,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import PageLoader from '@/components/PageLoader';
 import AnimatedSection from '@/components/AnimatedSection';
+import { CONTACT } from '@/config/contact';
 
 const TermsConditions = () => {
   const [isLoading, setIsLoading] = useState(true);
@@ -304,7 +305,7 @@ const TermsConditions = () => {
                 <strong>Rudraksh Safar</strong><br />
                 GE Road, Bhilai 3, Chhattisgarh – 490021<br />
                 Email: rudrakshsafar@gmail.com<br />
-                Phone / WhatsApp: +91 92036 50311
+                Phone / WhatsApp: {CONTACT.phoneDisplay}
               </p>
             </div>
           </div>

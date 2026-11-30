@@ -1,5 +1,6 @@
 import React from 'react';
 import { MessageCircle, Phone, Sparkles, ShieldCheck } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const TellUsCTA: React.FC = () => {
   return (
@@ -29,7 +30,7 @@ const TellUsCTA: React.FC = () => {
 
             <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
               <a
-                href="https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar%2C%20I%20want%20a%20free%20trip%20quote."
+                href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%2C%20I%20want%20a%20free%20trip%20quote.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#8c1d2f] font-bold text-sm sm:text-base shadow-xl hover:bg-amber-50 hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2"
@@ -39,11 +40,11 @@ const TellUsCTA: React.FC = () => {
               </a>
 
               <a
-                href="tel:+919203650311"
+                href={`tel:${CONTACT.phoneE164}`}
                 className="w-full sm:w-auto px-7 py-4 rounded-full border-2 border-white/80 hover:bg-white/15 text-white font-bold text-sm sm:text-base backdrop-blur-sm transition-all flex items-center justify-center gap-2"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call +91 92036 50311</span>
+                <span>Call {CONTACT.phoneDisplay}</span>
               </a>
             </div>
           </div>

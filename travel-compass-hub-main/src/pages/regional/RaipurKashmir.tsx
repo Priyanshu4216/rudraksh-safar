@@ -6,6 +6,7 @@ import SEOHead from '@/components/SEOHead';
 import { Button } from '@/components/ui/button';
 import { MapPin, Plane, MessageSquare, IndianRupee } from 'lucide-react';
 import TourPackageSchema from '@/components/seo/TourPackageSchema';
+import { CONTACT } from '@/config/contact';
 
 const RaipurKashmir = () => {
     return (
@@ -37,7 +38,7 @@ const RaipurKashmir = () => {
                             <Button size="lg" className="bg-primary hover:bg-primary/90 text-white px-8" onClick={() => window.open('https://rudrakshsafar.com/contact', '_self')}>
                                 Get Free Quote
                             </Button>
-                            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 px-8" onClick={() => window.open('https://wa.me/919203650311', '_blank')}>
+                            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 px-8" onClick={() => window.open(`https://wa.me/${CONTACT.whatsappDigits}`, '_blank')}>
                                 <MessageSquare className="w-5 h-5 mr-2" /> WhatsApp Expert
                             </Button>
                         </div>

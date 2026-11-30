@@ -6,6 +6,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import PageLoader from '@/components/PageLoader';
 import AnimatedSection from '@/components/AnimatedSection';
+import { CONTACT } from '@/config/contact';
 
 const CancellationPolicy = () => {
   const [isLoading, setIsLoading] = useState(true);
@@ -62,7 +63,7 @@ const CancellationPolicy = () => {
                 <li>All cancellation requests must be submitted exclusively in writing via:
                   <ul className="mt-2 ml-4">
                     <li>— Email: <strong>rudrakshsafar@gmail.com</strong> (Subject: "Cancellation Request – [Booking ID]")</li>
-                    <li>— WhatsApp message to: <strong>+91 92036 50311</strong> (with booking ID clearly stated)</li>
+                    <li>— WhatsApp message to: <strong>{CONTACT.phoneDisplay}</strong> (with booking ID clearly stated)</li>
                   </ul>
                 </li>
                 <li><strong>Verbal cancellation requests — by phone call or in person — will not be accepted or processed.</strong> Only written requests are valid.</li>
@@ -234,7 +235,7 @@ const CancellationPolicy = () => {
               <h2 className="text-xl font-semibold text-foreground mt-8 mb-4">14. Contact for Cancellations</h2>
               <p className="text-muted-foreground">
                 <strong>Email:</strong> rudrakshsafar@gmail.com (Subject: "Cancellation Request – [Booking ID]")<br />
-                <strong>WhatsApp:</strong> +91 92036 50311<br />
+                <strong>WhatsApp:</strong> {CONTACT.phoneDisplay}<br />
                 <strong>Response Time:</strong> Within 24–48 working hours
               </p>
 

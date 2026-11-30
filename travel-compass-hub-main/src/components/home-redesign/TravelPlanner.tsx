@@ -9,6 +9,7 @@ import { PLANNER_CONFIG } from "@/data/plannerData";
 import { sanitizeUrlParam } from "@/lib/validation";
 import { toast } from "@/hooks/use-toast";
 import Confetti from 'react-confetti';
+import { CONTACT } from '@/config/contact';
 
 interface TravelPlannerProps {
     isOpen: boolean;
@@ -16,7 +17,7 @@ interface TravelPlannerProps {
     initialType: string | null;
 }
 
-const PHONE_NUMBER = "919203650311";
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const TravelPlanner = ({ isOpen, onClose, initialType }: TravelPlannerProps) => {
     const [step, setStep] = useState(1);

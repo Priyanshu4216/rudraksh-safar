@@ -10,8 +10,9 @@ import { toast } from '@/hooks/use-toast';
 import { useBotProtection } from '@/hooks/useBotProtection';
 import { contactFormSchema, sanitizeUrlParam } from '@/lib/validation';
 import { motion } from 'framer-motion';
+import { CONTACT } from '@/config/contact';
 
-const PHONE_NUMBER = '919203650311';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const contactInfo = [
   {
@@ -42,7 +43,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: 'Talk to an Expert',
-    details: ['+91 92036 50311 (Office)', '+91 92291 50311 (Sanjeev Chaudhary)', '+91 97130 57086 (Priyanshu Chaudhary)'],
+    details: [`${CONTACT.phoneDisplay} (Office)`, `${CONTACT.phoneDisplay} (Sanjeev Chaudhary)`, `${CONTACT.secondaryPhoneDisplay} (Priyanshu Chaudhary)`],
   },
   {
     icon: Mail,
@@ -150,7 +151,7 @@ const ContactSection = ({ showGallery = true }: ContactSectionProps) => {
             "@context": "https://schema.org",
             "@type": "TravelAgency",
             "name": "Rudraksh Safar",
-            "telephone": "+91 92036 50311",
+            "telephone": CONTACT.phoneDisplay,
             "email": "rudrakshsafar@gmail.com",
             "address": {
               "@type": "PostalAddress",

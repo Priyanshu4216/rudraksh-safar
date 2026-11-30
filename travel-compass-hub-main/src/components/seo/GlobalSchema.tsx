@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { CONTACT } from '@/config/contact';
 
 const GlobalSchema = () => {
     const siteUrl = 'https://rudrakshsafar.com';
@@ -9,7 +10,7 @@ const GlobalSchema = () => {
         {
             "@type": "TravelAgency",
             "@id": `${siteUrl}/#organization`,
-            "name": "Sanjeev Enterprises (Rudraksh Safar)",
+            "name": "Rudraksh Safar",
             "url": siteUrl,
             "logo": {
                 "@type": "ImageObject",
@@ -21,7 +22,7 @@ const GlobalSchema = () => {
                 "@type": "ImageObject",
                 "url": logoUrl
             },
-            "telephone": "+919229150311",
+            "telephone": CONTACT.phoneE164,
             "taxID": "22AGBPC7350G1ZZ",
             "aggregateRating": {
                 "@type": "AggregateRating",
@@ -33,16 +34,16 @@ const GlobalSchema = () => {
             "email": "rudrakshsafar@gmail.com",
             "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "GE Road, In Front of Petrol Pump, Bhilai-3",
-                "addressLocality": "Durg",
+                "streetAddress": "Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela",
+                "addressLocality": "Bhilai",
                 "addressRegion": "Chhattisgarh",
                 "postalCode": "490021",
                 "addressCountry": "IN"
             },
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": "21.2120",
-                "longitude": "81.3733"
+                "latitude": "21.1938",
+                "longitude": "81.3509"
             },
             "openingHoursSpecification": [
                 {
@@ -71,7 +72,7 @@ const GlobalSchema = () => {
             "priceRange": "₹₹",
             "contactPoint": {
                 "@type": "ContactPoint",
-                "telephone": "+919203650311",
+                "telephone": CONTACT.phoneE164,
                 "contactType": "customer service",
                 "areaServed": "IN",
                 "availableLanguage": ["English", "Hindi"]

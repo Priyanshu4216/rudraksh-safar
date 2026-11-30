@@ -45,6 +45,7 @@ import {
   HelpCircle,
   Share2
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const ManaliKasolStrangersTrip = () => {
   const [selectedBatch, setSelectedBatch] = useState('Weekend Batch 1');
@@ -60,7 +61,7 @@ const ManaliKasolStrangersTrip = () => {
   });
 
   const officialPdfUrl = '/Pdf/Rudraksh_Safar_Manali_Kasol_5999.pdf';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
   const whatsappUrl = (customMsg?: string) => {
     const text = customMsg || `Hello Rudraksh Safar, I am interested in the Manali × Kasol Strangers Trip (₹5,999). I am traveling from ${activeCityTab.toUpperCase()}. Please share upcoming batch dates and seat availability.`;
     return `https://wa.me/91${contactPhone}?text=${encodeURIComponent(text)}`;
@@ -219,7 +220,7 @@ const ManaliKasolStrangersTrip = () => {
         'provider': {
           '@type': 'TravelAgency',
           'name': 'Rudraksh Safar',
-          'telephone': '+919713057086',
+          'telephone': `${CONTACT.secondaryPhoneE164}`,
           'url': 'https://rudrakshsafar.com',
           'address': {
             '@type': 'PostalAddress',
@@ -388,7 +389,7 @@ const ManaliKasolStrangersTrip = () => {
         <title>Manali × Kasol The Strangers Trip ₹5,999 | 5N/6D Social Group Tour | Rudraksh Safar</title>
         <meta
           name="description"
-          content="Come Solo. Meet Your Squad. Book 5N/6D Manali × Kasol Strangers Trip for ₹5,999 with AC Tempo Traveller, Kasol riverside camp, Solang Valley & bonfire. Special transit assistance from Bhilai, Raipur & Durg! Call 9713057086."
+          content={`Come Solo. Meet Your Squad. Book 5N/6D Manali × Kasol Strangers Trip for ₹5,999 with AC Tempo Traveller, Kasol riverside camp, Solang Valley & bonfire. Special transit assistance from Bhilai, Raipur & Durg! Call ${CONTACT.secondaryPhoneCompact}.`}
         />
         <meta
           name="keywords"
@@ -410,7 +411,7 @@ const ManaliKasolStrangersTrip = () => {
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Manali × Kasol The Strangers Trip ₹5,999 | Rudraksh Safar" />
-        <meta name="twitter:description" content="Come Solo. Meet Your Squad. Join our 5N/6D social group trip to Manali & Kasol. Special booking assistance from Bhilai, Raipur & Durg. Call 9713057086." />
+        <meta name="twitter:description" content={`Come Solo. Meet Your Squad. Join our 5N/6D social group trip to Manali & Kasol. Special booking assistance from Bhilai, Raipur & Durg. Call ${CONTACT.secondaryPhoneCompact}.`} />
         <meta name="twitter:image" content="https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?q=80&w=1200" />
         
         {/* Geo Tags for Local SEO */}
@@ -433,7 +434,7 @@ const ManaliKasolStrangersTrip = () => {
         </span>
         <span>Delhi Departures Every Friday | Dedicated Transit Sync for Travellers from <strong>Bhilai</strong>, <strong>Raipur</strong> &amp; <strong>Durg</strong>!</span>
         <a href={`tel:${contactPhone}`} className="underline font-bold hover:text-amber-100 ml-1 inline-flex items-center gap-1">
-          <Phone className="w-3 h-3 inline" /> Call 9713057086
+          <Phone className="w-3 h-3 inline" /> Call {CONTACT.secondaryPhoneCompact}
         </a>
       </div>
 
@@ -604,7 +605,7 @@ const ManaliKasolStrangersTrip = () => {
                     className="w-full inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-amber-300 font-bold py-2.5 px-4 rounded-lg border border-slate-700 transition text-sm"
                   >
                     <Phone className="w-4 h-4 text-amber-400" />
-                    Call Us: 9713057086
+                    Call Us: {CONTACT.secondaryPhoneCompact}
                   </a>
                 </div>
               </div>
@@ -1810,7 +1811,7 @@ const ManaliKasolStrangersTrip = () => {
             <div className="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
               <span>Rudraksh Safar • Registered Travel Agency • GST: 22AGBPC7350G1ZZ</span>
               <a href={`tel:${contactPhone}`} className="text-amber-600 font-bold hover:underline">
-                Direct Helpdesk: 9713057086
+                Direct Helpdesk: {CONTACT.secondaryPhoneCompact}
               </a>
             </div>
           </div>
@@ -1847,7 +1848,7 @@ const ManaliKasolStrangersTrip = () => {
               className="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3.5 rounded-lg border border-slate-600 transition"
             >
               <Phone className="w-5 h-5 text-amber-400" />
-              Call 9713057086
+              Call {CONTACT.secondaryPhoneCompact}
             </a>
 
             <a
@@ -1937,7 +1938,7 @@ const ManaliKasolStrangersTrip = () => {
                 <input
                   type="tel"
                   required
-                  placeholder="e.g. 9713057086"
+                  placeholder={`e.g. ${CONTACT.secondaryPhoneCompact}`}
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                   className="w-full text-sm px-3.5 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-amber-500"
@@ -2000,7 +2001,7 @@ const ManaliKasolStrangersTrip = () => {
                 <p className="text-xs text-slate-500">
                   Prefer direct phone conversation? <br />
                   <a href={`tel:${contactPhone}`} className="text-amber-600 font-bold hover:underline">
-                    Call 9713057086 directly
+                    Call {CONTACT.secondaryPhoneCompact} directly
                   </a>
                 </p>
               </div>
@@ -2067,7 +2068,7 @@ const ManaliKasolStrangersTrip = () => {
         </div>
         <div className="flex items-center gap-2">
           <a
-            href="tel:9713057086"
+            href={`tel:${CONTACT.secondaryPhoneCompact}`}
             className="p-2.5 rounded-lg bg-slate-800 text-slate-200 border border-slate-700 hover:bg-slate-700 transition"
             aria-label="Call Trip Advisor"
           >

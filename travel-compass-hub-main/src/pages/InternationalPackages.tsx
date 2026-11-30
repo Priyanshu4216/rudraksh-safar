@@ -17,8 +17,9 @@ import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
 import RelatedServices from '@/components/RelatedServices';
 import { getPrice, formatPrice } from '@/utils/getPrice';
+import { CONTACT } from '@/config/contact';
 
-const PHONE_NUMBER = '919203650311';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 export const internationalPackages = [
   {

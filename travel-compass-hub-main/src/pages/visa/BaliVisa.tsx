@@ -8,8 +8,9 @@ import PageLoader from '@/components/PageLoader';
 import AnimatedSection from '@/components/AnimatedSection';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { FileCheck, Clock, Banknote, AlertCircle, FileText, Plane, Calendar, MessageCircle, ExternalLink, CheckCircle2, XCircle } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
-const PHONE_NUMBER = '919203650311';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const faqSchema = {
   "@context": "https://schema.org",

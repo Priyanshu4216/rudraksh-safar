@@ -2,6 +2,7 @@
 // Creates an executive, agency-grade A4 document ready for Print / Save as PDF
 
 import { GeneratedItinerary, TripRequest } from '@/services/aiTripPlanner.service';
+import { CONTACT } from '@/config/contact';
 
 export function printItineraryPdf(itinerary: GeneratedItinerary, trip: TripRequest): void {
     const bookingRef = `RS-${Date.now().toString().slice(-6)}`;
@@ -357,8 +358,8 @@ export function printItineraryPdf(itinerary: GeneratedItinerary, trip: TripReque
             <span class="badge-ref">REF: ${bookingRef}</span><br>
             <strong>Main Office:</strong> Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai, CG - 490021<br>
             <strong>Associate Office:</strong> Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3, Durg 490021<br>
-            <strong>Phone:</strong> +91 92036 50311 (Office) | +91 92291 50311 (Sanjeev Chaudhary)<br>
-            <strong>Operations:</strong> +91 97130 57086 (Priyanshu Chaudhary)<br>
+            <strong>Phone:</strong> ${CONTACT.phoneDisplay} (Office) | ${CONTACT.phoneDisplay} (Sanjeev Chaudhary)<br>
+            <strong>Operations:</strong> ${CONTACT.secondaryPhoneDisplay} (Priyanshu Chaudhary)<br>
             <strong>Email:</strong> rudrakshsafar@gmail.com | <strong>Web:</strong> www.rudrakshsafar.com
         </div>
     </div>
@@ -513,7 +514,7 @@ export function printItineraryPdf(itinerary: GeneratedItinerary, trip: TripReque
             <strong>Main Office:</strong> Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai (C.G.) - 490021
         </div>
         <div>
-            Helpline: <strong>+91 92036 50311 / +91 92291 50311 / +91 97130 57086</strong> • rudrakshsafar@gmail.com
+            Helpline: <strong>${CONTACT.phoneDisplay} / ${CONTACT.phoneDisplay} / ${CONTACT.secondaryPhoneDisplay}</strong> • rudrakshsafar@gmail.com
         </div>
     </div>
 

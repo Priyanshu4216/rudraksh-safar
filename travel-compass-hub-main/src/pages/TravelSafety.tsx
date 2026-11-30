@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import { Button } from '@/components/ui/button';
 import { ShieldCheck, PhoneCall, Heart, Plane, Users, Baby, Clock, DollarSign } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const TravelSafety = () => {
     return (
@@ -115,7 +116,7 @@ const TravelSafety = () => {
                             </p>
                             <div className="mt-4 flex gap-4">
                                 <Button variant="default" asChild>
-                                    <a href="tel:+919203650311">Speak to a Safety Expert</a>
+                                    <a href={`tel:${CONTACT.phoneE164}`}>Speak to a Safety Expert</a>
                                 </Button>
                             </div>
                         </div>

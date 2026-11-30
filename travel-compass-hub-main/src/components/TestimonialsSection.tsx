@@ -6,6 +6,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Helmet } from 'react-helmet-async';
 import { motion, AnimatePresence } from 'framer-motion';
+import { CONTACT } from '@/config/contact';
 
 const testimonials = [
   {
@@ -54,7 +55,7 @@ const testimonials = [
   },
 ];
 
-const PHONE_NUMBER = '919203650311';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const TestimonialsSection = () => {
   const [currentIndex, setCurrentIndex] = useState(0);

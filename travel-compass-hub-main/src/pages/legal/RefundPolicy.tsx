@@ -6,6 +6,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import PageLoader from '@/components/PageLoader';
 import AnimatedSection from '@/components/AnimatedSection';
+import { CONTACT } from '@/config/contact';
 
 const RefundPolicy = () => {
   const [isLoading, setIsLoading] = useState(true);
@@ -258,7 +259,7 @@ const RefundPolicy = () => {
               <p className="text-muted-foreground">
                 <strong>Email:</strong> rudrakshsafar@gmail.com<br />
                 <strong>Subject Line:</strong> Refund Request – [Booking ID]<br />
-                <strong>WhatsApp:</strong> +91 92036 50311<br />
+                <strong>WhatsApp:</strong> {CONTACT.phoneDisplay}<br />
                 <strong>Response Time:</strong> Within 48 working hours of request receipt
               </p>
             </div>

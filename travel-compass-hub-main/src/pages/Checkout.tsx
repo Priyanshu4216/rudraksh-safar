@@ -9,6 +9,7 @@ import {
 import { useCurrency } from '../contexts/CurrencyContext';
 import { BookingStepper } from '../components/BookingStepper';
 import { supabase } from '../lib/supabase';
+import { CONTACT } from '@/config/contact';
 
 declare global {
   interface Window {
@@ -329,7 +330,7 @@ export const Checkout = () => {
                         <Phone className="w-4 h-4 text-gray-400 absolute left-4 top-1/2 -translate-y-1/2" />
                         <input
                           type="tel" required autoComplete="tel"
-                          placeholder="+91 97130 57086"
+                          placeholder={`${CONTACT.secondaryPhoneDisplay}`}
                           className="w-full pl-11 pr-4 py-3 rounded-xl border border-gray-300 bg-gray-50 focus:bg-white focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all"
                           value={phone}
                           onChange={e => setPhone(e.target.value)}

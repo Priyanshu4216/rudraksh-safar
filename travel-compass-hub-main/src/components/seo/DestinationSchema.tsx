@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { DestinationContentData } from '@/data/destinations/types';
+import { CONTACT } from '@/config/contact';
 
 interface DestinationSchemaProps {
     title: string;
@@ -37,7 +38,7 @@ const DestinationSchema = ({
         },
         contactPoint: {
             '@type': 'ContactPoint',
-            telephone: '+919203650311',
+            telephone: CONTACT.phoneE164,
             contactType: 'customer service',
             areaServed: 'IN'
         },

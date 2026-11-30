@@ -13,7 +13,8 @@ import { getBestTimeToVisit } from '@/lib/travelMeta';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
-const PHONE_NUMBER = '919203650311';
+import { CONTACT } from '@/config/contact';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const familyPackages = [
   {

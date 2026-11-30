@@ -7,6 +7,7 @@ import { Calendar, Map, Wallet, Sun, CheckCircle2, ArrowRight } from 'lucide-rea
 import { Button } from '@/components/ui/button';
 import FAQSection from '@/components/seo/FAQSection';
 import AnimatedSection from '@/components/AnimatedSection';
+import { CONTACT } from '@/config/contact';
 
 const DubaiItinerary3Days = () => {
     useEffect(() => {
@@ -213,7 +214,7 @@ const DubaiItinerary3Days = () => {
                         </p>
                         <div className="flex flex-col sm:flex-row justify-center gap-4">
                             <Button size="lg" className="bg-blue-500 hover:bg-blue-600 text-white font-bold text-lg h-14 px-8 rounded-full" asChild>
-                                <a href="https://wa.me/919203650311?text=Hi, I would like to book a 3-day Dubai weekend package.">
+                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I would like to book a 3-day Dubai weekend package.`}>
                                     Start Planning via WhatsApp
                                 </a>
                             </Button>

@@ -11,6 +11,7 @@ import { Input } from '@/components/ui/input';
 import { useToast } from '@/components/ui/use-toast';
 import { Plane, PartyPopper, Heart, Users, Briefcase, MapPin, IndianRupee, Send, CheckCircle2 } from 'lucide-react';
 import SmartImage from '../../../components/SmartImage';
+import { CONTACT } from '@/config/contact';
 
 const ThailandPlanner = () => {
     const { toast } = useToast();
@@ -72,7 +73,7 @@ const ThailandPlanner = () => {
             `👥 Pax: ${formData.pax}\n\n` +
             `Generated via Thailand Planner`;
 
-        const waLink = `https://wa.me/919203650311?text=${encodeURIComponent(message)}`;
+        const waLink = `https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(message)}`;
         window.open(waLink, '_blank');
 
         toast({

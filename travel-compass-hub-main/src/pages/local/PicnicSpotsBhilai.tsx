@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
+import { CONTACT } from '@/config/contact';
 
 interface PicnicSpot {
   id: string;
@@ -439,7 +440,7 @@ const FAQS = [
   },
   {
     q: 'Can you arrange a cab for a picnic?',
-    a: 'Yes. We arrange cars, Tempo Travellers and buses from Bhilai, Durg and Raipur. Call +91 92036 50311.',
+    a: `Yes. We arrange cars, Tempo Travellers and buses from Bhilai, Durg and Raipur. Call ${CONTACT.phoneDisplay}.`,
   },
 ];
 
@@ -538,7 +539,7 @@ const PicnicSpotsBhilai = () => {
 
   const whatsappBuilderHref = useMemo(() => {
     const msg = `Hi Rudraksh Safar, I want a picnic trip to ${builderSpot} for ${groupSize} people. Please share a ${vehicleSuggestion.vehicle} quote.`;
-    return `https://wa.me/919203650311?text=${encodeURIComponent(msg)}`;
+    return `https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(msg)}`;
   }, [builderSpot, groupSize, vehicleSuggestion.vehicle]);
 
   const packedCount = useMemo(() => Object.values(packed).filter(Boolean).length, [packed]);
@@ -552,7 +553,7 @@ const PicnicSpotsBhilai = () => {
         '@id': 'https://rudrakshsafar.com/#org',
         name: 'Rudraksh Safar',
         url: 'https://rudrakshsafar.com/',
-        telephone: '+919203650311',
+        telephone: CONTACT.phoneE164,
         areaServed: ['Bhilai', 'Durg', 'Raipur'],
         address: {
           '@type': 'PostalAddress',
@@ -614,7 +615,7 @@ const PicnicSpotsBhilai = () => {
         <title>Best Picnic Spots Near Bhilai, Raipur & Durg (2026): 20 Places, Costs & Routes</title>
         <meta
           name="description"
-          content="20 tested picnic spots within 2.5 hours of Bhilai, Raipur and Durg: waterfalls, dams, zoos and offbeat forests with fees, distance, season and safety. Cab help: 92036 50311."
+          content={`20 tested picnic spots within 2.5 hours of Bhilai, Raipur and Durg: waterfalls, dams, zoos and offbeat forests with fees, distance, season and safety. Cab help: 92036 50311.`}
         />
         <link rel="canonical" href="https://rudrakshsafar.com/tour-packages-from-bhilai/picnic-spots" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />

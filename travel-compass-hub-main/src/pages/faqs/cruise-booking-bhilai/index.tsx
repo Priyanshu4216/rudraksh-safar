@@ -12,6 +12,7 @@ import {
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import { Ship, MapPin, Plane, HelpCircle, ShieldCheck, FileText, UserCheck } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const CruiseBookingBhilaiFAQ = () => {
     const faqCategories = [
@@ -332,7 +333,7 @@ const CruiseBookingBhilaiFAQ = () => {
                                 <Ship className="w-5 h-5" />
                                 Book Cruise Appointment
                             </Link>
-                            <a href="https://wa.me/919203650311" className="inline-flex items-center justify-center gap-2 bg-white border border-input text-foreground px-8 py-4 rounded-lg font-semibold hover:bg-muted/50 transition-all">
+                            <a href={`https://wa.me/${CONTACT.whatsappDigits}`} className="inline-flex items-center justify-center gap-2 bg-white border border-input text-foreground px-8 py-4 rounded-lg font-semibold hover:bg-muted/50 transition-all">
                                 WhatsApp Us
                             </a>
                         </div>

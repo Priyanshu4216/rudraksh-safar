@@ -19,6 +19,7 @@ import RelatedServices from '@/components/RelatedServices';
 import { Link } from 'react-router-dom';
 import { domesticPackages } from '@/pages/DomesticPackages';
 import { internationalPackages } from '@/pages/InternationalPackages';
+import { CONTACT } from '@/config/contact';
 const TourPackagesFromRaipur = () => {
 
 
@@ -61,7 +62,7 @@ const TourPackagesFromRaipur = () => {
         { question: "Do you assist with visas for international trips from Raipur?", answer: "Yes, our Raipur office team provides complete visa assistance for all countries including Thailand, Dubai, Singapore, and Schengen countries." },
         { question: "Are flights included in the package cost?", answer: "Our standard packages include accommodation, transfers, and sightseeing. Flights are usually extra, but we can bundle them to give you an all-inclusive price." },
         { question: "Can I book a group tour from Raipur?", answer: "Absolutely. We organize group tours for families, colleges, and corporates from Raipur with special group discounts." },
-        { question: "How can I contact your Raipur agent?", answer: "You can reach our Raipur support directly via WhatsApp or call at +91 92036 50311 for quick quotes and itinerary planning." },
+        { question: "How can I contact your Raipur agent?", answer: `You can reach our Raipur support directly via WhatsApp or call at ${CONTACT.phoneDisplay} for quick quotes and itinerary planning.` },
     ];
 
     const jsonLd = {
@@ -72,7 +73,7 @@ const TourPackagesFromRaipur = () => {
         "provider": {
             "@type": "TravelAgency",
             "name": "Rudraksh Safar",
-            "telephone": "+919203650311",
+            "telephone": CONTACT.phoneE164,
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3",

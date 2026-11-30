@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, MessageSquare, Star, Plane, Train } from 'lucide-react';
 import LocalBusinessSchema from '@/components/seo/LocalBusinessSchema';
+import { CONTACT } from '@/config/contact';
 
 const RaipurHub = () => {
     return (
@@ -38,7 +39,7 @@ const RaipurHub = () => {
                         <Button size="lg" className="w-full sm:w-auto text-lg px-8 py-6 h-auto" onClick={() => window.open('https://rudrakshsafar.com/contact', '_self')}>
                             Get Free Quote
                         </Button>
-                        <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg px-8 py-6 h-auto border-green-600 text-green-600 hover:bg-green-50" onClick={() => window.open('https://wa.me/919203650311', '_blank')}>
+                        <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg px-8 py-6 h-auto border-green-600 text-green-600 hover:bg-green-50" onClick={() => window.open(`https://wa.me/${CONTACT.whatsappDigits}`, '_blank')}>
                             <MessageSquare className="w-5 h-5 mr-2" /> WhatsApp Expert
                         </Button>
                     </div>

@@ -2,6 +2,7 @@ import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Train, Plane, Car, MapPin, Clock, ShieldCheck, CheckCircle2 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 interface DepartureLogisticsProps {
   originCity: 'Bhilai' | 'Raipur' | 'Bilaspur' | 'Durg';
@@ -224,10 +225,10 @@ export const DepartureLogisticsEngine: React.FC<DepartureLogisticsProps> = ({ or
           </div>
           <div className="whitespace-nowrap">
             <a
-              href="tel:9229150311"
+              href={`tel:${CONTACT.phoneE164}`}
               className="text-xs font-bold px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg inline-flex items-center gap-1.5 transition"
             >
-              Direct Call: +91 9229150311
+              Direct Call: +91 {CONTACT.phoneLocalDigits}
             </a>
           </div>
         </div>

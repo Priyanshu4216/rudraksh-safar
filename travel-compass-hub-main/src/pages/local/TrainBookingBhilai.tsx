@@ -14,6 +14,7 @@ import FAQsSection from '@/components/FAQsSection';
 import TLDRSection from '@/components/TLDRSection';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import RelatedServices from '@/components/RelatedServices';
+import { CONTACT } from '@/config/contact';
 
 
 
@@ -53,7 +54,7 @@ const TrainBookingBhilai = () => {
                 "provider": {
                     "@type": "TravelAgency",
                     "name": "Rudraksh Safar",
-                    "telephone": "+919203650311",
+                    "telephone": CONTACT.phoneE164,
                     "address": {
                         "@type": "PostalAddress",
                         "addressLocality": "Bhilai",
@@ -129,7 +130,7 @@ const TrainBookingBhilai = () => {
                             </p>
                             <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                 <Button size="lg" className="bg-green-600 hover:bg-green-700 gap-2" asChild>
-                                    <a href="https://wa.me/919203650311?text=Hi, I need help with Train Ticket Booking from Bhilai" target="_blank" rel="noopener noreferrer">
+                                    <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I need help with Train Ticket Booking from Bhilai`} target="_blank" rel="noopener noreferrer">
                                         <Phone className="w-5 h-5" />
                                         WhatsApp for Seat Check
                                     </a>
@@ -289,7 +290,7 @@ const TrainBookingBhilai = () => {
                         <h2 className="text-2xl font-bold mb-6">Need a Confirmed Seat?</h2>
                         <p className="text-muted-foreground mb-8 max-w-xl mx-auto">Don't risk untrusted apps. Get professional booking assistance with refund support.</p>
                         <Button size="lg" className="bg-orange-600 hover:bg-orange-700 h-14 text-lg px-8" asChild>
-                            <a href="https://wa.me/919203650311?text=Check Seat Availability for me">
+                            <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Check Seat Availability for me`}>
                                 <Calendar className="w-5 h-5 mr-2" />
                                 Check Availability Now
                             </a>

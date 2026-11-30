@@ -1,6 +1,7 @@
 import { Phone, Calendar } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { CONTACT } from '@/config/contact';
 
 interface BookingCTAProps {
     text?: string;
@@ -24,7 +25,7 @@ const BookingCTA = ({
                     className="bg-white text-indigo-700 hover:bg-gray-100 font-bold h-14 px-8 text-lg"
                     asChild
                 >
-                    <a href="https://wa.me/919203650311?text=Hi,%20I%20am%20interested%20in%20a%20Goa%20Package" target="_blank" rel="noopener noreferrer">
+                    <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi,%20I%20am%20interested%20in%20a%20Goa%20Package`} target="_blank" rel="noopener noreferrer">
                         <Phone className="w-5 h-5 mr-2" />
                         Book via WhatsApp
                     </a>

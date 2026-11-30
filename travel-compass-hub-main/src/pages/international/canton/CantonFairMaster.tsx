@@ -29,10 +29,11 @@ import {
   Sparkles,
   Info
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const CantonFairMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/international-tours/canton-fair-china';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const [b2bFormData, setB2bFormData] = useState({
     companyName: '',
@@ -78,7 +79,7 @@ const CantonFairMaster = () => {
     'provider': {
       '@type': 'TravelAgency',
       'name': 'Rudraksh Safar',
-      'telephone': '+919713057086',
+      'telephone': `${CONTACT.secondaryPhoneE164}`,
       'url': 'https://rudrakshsafar.com'
     }
   };
@@ -429,7 +430,7 @@ const CantonFairMaster = () => {
                   <Briefcase className="w-4 h-4 mr-2" /> Submit Business Quote Request via WhatsApp
                 </Button>
                 <p className="text-[11px] text-slate-500 mt-2">
-                  Prefer direct phone conversation? Call our business travel lead at <a href={`tel:${contactPhone}`} className="text-amber-400 font-bold hover:underline">9713057086</a>.
+                  Prefer direct phone conversation? Call our business travel lead at <a href={`tel:${contactPhone}`} className="text-amber-400 font-bold hover:underline">{CONTACT.secondaryPhoneCompact}</a>.
                 </p>
               </div>
             </form>

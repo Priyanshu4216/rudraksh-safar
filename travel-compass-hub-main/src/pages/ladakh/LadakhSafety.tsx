@@ -8,6 +8,7 @@ import { Link } from 'react-router-dom';
 import { Shield, HeartPulse, Activity, AlertTriangle, CheckCircle, Phone } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import LadakhFAQ from '@/components/ladakh/LadakhFAQ';
+import { CONTACT } from '@/config/contact';
 
 const LadakhSafety = () => {
     const structuredData = {
@@ -114,7 +115,7 @@ const LadakhSafety = () => {
                         </div>
                         <div className="p-4 bg-background rounded-lg">
                             <p className="text-xs text-muted-foreground">Rudraksh Safar Support</p>
-                            <p className="font-bold text-xl text-gold">+91 92036 50311</p>
+                            <p className="font-bold text-xl text-gold">{CONTACT.phoneDisplay}</p>
                         </div>
                     </div>
                 </div>

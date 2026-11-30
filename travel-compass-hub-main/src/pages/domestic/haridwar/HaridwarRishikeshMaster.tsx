@@ -24,10 +24,11 @@ import {
   Tent,
   Mountain
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const HaridwarRishikeshMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/domestic-tours/haridwar-rishikesh';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -45,7 +46,7 @@ const HaridwarRishikeshMaster = () => {
     'provider': {
       '@type': 'TravelAgency',
       'name': 'Rudraksh Safar',
-      'telephone': '+919713057086',
+      'telephone': `${CONTACT.secondaryPhoneE164}`,
       'url': 'https://rudrakshsafar.com'
     }
   };
@@ -295,7 +296,7 @@ const HaridwarRishikeshMaster = () => {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a href={`tel:${contactPhone}`}>
                 <Button className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-6 py-2.5">
-                  <Phone className="w-4 h-4 mr-2" /> Call 9713057086
+                  <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.secondaryPhoneCompact}
                 </Button>
               </a>
               <Link to="/kumbh-mela-2027">

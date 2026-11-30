@@ -1,4 +1,5 @@
 import countriesRaw from './visaCountries.json';
+import { CONTACT } from '@/config/contact';
 
 export interface CountryVisa {
   slug: string;
@@ -22,7 +23,7 @@ export interface CountryVisa {
   checked: string;
 }
 
-export const VISA_PHONE_NUMBER = '9229150311';
+export const VISA_PHONE_NUMBER = CONTACT.phoneLocalDigits;
 
 export const createVisaWhatsAppUrl = (text: string) => {
   return `https://wa.me/91${VISA_PHONE_NUMBER}?text=${encodeURIComponent(text)}`;

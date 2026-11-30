@@ -11,6 +11,7 @@ import DepartureLogisticsEngine from '@/components/DepartureLogisticsEngine';
 
 import FAQsSection from '@/components/FAQsSection';
 import { getPrice, formatPrice } from '@/utils/getPrice';
+import { CONTACT } from '@/config/contact';
 
 const TourPackagesBilaspur = () => {
   const structuredData = {
@@ -115,7 +116,7 @@ const TourPackagesBilaspur = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" asChild className="text-lg px-8">
-                <a href="https://wa.me/919203650311?text=Hi, I want a package quote from Bilaspur" target="_blank" rel="noopener noreferrer">
+                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want a package quote from Bilaspur`} target="_blank" rel="noopener noreferrer">
                   <Phone className="w-5 h-5 mr-2" />
                   Get Custom Quote
                 </a>

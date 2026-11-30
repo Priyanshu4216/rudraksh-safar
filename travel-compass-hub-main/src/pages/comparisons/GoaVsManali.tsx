@@ -8,6 +8,7 @@ import FAQsSection from '@/components/FAQsSection';
 import DestinationFactSheet from '@/components/content/DestinationFactSheet';
 import { Check, X, Plane, Train, ThermometerSun, Snowflake } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
+import { CONTACT } from '@/config/contact';
 
 const GoaVsManali = () => {
     return (
@@ -150,7 +151,7 @@ const GoaVsManali = () => {
                     <div className="flex justify-center gap-4">
                         <a href="/domestic-packages" className="underline text-indigo-600 font-medium">View All Packages</a>
                         <span className="text-muted-foreground">|</span>
-                        <a href="https://wa.me/919203650311" className="underline text-green-600 font-medium">Chat with Expert</a>
+                        <a href={`https://wa.me/${CONTACT.whatsappDigits}`} className="underline text-green-600 font-medium">Chat with Expert</a>
                     </div>
                 </div>
 

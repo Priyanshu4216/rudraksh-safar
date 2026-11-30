@@ -1,6 +1,7 @@
 import React, { forwardRef } from 'react';
 import { MessageCircle, Phone } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
+import { CONTACT } from '@/config/contact';
 
 interface FloatingWhatsAppProps {
   packageName?: string;
@@ -14,7 +15,7 @@ const FloatingWhatsApp = forwardRef<HTMLButtonElement, FloatingWhatsAppProps>(({
   customMessage
 }, ref) => {
   const location = useLocation();
-  const contactPhone = '9229150311';
+  const contactPhone = CONTACT.phoneLocalDigits;
 
   const getContextMessage = () => {
     if (customMessage) return customMessage;

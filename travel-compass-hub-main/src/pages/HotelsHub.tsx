@@ -13,6 +13,7 @@ import { HotelSiloSchema } from '../components/seo/HotelSiloSchema';
 import { HotelTrustStrip } from '../components/hotels/HotelTrustStrip';
 import { HotelMobileStickyBar } from '../components/hotels/HotelMobileStickyBar';
 import { PRIORITY_CITY_LIST, PRIORITY_STATE_LIST, HOTEL_NAP } from '../data/hotelSiloData';
+import { CONTACT } from '@/config/contact';
 
 const CURRENCY = 'INR';
 
@@ -269,7 +270,7 @@ export const HotelsHub: React.FC = () => {
     {
       question: 'Why book hotels through Rudraksh Safar instead of big OTAs?',
       answer:
-        'You get the same live hotel inventory with Indian-traveller advantages OTAs do not offer: direct WhatsApp support on +91 92291 50311, GST-compliant corporate invoices, UPI/EMI payment in INR, and seamless hotel + cab + sightseeing bundles.',
+        `You get the same live hotel inventory with Indian-traveller advantages OTAs do not offer: direct WhatsApp support on ${CONTACT.phoneDisplay}, GST-compliant corporate invoices, UPI/EMI payment in INR, and seamless hotel + cab + sightseeing bundles.`,
     },
     {
       question: 'Can I get a GST invoice for my hotel booking?',

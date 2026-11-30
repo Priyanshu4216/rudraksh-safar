@@ -8,6 +8,7 @@ import AnimatedSection from '@/components/AnimatedSection';
 import SEOHead from '@/components/SEOHead';
 import PageLoader from '@/components/PageLoader';
 import FAQsSection from '@/components/FAQsSection';
+import { CONTACT } from '@/config/contact';
 
 const faqs = [
   {
@@ -265,7 +266,7 @@ const TravelChecklist = () => {
                   Once your bags are securely packed, let us handle the rest. We craft precision-engineered itineraries to Dubai, Thailand, and Bali, integrating flights, vetted hotels, and guaranteed sightseeing grids.
                 </p>
                 <div className="flex flex-col sm:flex-row justify-center gap-6">
-                  <a href="https://wa.me/919203650311" className="bg-white text-slate-900 hover:bg-slate-100 px-8 py-4 rounded-full font-bold text-lg transition-transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl">
+                  <a href={`https://wa.me/${CONTACT.whatsappDigits}`} className="bg-white text-slate-900 hover:bg-slate-100 px-8 py-4 rounded-full font-bold text-lg transition-transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl">
                     <Phone className="w-5 h-5" /> Trip Consultation
                   </a>
                   <Link to="/international-packages" className="bg-transparent border-2 border-white/50 hover:border-white hover:bg-white/10 px-8 py-4 rounded-full font-bold text-lg text-white transition-all flex items-center justify-center gap-2">

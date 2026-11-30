@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Helmet } from 'react-helmet-async';
 import { ReactNode } from 'react';
 import { getPrice, formatPrice } from '@/utils/getPrice';
+import { CONTACT } from '@/config/contact';
 
 interface FAQ {
   question: string;
@@ -49,7 +50,7 @@ const defaultFaqs: FAQ[] = [
   },
   {
     question: 'How can I book a tour package with Rudraksh Safar?',
-    answer: 'You can book instantly by visiting our office in Bhilai 3 (GE Road) or calling +91-9203650311. We also offer online booking via WhatsApp with secure digital payment options (UPI/NetBanking) and EMI facilities for packages above ₹25,000.',
+    answer: `You can book instantly by visiting our office in Bhilai 3 (GE Road) or calling ${CONTACT.phoneE164}. We also offer online booking via WhatsApp with secure digital payment options (UPI/NetBanking) and EMI facilities for packages above ₹25,000.`,
   },
   {
     question: 'Do you provide pickup from Raipur and Durg?',
@@ -157,14 +158,14 @@ const FAQsSection = ({
               <p className="text-foreground font-medium text-lg">
                 Still have specific questions?{' '}
                 <a
-                  href={`https://wa.me/919203650311`}
+                  href={`https://wa.me/${CONTACT.whatsappDigits}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-secondary font-bold hover:underline"
                 >
                   Chat with an Expert
                 </a>{' '}
-                or call +91-9203650311.
+                or call {CONTACT.phoneE164}.
               </p>
             </div>
           </AnimatedSection>

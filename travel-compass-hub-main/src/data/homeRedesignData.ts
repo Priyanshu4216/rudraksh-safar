@@ -15,6 +15,7 @@ import {
     Plane,
     FileCheck
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 export const HERO_CONTENT = {
     title: "Rudraksh Safar: Crafting Exceptional Travel Experiences",
@@ -22,7 +23,7 @@ export const HERO_CONTENT = {
     searchPlaceholder: "Search Kedarnath, Dubai, Bali…",
     primaryCta: "Call Now",
     secondaryCta: "WhatsApp Now",
-    phoneNumber: "919203650311"
+    phoneNumber: CONTACT.whatsappDigits
 };
 
 export const POPULAR_DESTINATIONS = [

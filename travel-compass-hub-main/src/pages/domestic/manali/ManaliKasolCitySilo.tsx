@@ -41,6 +41,7 @@ import {
 } from 'lucide-react';
 import { MANALI_KASOL_SILO_DATA, CitySiloData, getManaliCitySilo } from '@/data/manaliKasolSiloData';
 import { ManaliCityLinksSection } from '@/components/manali/ManaliCityLinksSection';
+import { CONTACT } from '@/config/contact';
 
 interface ManaliKasolCitySiloProps {
   forcedCityKey?: string;
@@ -62,7 +63,7 @@ const ManaliKasolCitySilo: React.FC<ManaliKasolCitySiloProps> = ({ forcedCityKey
 
   const city: CitySiloData = getManaliCitySilo(resolvedKey) || MANALI_KASOL_SILO_DATA.bhilai;
   const officialPdfUrl = '/Pdf/Rudraksh_Safar_Manali_Kasol_5999.pdf';
-  const contactPhone = '9713057086';
+  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
 
   const [bookingModalOpen, setBookingModalOpen] = useState(false);
   const [formData, setFormData] = useState({

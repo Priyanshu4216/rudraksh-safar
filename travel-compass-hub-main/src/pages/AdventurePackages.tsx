@@ -12,6 +12,7 @@ import FAQSection from '@/components/seo/FAQSection';
 import { useState, useEffect } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { getBestTimeToVisit } from '@/lib/travelMeta';
+import { CONTACT } from '@/config/contact';
 
 const faqs = [
   {
@@ -44,7 +45,7 @@ const faqs = [
   }
 ];
 
-const PHONE_NUMBER = '919203650311';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 interface AdventurePackage {
   id: string;

@@ -16,6 +16,7 @@ import {
     CalendarCheck,
     Check
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 interface SnanCalendarWidgetProps {
     lang?: 'en' | 'hi';
@@ -65,7 +66,7 @@ export const SnanCalendarWidget: React.FC<SnanCalendarWidgetProps> = ({ lang = '
         const title = encodeURIComponent(`${snan.occasionEn} - Haridwar Kumbh 2027`);
         const dateFormatted = snan.dateISO.replace(/-/g, '');
         const details = encodeURIComponent(
-            `Holy bathing festival at Har Ki Pauri, Haridwar.\nType: ${snan.type.toUpperCase()}.\nCrowd Advice: ${snan.crowdNoteEn}\nOfficial Source: Uttarakhand Mela Administration.\nTour Coordinator: Rudraksh Safar (+91 9203650311)`
+            `Holy bathing festival at Har Ki Pauri, Haridwar.\nType: ${snan.type.toUpperCase()}.\nCrowd Advice: ${snan.crowdNoteEn}\nOfficial Source: Uttarakhand Mela Administration.\nTour Coordinator: Rudraksh Safar (+91 ${CONTACT.phoneLocalDigits})`
         );
         const location = encodeURIComponent('Har Ki Pauri, Haridwar, Uttarakhand, India');
         return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dateFormatted}/${dateFormatted}&details=${details}&location=${location}`;
@@ -99,7 +100,7 @@ export const SnanCalendarWidget: React.FC<SnanCalendarWidgetProps> = ({ lang = '
     };
 
     const handleWhatsAppInquiry = (snan: SnanEntry) => {
-        const phone = "919203650311";
+        const phone = CONTACT.whatsappDigits;
         const message = `*Kumbh 2027 Snan Inquiry* 🕉️✨\n\n` +
             `🚩 *Bathing Date:* ${formatSnanDisplayDate(snan.dateISO)} (${snan.weekday})\n` +
             `🙏 *Festival:* ${snan.occasionEn}\n` +
@@ -322,7 +323,7 @@ export const SnanCalendarWidget: React.FC<SnanCalendarWidgetProps> = ({ lang = '
                         </span>
                     </div>
                     <a
-                        href="https://wa.me/919203650311?text=Hi, I want to book Kumbh Mela 2027 tent stay and pilgrimage package."
+                        href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to book Kumbh Mela 2027 tent stay and pilgrimage package.`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="font-bold text-orange-600 hover:text-orange-700 dark:text-orange-400 shrink-0 flex items-center gap-1"

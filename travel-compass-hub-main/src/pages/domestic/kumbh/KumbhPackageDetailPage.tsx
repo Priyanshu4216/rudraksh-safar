@@ -28,6 +28,7 @@ import {
   ChevronRight,
   Info
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 interface KumbhPackageDetailPageProps {
   slug?: string;
@@ -299,7 +300,7 @@ const KumbhPackageDetailPage: React.FC<KumbhPackageDetailPageProps> = ({ slug: p
             className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-border bg-background hover:bg-muted text-foreground font-medium text-xs md:text-sm transition-colors"
           >
             <Phone className="w-4 h-4 text-primary" />
-            <span>9713057086 / 9203650311</span>
+            <span>{CONTACT.secondaryPhoneCompact} / {CONTACT.phoneLocalDigits}</span>
           </a>
         </div>
       </section>
@@ -528,7 +529,7 @@ const KumbhPackageDetailPage: React.FC<KumbhPackageDetailPageProps> = ({ slug: p
         <div className="space-y-2 text-center md:text-left">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
             <FileText className="w-3.5 h-3.5" />
-            <span>{isHi ? "आधिकारिक प्रिंट-रेडी यात्रा दस्तावेज" : "Print-Ready Official Itinerary Document"}</span>
+            <span>{isHi ? "आधिकारिक प्रिंट-रेडी यात्रा दस्तावेज" : "Print-Ready Rudraksh Safar Itinerary"}</span>
           </div>
           <h3 className="text-2xl font-serif font-bold text-foreground">
             {isHi ? `${pkg.titleHi} का ब्रोशर डाउनलोड करें` : `Download ${pkg.titleEn} Official Brochure`}
@@ -658,7 +659,7 @@ const KumbhPackageDetailPage: React.FC<KumbhPackageDetailPageProps> = ({ slug: p
               className="w-full h-12 rounded-xl bg-green-600 hover:bg-green-700 text-white font-semibold text-sm shadow-md transition-all active:scale-95 flex items-center justify-center gap-2 mt-4"
             >
               <MessageCircle className="w-5 h-5" />
-              <span>{isHi ? "व्हाट्सएप पर तुरंत आधिकारिक कोटेशन लें" : "Receive Official Itinerary on WhatsApp"}</span>
+              <span>{isHi ? "व्हाट्सएप पर तुरंत आधिकारिक कोटेशन लें" : "Receive Itinerary on WhatsApp"}</span>
             </button>
           </form>
         </div>

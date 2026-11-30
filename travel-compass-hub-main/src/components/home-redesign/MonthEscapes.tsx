@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Calendar, ArrowRight, Sun, Snowflake, CloudRain, Sparkles } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 interface MonthPick {
   title: string;
@@ -375,12 +376,12 @@ const MonthEscapes: React.FC = () => {
         <div className="text-center mt-6 text-xs text-slate-500 dark:text-slate-400">
           Want a different month or customized dates? Chat directly with our travel desk on{' '}
           <a
-            href="https://wa.me/919203650311"
+            href={`https://wa.me/${CONTACT.whatsappDigits}`}
             target="_blank"
             rel="noopener noreferrer"
             className="text-[#8c1d2f] dark:text-amber-400 font-bold underline"
           >
-            WhatsApp +91 92036 50311
+            WhatsApp {CONTACT.phoneDisplay}
           </a>
         </div>
       </div>

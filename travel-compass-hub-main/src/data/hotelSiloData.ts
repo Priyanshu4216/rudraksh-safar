@@ -1,3 +1,4 @@
+import { CONTACT } from '@/config/contact';
 export interface HotelAreaGuide {
   name: string;
   bestFor: string;
@@ -72,10 +73,10 @@ export const HOTEL_NAP = {
   legalName: 'Sanjeev Enterprises (Rudraksh Safar)',
   website: 'https://rudrakshsafar.com',
   displayWebsite: 'www.rudrakshsafar.com',
-  phone: '9229150311',
-  phoneFormatted: '+91 92291 50311',
-  telHref: 'tel:+919229150311',
-  whatsappHref: 'https://wa.me/919229150311?text=Hello%20Rudraksh%20Safar%2C%20I%20need%20help%20booking%20a%20hotel.',
+  phone: CONTACT.phoneLocalDigits,
+  phoneFormatted: CONTACT.phoneDisplay,
+  telHref: `tel:${CONTACT.phoneE164}`,
+  whatsappHref: `https://wa.me/${CONTACT.whatsappDigits}?text=Hello%20Rudraksh%20Safar%2C%20I%20need%20help%20booking%20a%20hotel.`,
   email: 'rudrakshsafar@gmail.com',
   gstin: '22AGBPC7350G1ZZ',
   officeAddress: 'GE Road, In Front of Petrol Pump, Bhilai-3, Durg, Chhattisgarh 490021',
@@ -93,7 +94,7 @@ export const HOTEL_STATES: Record<string, HotelStateData> = {
       'For business, family weddings, and railway/airport transit in Chhattisgarh, Raipur (Telibandha & Station Road) and Bhilai (Civic Centre & Supela) offer the widest choice of verified hotels from ₹1,200 to ₹6,500 per night. Peak demand runs October to March and during wedding dates.',
     citySlugs: ['bhilai', 'raipur', 'durg', 'bilaspur'],
     highlights: [
-      'Direct local support from our Bhilai-3 (Durg) office on +91 92291 50311',
+      `Direct local support from our Bhilai-3 (Durg) office on ${CONTACT.phoneDisplay}`,
       'GST-compliant corporate invoices for industrial & SAIL/BSP visitors',
       'Curated family-safe and couple-friendly stays near railway junctions and Swami Vivekananda Airport',
       'Pay in INR via UPI, cards, or EMI with instant confirmation',
@@ -141,7 +142,7 @@ export const HOTEL_STATES: Record<string, HotelStateData> = {
       {
         question: 'Can I add sightseeing and Volvo transfers to my Himachal hotel booking?',
         answer:
-          'Yes. You can book the hotel room directly online and message Rudraksh Safar on WhatsApp (+91 92291 50311) to add Delhi–Manali Volvo tickets, cab transfers, or our Manali group tour package.',
+          `Yes. You can book the hotel room directly online and message Rudraksh Safar on WhatsApp (${CONTACT.phoneDisplay}) to add Delhi–Manali Volvo tickets, cab transfers, or our Manali group tour package.`,
       },
     ],
     lastUpdated: '2026-11-28',
@@ -281,7 +282,7 @@ export const HOTEL_CITIES: Record<string, HotelCityData> = {
       {
         question: 'Are couple-friendly hotels available in Bhilai?',
         answer:
-          'Select 3-star properties in Nehru Nagar and GE Road welcome unmarried couples with valid outstation government IDs. Message us on WhatsApp at 9229150311 to confirm property rules before booking.',
+          `Select 3-star properties in Nehru Nagar and GE Road welcome unmarried couples with valid outstation government IDs. Message us on WhatsApp at ${CONTACT.phoneLocalDigits} to confirm property rules before booking.`,
       },
       {
         question: 'Do Bhilai hotels allow early check-in for morning trains at Durg Junction?',
@@ -411,7 +412,7 @@ export const HOTEL_CITIES: Record<string, HotelCityData> = {
       {
         question: 'Can I book multiple rooms for a wedding in Raipur?',
         answer:
-          'Yes! Contact our team on WhatsApp (+91 92291 50311) for group room blocks of 5+ rooms with negotiated banquet or breakfast rates.',
+          `Yes! Contact our team on WhatsApp (${CONTACT.phoneDisplay}) for group room blocks of 5+ rooms with negotiated banquet or breakfast rates.`,
       },
     ],
     nearbyCitySlugs: ['bhilai', 'durg', 'bilaspur'],
@@ -501,7 +502,7 @@ export const HOTEL_CITIES: Record<string, HotelCityData> = {
       {
         question: 'Can Rudraksh Safar arrange local cabs from Durg Station?',
         answer:
-          'Yes, message us on WhatsApp (+91 92291 50311) for station pickups to Bhilai, Borai Industrial Area, or Raipur Airport.',
+          `Yes, message us on WhatsApp (${CONTACT.phoneDisplay}) for station pickups to Bhilai, Borai Industrial Area, or Raipur Airport.`,
       },
     ],
     nearbyCitySlugs: ['bhilai', 'raipur', 'bilaspur'],
@@ -816,7 +817,7 @@ export const HOTEL_CITIES: Record<string, HotelCityData> = {
       {
         question: 'How early should I book for Ganga Dussehra, Kanwar, or Ardh Kumbh dates?',
         answer:
-          'Major snan and festival dates sell out 4 to 8 weeks ahead. Book early with refundable rates or contact our Haridwar desk on +91 92291 50311.',
+          `Major snan and festival dates sell out 4 to 8 weeks ahead. Book early with refundable rates or contact our Haridwar desk on ${CONTACT.phoneDisplay}.`,
       },
     ],
     nearbyCitySlugs: ['rishikesh', 'manali'],
@@ -909,7 +910,7 @@ export const HOTEL_CITIES: Record<string, HotelCityData> = {
       {
         question: 'Can I book Ganga rafting along with my Rishikesh hotel?',
         answer:
-          'Yes! After booking your room, WhatsApp us at 9229150311 and our Haridwar-Rishikesh team will add government-certified Shivpuri-to-NIM Beach rafting slots.',
+          `Yes! After booking your room, WhatsApp us at ${CONTACT.phoneLocalDigits} and our Haridwar-Rishikesh team will add government-certified Shivpuri-to-NIM Beach rafting slots.`,
       },
       {
         question: 'Are Rishikesh hotels pure vegetarian?',

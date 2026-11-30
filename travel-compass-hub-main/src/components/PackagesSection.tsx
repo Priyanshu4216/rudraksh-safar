@@ -7,8 +7,9 @@ import { useRef } from 'react';
 import { getBestTimeToVisit } from '@/lib/travelMeta';
 import SmartImage from '@/components/SmartImage';
 import { Helmet } from 'react-helmet-async';
+import { CONTACT } from '@/config/contact';
 
-const PHONE_NUMBER = '919203650311';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const domesticPackages = [
   {

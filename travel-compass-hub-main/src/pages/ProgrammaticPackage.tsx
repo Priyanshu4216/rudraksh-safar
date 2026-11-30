@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Plane, CheckCircle2 } from 'lucide-react';
 import { internationalPackages } from '@/pages/InternationalPackages';
 import { domesticPackages } from '@/pages/DomesticPackages';
+import { CONTACT } from '@/config/contact';
 
 // Programmatic Content Logic
 const generateGeoContent = (origin: string, destinationName: string) => {
@@ -138,7 +139,7 @@ const ProgrammaticPackage = () => {
                             </div>
 
                             <Button
-                                onClick={() => window.open(`https://wa.me/919203650311?text=Hi, I want to book a trip to ${destName} starting from ${originCapitalized}. Please provide a quote.`, '_blank')}
+                                onClick={() => window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to book a trip to ${destName} starting from ${originCapitalized}. Please provide a quote.`, '_blank')}
                                 className="w-full bg-gold hover:bg-gold-light text-navy-deep font-bold py-6 text-lg rounded-xl transition-all hover:scale-105"
                             >
                                 Get Itinerary on WhatsApp

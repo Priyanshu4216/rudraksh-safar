@@ -97,7 +97,7 @@ const CityPackagePage: React.FC<CityPackagePageProps> = ({ slugProp, lang = 'en'
             ? `${city.nameHi} से हरिद्वार कुंभ मेला 2027 यात्रा पैकेज`
             : `Kumbh Mela 2027 Tour Package from ${city.nameEn} (Haridwar Ardh Kumbh)`
         }
-        description={`Official guided pilgrimage travel and accommodation guide from ${city.nameEn} to Haridwar Ardh Kumbh 2027.`}
+        description={`Guided pilgrimage travel and accommodation guide from ${city.nameEn} to Haridwar Ardh Kumbh 2027.`}
         url={canonicalUrl}
         lang={lang}
       />

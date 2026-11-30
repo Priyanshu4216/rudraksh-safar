@@ -7,6 +7,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Check, X, Minus, MapPin, Moon, Sun, DollarSign, Users } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { CONTACT } from '@/config/contact';
 
 const PattayaVsPhuket = () => {
     return (
@@ -227,7 +228,7 @@ const PattayaVsPhuket = () => {
                                 <Link to="/destinations/thailand">View All Thailand Packages</Link>
                             </Button>
                             <Button asChild variant="outline" size="lg" className="bg-transparent text-primary-foreground border-primary-foreground/30 hover:bg-primary-foreground/10">
-                                <a href="https://wa.me/919203650311" target="_blank" rel="noopener noreferrer">Chat with an Expert</a>
+                                <a href={`https://wa.me/${CONTACT.whatsappDigits}`} target="_blank" rel="noopener noreferrer">Chat with an Expert</a>
                             </Button>
                         </div>
                     </div>

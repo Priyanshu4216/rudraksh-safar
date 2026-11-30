@@ -69,7 +69,7 @@ const KumbhMela2027Pillar: React.FC<KumbhPillarPageProps> = ({ lang = 'en' }) =>
       <KumbhFAQSchema faqs={faqs} lang={lang} />
       <KumbhArticleSchema
         headline={isHi ? "हरिद्वार अर्ध कुंभ मेला 2027: संपूर्ण मार्गदर्शिका" : "Haridwar Ardh Kumbh Mela 2027: Complete Guide"}
-        description="Comprehensive official guide to Haridwar Ardh Kumbh Mela 2027 covering 10 bathing festivals, 3 Amrit Snans, Akharas, and pilgrimage travel logistics."
+        description="Complete guide to Haridwar Ardh Kumbh Mela 2027 covering 10 bathing festivals, 3 Amrit Snans, Akharas, and pilgrimage travel logistics."
         url={canonicalUrl}
         lang={lang}
       />
@@ -141,7 +141,7 @@ const KumbhMela2027Pillar: React.FC<KumbhPillarPageProps> = ({ lang = 'en' }) =>
         {/* Quick Spoke Directory Navigation */}
         <nav className="my-8 p-5 md:p-6 rounded-2xl border border-border bg-card/60" aria-label="Kumbh 2027 Topic Guides">
           <h2 className="text-sm font-bold uppercase tracking-wider text-primary mb-3">
-            {isHi ? "कुंभ मेला 2027 संपूर्ण गाइड अनुभाग:" : "Explore Kumbh 2027 Official Guides:"}
+            {isHi ? "कुंभ मेला 2027 संपूर्ण गाइड अनुभाग:" : "Explore Haridwar Kumbh 2027 Guides:"}
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5 text-xs font-semibold">
             <Link to={isHi ? "/hi/kumbh-mela-2027/snan-dates" : "/kumbh-mela-2027/snan-dates"} className="p-2.5 rounded-xl border border-border bg-background hover:border-primary/50 text-foreground hover:text-primary transition-colors">

@@ -8,15 +8,16 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Helmet } from 'react-helmet-async';
 import BrevoNewsletter from './newsletter/BrevoNewsletter';
+import { CONTACT } from '@/config/contact';
 
-const PHONE_NUMBER = '919203650311';
+const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const quickLinks = [
   { name: 'Home', href: '/' },
   { name: 'About Us', href: '/about-rudraksh-safar' },
-  { name: 'Packages', href: '#packages' },
-  { name: 'Destinations', href: '#destinations' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'Packages', href: '/#packages' },
+  { name: 'Destinations', href: '/#destinations' },
+  { name: 'Contact', href: '/contact' },
   { name: 'Budget Goa Itinerary', href: '/goa-budget-itinerary-from-bhilai' },
   { name: 'Bhilai Tour Packages', href: '/tour-packages-from-bhilai' },
   { name: 'Travel Agent Bhilai', href: '/travel-agent-bhilai' },
@@ -37,16 +38,16 @@ const legalLinks = [
 ];
 
 const supportLinks = [
-  { name: 'Contact Support', href: '#contact' },
+  { name: 'Contact Support', href: '/contact' },
   { name: 'Cancellation Policy', href: '/cancellation-policy' },
   { name: 'Booking Policy', id: 'booking' },
   { name: 'How It Works', href: '/how-it-works' },
-  { name: 'FAQs', href: '#faqs' },
+  { name: 'FAQs', href: '/faqs' },
 ];
 
 const kumbhFooterLinks = [
   { name: 'Haridwar Kumbh 2027 Hub', href: '/kumbh-mela-2027' },
-  { name: 'Official Snan Dates', href: '/kumbh-mela-2027/snan-dates' },
+  { name: 'Snan Dates (Mela Admin)', href: '/kumbh-mela-2027/snan-dates' },
   { name: 'How to Reach Haridwar', href: '/kumbh-mela-2027/how-to-reach' },
   { name: 'Hotels & Luxury Camps', href: '/kumbh-mela-2027/stay' },
   { name: 'Parking & Traffic Rules', href: '/kumbh-mela-2027/parking-and-traffic' },
@@ -171,7 +172,7 @@ const legalContent = {
       <p><strong>Rudraksh Safar</strong><br/>
       Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490021<br/>
       Email: rudrakshsafar@gmail.com<br/>
-      Phone: +91 92036 50311</p>
+      Phone: ${CONTACT.phoneDisplay}</p>
     `,
   },
   terms: {
@@ -243,7 +244,7 @@ const legalContent = {
       <p><strong>Rudraksh Safar</strong><br/>
       Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490021<br/>
       Email: rudrakshsafar@gmail.com<br/>
-      Phone: +91 92036 50311</p>
+      Phone: ${CONTACT.phoneDisplay}</p>
     `,
   },
   cookies: {
@@ -370,7 +371,7 @@ const legalContent = {
       <p><strong>Rudraksh Safar</strong><br/>
       Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490021<br/>
       Email: rudrakshsafar@gmail.com<br/>
-      Phone: +91 92036 50311</p>
+      Phone: ${CONTACT.phoneDisplay}</p>
     `,
   },
   refund: {
@@ -441,7 +442,7 @@ const legalContent = {
 
       <h3>9. Contact for Refund Requests</h3>
       <p>Email: rudrakshsafar@gmail.com<br/>
-      WhatsApp: +91 92036 50311<br/>
+      WhatsApp: ${CONTACT.phoneDisplay}<br/>
       <strong>Subject Line:</strong> Refund Request- [Booking ID]</p>
     `,
   },
@@ -451,7 +452,7 @@ const legalContent = {
       <p><strong>Effective Date:</strong> January 14, 2026 | <strong>Last Updated:</strong> January 14, 2026</p>
       
       <h3>1. General Cancellation Guidelines</h3>
-      <p>All cancellation requests must be submitted in writing via email (rudrakshsafar@gmail.com) or WhatsApp (+91 92036 50311). Verbal cancellation requests will not be accepted.</p>
+      <p>All cancellation requests must be submitted in writing via email (rudrakshsafar@gmail.com) or WhatsApp (${CONTACT.phoneDisplay}). Verbal cancellation requests will not be accepted.</p>
       <p><strong>IMPORTANT:</strong> The cancellation charges outlined below are indicative and subject to the specific policies of Third-Party Service Providers (airlines, hotels, tour operators, etc.). Actual charges may be higher or lower based on their terms.</p>
       
       <h3>2. Standard Cancellation Timeline</h3>
@@ -530,7 +531,7 @@ const legalContent = {
       <h3>11. Contact Us</h3>
       <p>For cancellation assistance, contact us at:<br/>
       <strong>Email:</strong> rudrakshsafar@gmail.com<br/>
-      <strong>Phone/WhatsApp:</strong> +91 92036 50311</p>
+      <strong>Phone/WhatsApp:</strong> ${CONTACT.phoneDisplay}</p>
     `,
   },
   booking: {
@@ -639,7 +640,7 @@ const legalContent = {
       <h3>13. Contact Us</h3>
       <p>For booking inquiries, contact us at:<br/>
       <strong>Email:</strong> rudrakshsafar@gmail.com<br/>
-      <strong>Phone/WhatsApp:</strong> +91 92036 50311</p>
+      <strong>Phone/WhatsApp:</strong> ${CONTACT.phoneDisplay}</p>
     `,
   },
   faqs: {
@@ -648,7 +649,7 @@ const legalContent = {
       <h3>Booking & Payments</h3>
       
       <h4>How do I book a trip with Rudraksh Safar?</h4>
-      <p>You can book by: (1) Filling out our inquiry form on the website, (2) WhatsApp us at +91 92036 50311, (3) Call us directly, or (4) Email us at rudrakshsafar@gmail.com. Our travel experts will guide you through the entire process.</p>
+      <p>You can book by: (1) Filling out our inquiry form on the website, (2) WhatsApp us at ${CONTACT.phoneDisplay}, (3) Call us directly, or (4) Email us at rudrakshsafar@gmail.com. Our travel experts will guide you through the entire process.</p>
       
       <h4>What payment methods do you accept?</h4>
       <p>We accept bank transfers (NEFT/RTGS/IMPS), credit/debit cards (Visa, MasterCard, Amex), and UPI payments. All online payments are processed securely.</p>
@@ -744,17 +745,6 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
     setModalOpen(true);
   };
 
-  const footerSchema = {
-    "@context": "https://schema.org",
-    "@type": "WPFooter",
-    "copyrightYear": new Date().getFullYear().toString(),
-    "copyrightHolder": {
-      "@type": "TravelAgency",
-      "name": "Rudraksh Safar",
-      "@id": "https://rudrakshsafar.com/#travelagency"
-    }
-  };
-
   return (
     <>
       <footer ref={ref} className="bg-black text-white relative overflow-hidden" role="contentinfo" aria-label="Site footer">
@@ -763,12 +753,6 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
           <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-navy-light rounded-full blur-[100px]" />
           <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-gold rounded-full blur-[100px]" />
         </div>
-
-        <Helmet>
-          <script type="application/ld+json">
-            {JSON.stringify(footerSchema)}
-          </script>
-        </Helmet>
 
         {/* Main Footer */}
         <div className="container relative z-10 py-20 px-4">
@@ -841,14 +825,11 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
                     <Phone className="w-4 h-4 text-gold" />
                   </div>
                   <div className="flex flex-col gap-1">
-                    <a href="tel:+919203650311" className="text-white/70 hover:text-gold transition-colors font-medium">
-                      +91 92036 50311 <span className="text-white/40 text-xs ml-1 font-normal">(Office)</span>
+                    <a href={`tel:${CONTACT.phoneE164}`} className="text-white/70 hover:text-gold transition-colors font-medium">
+                      {CONTACT.phoneDisplay} <span className="text-white/40 text-xs ml-1 font-normal">(Office)</span>
                     </a>
-                    <a href="tel:+919229150311" className="text-white/70 hover:text-gold transition-colors font-medium">
-                      +91 92291 50311 <span className="text-white/40 text-xs ml-1 font-normal">(Sanjeev Chaudhary)</span>
-                    </a>
-                    <a href="tel:+919229150311" className="text-white/70 hover:text-gold transition-colors font-medium">
-                      +91 97130 57086 <span className="text-white/40 text-xs ml-1 font-normal">(Priyanshu Chaudhary)</span>
+                    <a href={`tel:${CONTACT.secondaryPhoneE164}`} className="text-white/70 hover:text-gold transition-colors font-medium">
+                      {CONTACT.secondaryPhoneDisplay} <span className="text-white/40 text-xs ml-1 font-normal">(Priyanshu Chaudhary)</span>
                     </a>
                   </div>
                 </div>
@@ -1019,13 +1000,13 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
                 </span>
               </div>
               <p className="text-white/60 text-xs leading-relaxed max-w-2xl">
-                Registered Head Office: Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3, Durg, Chhattisgarh 490021.
-                Direct Support Hotline: <a href="tel:+919229150311" className="text-white font-medium hover:underline">+91 9229150311</a> / <a href="tel:+919203650311" className="text-white font-medium hover:underline">+91 9203650311</a> | Email: <a href="mailto:rudrakshsafar@gmail.com" className="text-white font-medium hover:underline">rudrakshsafar@gmail.com</a>
+                Head Office: Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai, Chhattisgarh 490021.
+                Direct Support Hotline: <a href="tel:+919229150311" className="text-white font-medium hover:underline">+91 9229150311</a> / <a href={`tel:${CONTACT.phoneE164}`} className="text-white font-medium hover:underline">+91 {CONTACT.phoneLocalDigits}</a> | Email: <a href="mailto:rudrakshsafar@gmail.com" className="text-white font-medium hover:underline">rudrakshsafar@gmail.com</a>
               </p>
             </div>
             <div className="flex items-center gap-3 whitespace-nowrap">
               <a
-                href="https://wa.me/919229150311?text=Hello%20Rudraksh%20Safar%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20inquire%20about%20a%20package."
+                href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent('Hello Rudraksh Safar, I visited your website and would like to inquire about a package.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-4 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs transition shadow-lg shadow-emerald-950/40"
@@ -1033,7 +1014,7 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
                 WhatsApp Inquiry
               </a>
               <a
-                href="tel:+919229150311"
+                href={`tel:${CONTACT.phoneE164}`}
                 className="px-4 py-2 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-xl text-xs border border-white/20 transition"
               >
                 Call Hotline

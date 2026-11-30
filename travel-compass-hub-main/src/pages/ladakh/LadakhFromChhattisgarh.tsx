@@ -8,6 +8,7 @@ import { Link } from 'react-router-dom';
 import { Map, Users, Plane, CheckCircle, HelpCircle } from 'lucide-react';
 import SEOHead from '@/components/SEOHead';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { CONTACT } from '@/config/contact';
 
 // Extensive 40+ FAQs for Chhattisgarh Page
 const cgFAQs = [
@@ -79,7 +80,7 @@ const LadakhFromChhattisgarh = () => {
         "name": "Rudraksh Safar Chhattisgarh",
         "description": "Leading Ladakh Tour Operator in Chhattisgarh. Serving Raipur, Bilaspur, Bhilai, Korba & Jagdalpur. Best packages with flight/train assistance.",
         "areaServed": ["Chhattisgarh", "Raipur", "Bilaspur", "Korba", "Raigarh"],
-        "telephone": "+91-9203650311"
+        "telephone": CONTACT.phoneE164
     };
 
     const faqSchema = {

@@ -9,6 +9,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Badge } from '@/components/ui/badge';
 import { Link } from 'react-router-dom';
+import { CONTACT } from '@/config/contact';
 
 const TravelGuideBhilai = () => {
     const { scrollYProgress } = useScroll();
@@ -84,7 +85,7 @@ const TravelGuideBhilai = () => {
                 "@type": "LocalBusiness",
                 "name": "Rudraksh Safar",
                 "image": "https://rudrakshsafar.com/logo.png",
-                "telephone": "+91-9203650311",
+                "telephone": CONTACT.phoneE164,
                 "address": {
                     "@type": "PostalAddress",
                     "streetAddress": "GE Road, Bhilai 3",
@@ -547,7 +548,7 @@ const TravelGuideBhilai = () => {
                 {/* Sticky Mobile CTA */}
                 <div className="fixed bottom-4 left-4 right-4 z-50 md:hidden">
                     <Button size="lg" className="w-full bg-green-600 hover:bg-green-700 text-white shadow-xl rounded-full font-bold h-14" asChild>
-                        <a href="tel:+919203650311" className="flex items-center justify-center gap-2">
+                        <a href={`tel:${CONTACT.phoneE164}`} className="flex items-center justify-center gap-2">
                             <Phone className="w-5 h-5 fill-current" /> Talk to a Travel Expert
                         </a>
                     </Button>

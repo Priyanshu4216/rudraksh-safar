@@ -10,6 +10,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQSection from '@/components/seo/FAQSection';
+import { CONTACT } from '@/config/contact';
 
 const faqs = [
     {
@@ -102,7 +103,7 @@ const AboutUs = () => {
                             },
                             "contactPoint": {
                                 "@type": "ContactPoint",
-                                "telephone": "+91-9203650311",
+                                "telephone": CONTACT.phoneE164,
                                 "contactType": "customer service",
                                 "contactOption": "TollFree",
                                 "areaServed": "IN",
@@ -399,7 +400,7 @@ const AboutUs = () => {
                         </p>
                         <div className="flex flex-col sm:flex-row justify-center gap-4">
                             <Button size="lg" className="rounded-full shadow-2xl bg-white text-primary hover:bg-slate-100 text-lg h-14 px-8" asChild>
-                                <a href="https://wa.me/919203650311?text=Hello,%20I%20would%20like%20to%20visit%20your%20office%20to%20plan%20a%20trip.">
+                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hello,%20I%20would%20like%20to%20visit%20your%20office%20to%20plan%20a%20trip.`}>
                                     <Phone className="w-5 h-5 mr-3" />
                                     Book an In-Office Appointment
                                 </a>

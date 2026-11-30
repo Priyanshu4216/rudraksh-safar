@@ -27,10 +27,11 @@ import {
   Sparkles,
   Accessibility
 } from 'lucide-react';
+import { CONTACT } from '@/config/contact';
 
 const SeniorCitizenTourPackages = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/senior-citizen-tour-packages';
-  const contactPhone = '9229150311';
+  const contactPhone = CONTACT.phoneLocalDigits;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -292,7 +293,7 @@ const SeniorCitizenTourPackages = () => {
             </a>
             <a href={`tel:+91${contactPhone}`}>
               <Button variant="outline" className="border-slate-700 text-slate-200 hover:bg-slate-800">
-                <Phone className="w-4 h-4 mr-2" /> Call +91 9229150311
+                <Phone className="w-4 h-4 mr-2" /> Call +91 {CONTACT.phoneLocalDigits}
               </Button>
             </a>
           </div>

@@ -15,6 +15,7 @@ import FAQsSection from '@/components/FAQsSection';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
+import { CONTACT } from '@/config/contact';
 
 const AnimatedCounter = ({ from = 0, to, duration = 2 }: { from?: number, to: number, duration?: number }) => {
     const nodeRef = useRef<HTMLSpanElement>(null);
@@ -389,7 +390,7 @@ const b2bDestinations: DestinationDMC[] = [
 const finalFaqs = [
     { 
         question: "How does the B2B agent onboarding process work with Rudraksh Safar?", 
-        answer: "The onboarding process is rapid and 100% digital. Submit your agency credentials using our online form below or directly message our B2B desk on WhatsApp (+91 9203650311). Our verification team reviews your trade credentials (GSTIN, MSME Udyam, or agency letterhead) within 2 hours. Once verified, you receive your dedicated Account Manager, direct wholesale tariff sheets, and unbranded promotional collateral." 
+        answer: `The onboarding process is rapid and 100% digital. Submit your agency credentials using our online form below or directly message our B2B desk on WhatsApp (+91 ${CONTACT.phoneLocalDigits}). Our verification team reviews your trade credentials (GSTIN, MSME Udyam, or agency letterhead) within 2 hours. Once verified, you receive your dedicated Account Manager, direct wholesale tariff sheets, and unbranded promotional collateral.` 
     },
     { 
         question: "How does the wholesale net-rate pricing model work?", 
@@ -453,7 +454,7 @@ const B2BHub = () => {
         e.preventDefault();
         setIsSubmitted(true);
         const textMsg = `*New B2B Partnership Registration Request*%0A%0A*Agency:* ${encodeURIComponent(formData.agencyName)}%0A*Contact:* ${encodeURIComponent(formData.contactPerson)}%0A*WhatsApp:* ${encodeURIComponent(formData.phone)}%0A*Email:* ${encodeURIComponent(formData.email)}%0A*City:* ${encodeURIComponent(formData.city)}%0A*GSTIN/MSME:* ${encodeURIComponent(formData.gstin || 'Pending')}%0A*Destinations:* ${encodeURIComponent(formData.targetDestinations)}`;
-        window.open(`https://wa.me/919203650311?text=${textMsg}`, '_blank');
+        window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=${textMsg}`, '_blank');
     };
 
     const filteredDestinations = b2bDestinations.filter(d => {
@@ -492,7 +493,7 @@ const B2BHub = () => {
                                 "logo": "https://rudrakshsafar.com/favicon.png",
                                 "taxID": "22AGBPC7350G1ZZ",
                                 "description": "National B2B Destination Management Company providing wholesale net rates, direct transport fleets, hotel blocks, and 100% white-label ground operations to 300+ Indian travel agencies.",
-                                "telephone": "+919203650311",
+                                "telephone": CONTACT.phoneE164,
                                 "email": "rudrakshsafar@gmail.com",
                                 "address": {
                                     "@type": "PostalAddress",
@@ -584,7 +585,7 @@ const B2BHub = () => {
                             <a href="#onboarding" className="w-full sm:w-auto bg-gradient-to-r from-secondary to-amber-500 hover:from-secondary/90 hover:to-amber-600 text-slate-950 px-8 py-4 rounded-xl font-bold text-base shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2 transition-all">
                                 <Handshake className="w-5 h-5" /> Instant Agent Registration
                             </a>
-                            <a href="https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar%20B2B%20Desk,%20I%20am%20a%20travel%20agent%20interested%20in%20partnering%20for%20wholesale%20DMC%20net%20rates." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white border border-emerald-400/40 px-8 py-4 rounded-xl font-bold text-base shadow-lg flex items-center justify-center gap-2 transition-all">
+                            <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%20B2B%20Desk,%20I%20am%20a%20travel%20agent%20interested%20in%20partnering%20for%20wholesale%20DMC%20net%20rates.`} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white border border-emerald-400/40 px-8 py-4 rounded-xl font-bold text-base shadow-lg flex items-center justify-center gap-2 transition-all">
                                 <MessageSquare className="w-5 h-5" /> WhatsApp B2B Helpdesk
                             </a>
                             <a href="#destinations" className="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-4 rounded-xl font-semibold text-base backdrop-blur-md flex items-center justify-center gap-2 transition-all">
@@ -732,7 +733,7 @@ const B2BHub = () => {
                                             DMC Rates <ArrowRight className="w-3.5 h-3.5" />
                                         </Link>
                                         <a 
-                                            href={`https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar%20B2B%20Desk,%20please%20share%20wholesale%20net%20rates%20and%20quotation%20format%20for%20${encodeURIComponent(dest.name)}`}
+                                            href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%20B2B%20Desk,%20please%20share%20wholesale%20net%20rates%20and%20quotation%20format%20for%20${encodeURIComponent(dest.name)}`}
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             className="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3 py-2.5 rounded-lg transition-colors flex items-center justify-center gap-1"
@@ -813,7 +814,7 @@ const B2BHub = () => {
 
                                     <div className="mt-6 flex flex-wrap gap-3">
                                         <a 
-                                            href={`https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar,%20I%20need%20the%20complete%20B2B%20Tariff%20Sheet%20and%20Contract%20Rates%20for%20${encodeURIComponent(selectedDest.name)}.`}
+                                            href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar,%20I%20need%20the%20complete%20B2B%20Tariff%20Sheet%20and%20Contract%20Rates%20for%20${encodeURIComponent(selectedDest.name)}.`}
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-5 py-3 rounded-xl flex items-center gap-2 transition-all shadow"
@@ -1053,7 +1054,7 @@ const B2BHub = () => {
                                         Your agency details have been forwarded to our WhatsApp B2B desk. If WhatsApp didn't open automatically, click below to connect directly:
                                     </p>
                                     <a 
-                                        href="https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar%20B2B%20Desk,%20I%20have%20submitted%20my%20partner%20registration%20form%20online."
+                                        href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%20B2B%20Desk,%20I%20have%20submitted%20my%20partner%20registration%20form%20online.`}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-6 py-3 rounded-xl transition-all shadow"
@@ -1197,13 +1198,13 @@ const B2BHub = () => {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                             <a 
-                                href="tel:+919203650311"
+                                href={`tel:${CONTACT.phoneE164}`}
                                 className="w-full sm:w-auto bg-white hover:bg-slate-100 text-slate-950 font-bold px-8 py-3.5 rounded-xl text-sm flex items-center justify-center gap-2 transition-all shadow"
                             >
-                                <Phone className="w-4 h-4 text-primary" /> Call B2B Desk: +91 9203650311
+                                <Phone className="w-4 h-4 text-primary" /> Call B2B Desk: +91 {CONTACT.phoneLocalDigits}
                             </a>
                             <a 
-                                href="https://wa.me/919203650311?text=Hi%20Rudraksh%20Safar,%20I%20am%20calling/messaging%20to%20discuss%20a%20B2B%20tie-up%20for%20our%20agency."
+                                href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar,%20I%20am%20calling/messaging%20to%20discuss%20a%20B2B%20tie-up%20for%20our%20agency.`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-3.5 rounded-xl text-sm flex items-center justify-center gap-2 transition-all shadow"

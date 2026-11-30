@@ -7,6 +7,7 @@ import { Wallet, Plane, Hotel, Utensils, TrainFront, Activity, CheckCircle2, Arr
 import { Button } from '@/components/ui/button';
 import FAQSection from '@/components/seo/FAQSection';
 import AnimatedSection from '@/components/AnimatedSection';
+import { CONTACT } from '@/config/contact';
 
 const TripCostFromIndia = () => {
     useEffect(() => { window.scrollTo(0, 0); }, []);
@@ -283,7 +284,7 @@ const TripCostFromIndia = () => {
                             <Link to="/international-tours/thailand" className="w-full">
                                 <Button className="w-full text-lg h-12 mb-3">Explore Thailand Packages</Button>
                             </Link>
-                            <a href="https://wa.me/919203650311?text=Hi, I am looking to plan a Thailand trip from India and need a quote." target="_blank" rel="noreferrer">
+                            <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I am looking to plan a Thailand trip from India and need a quote.`} target="_blank" rel="noreferrer">
                                 <Button variant="outline" className="w-full h-12 text-green-600 border-green-600 hover:bg-green-50">
                                     WhatsApp an Expert
                                 </Button>
@@ -334,7 +335,7 @@ const TripCostFromIndia = () => {
                         </p>
                         <div className="flex flex-col sm:flex-row justify-center gap-4">
                             <Button size="lg" className="bg-blue-500 hover:bg-blue-600 text-white font-bold text-lg h-14 px-8 rounded-full" asChild>
-                                <a href="https://wa.me/919203650311?text=Hi, I would like to get a quote for a Thailand trip.">
+                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I would like to get a quote for a Thailand trip.`}>
                                     Start Planning via WhatsApp
                                 </a>
                             </Button>
