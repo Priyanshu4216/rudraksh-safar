@@ -51,7 +51,7 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
             <article
               key={pkg.id}
               onClick={() => navigate(detailUrl)}
-              className="cursor-pointer rounded-3xl border border-border/80 bg-card overflow-hidden shadow-sm hover:shadow-xl hover:border-teal-600/50 transition-all duration-300 flex flex-col group hover:-translate-y-1"
+              className="water-ripple-card cursor-pointer rounded-3xl border border-border/80 bg-card overflow-hidden shadow-sm hover:shadow-xl hover:border-teal-600/50 transition-all duration-300 flex flex-col group hover:-translate-y-1"
             >
               <div className="relative h-56 sm:h-60 w-full overflow-hidden bg-muted">
                 <img

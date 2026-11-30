@@ -37,9 +37,14 @@ const CookieConsent = () => {
 
   if (!isVisible) return null;
 
+  const isKumbhRoute =
+    typeof window !== 'undefined' &&
+    (window.location.pathname.startsWith('/kumbh-mela-2027') ||
+      window.location.pathname.startsWith('/hi/kumbh-mela-2027'));
+
   return (
     <div
-      className={`fixed bottom-20 md:bottom-0 left-0 right-0 z-50 p-3 md:p-4 transition-all duration-300 ${
+      className={`${isKumbhRoute ? 'hidden md:block' : ''} fixed bottom-20 md:bottom-0 left-0 right-0 z-50 p-3 md:p-4 transition-all duration-300 ${
         isAnimating ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'
       }`}
     >

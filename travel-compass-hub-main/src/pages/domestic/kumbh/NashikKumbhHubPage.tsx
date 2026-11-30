@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
+import { motion, useReducedMotion } from 'framer-motion';
 import {
   Calendar,
   Compass,
@@ -126,6 +127,10 @@ const HUB_FAQS: SimpleFaqItem[] = [
 const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) => {
   const isHi = lang === 'hi';
   const [persona, setPersona] = useState<PersonaKey>('pilgrim');
+  const prefersReduced = useReducedMotion();
+  const isSaveData =
+    typeof navigator !== 'undefined' &&
+    Boolean((navigator as unknown as { connection?: { saveData?: boolean } }).connection?.saveData);
 
   const routePath = isHi ? '/hi/kumbh-mela-2027/nashik' : '/kumbh-mela-2027/nashik';
   const canonicalUrl = buildCanonicalUrl(routePath);
@@ -389,8 +394,17 @@ const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) 
       <KumbhFAQSchema faqs={HUB_FAQS} lang={lang} />
 
       {/* Godavari Dawn Hero */}
-      <header className="rounded-3xl overflow-hidden bg-gradient-to-br from-[#0B1026] via-[#0F766E]/90 to-[#F28C28]/85 text-[#FFF8EC] p-6 sm:p-10 md:p-12 shadow-xl border border-[#FFC857]/20">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <header className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#0B1026] via-[#0F766E]/90 to-[#F28C28]/85 text-[#FFF8EC] p-6 sm:p-10 md:p-12 shadow-xl border border-[#FFC857]/20">
+        {!prefersReduced && !isSaveData && (
+          <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            <div className="godavari-diya-glow absolute -top-20 -right-16 w-72 h-72 rounded-full bg-[#FFC857]/25 blur-3xl" />
+            <span className="godavari-petal absolute bottom-6 left-[12%] w-2 h-2 rounded-full bg-[#FFC857]/70" />
+            <span className="godavari-petal absolute bottom-10 left-[38%] w-1.5 h-1.5 rounded-full bg-[#F28C28]/75" style={{ animationDelay: '1.5s' }} />
+            <span className="godavari-petal absolute bottom-8 right-[24%] w-2 h-2 rounded-full bg-[#FFC857]/60" style={{ animationDelay: '3s' }} />
+            <span className="godavari-petal absolute bottom-12 right-[10%] w-1.5 h-1.5 rounded-full bg-[#F28C28]/70" style={{ animationDelay: '4.2s' }} />
+          </div>
+        )}
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-7 space-y-4">
             <div className="flex flex-wrap items-center gap-3">
               <span className="px-3 py-1 rounded-full bg-white/10 border border-[#FFC857]/40 text-[#FFC857] text-[11px] font-bold uppercase tracking-wider">
@@ -521,10 +535,16 @@ const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) 
             ))}
           </div>
         </div>
-        <p className="text-xs text-muted-foreground flex items-center gap-2">
+        <motion.p
+          key={activePersona.key}
+          initial={prefersReduced ? false : { opacity: 0, y: 4 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.2 }}
+          className="text-xs text-muted-foreground flex items-center gap-2"
+        >
           <HeartHandshake className="w-4 h-4 text-[#F28C28] shrink-0" />
           <span>{isHi ? activePersona.tipHi : activePersona.tipEn}</span>
-        </p>
+        </motion.p>
       </section>
 
       {/* Reordered Hub Sections */}

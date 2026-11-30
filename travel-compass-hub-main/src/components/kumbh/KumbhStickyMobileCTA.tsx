@@ -1,5 +1,5 @@
-import React from 'react';
-import { Phone, MessageCircle } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { Phone, MessageCircle, Cookie } from 'lucide-react';
 import { CONTACT, telHref, waHref } from '@/config/contact';
 import type { KumbhHub } from '@/data/nashik/types';
 
@@ -18,6 +18,27 @@ export const KumbhStickyMobileCTA: React.FC<KumbhStickyMobileCTAProps> = ({
 }) => {
   const isHi = lang === 'hi';
   const isNashik = hub === 'nashik';
+  const [showCookieRow, setShowCookieRow] = useState(false);
+
+  useEffect(() => {
+    try {
+      if (!localStorage.getItem('cookieConsent')) {
+        setShowCookieRow(true);
+      }
+    } catch {
+      // ignore storage access issues
+    }
+  }, []);
+
+  const acceptCookies = () => {
+    try {
+      localStorage.setItem('cookieConsent', 'accepted');
+      localStorage.setItem('cookieConsentDate', new Date().toISOString());
+    } catch {
+      // ignore
+    }
+    setShowCookieRow(false);
+  };
 
   const defaultMsgEn = isNashik
     ? city
@@ -60,10 +81,25 @@ export const KumbhStickyMobileCTA: React.FC<KumbhStickyMobileCTAProps> = ({
 
   return (
     <div
-      className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-background/95 backdrop-blur-md border-t border-border px-4 py-3 shadow-[0_-4px_16px_rgba(0,0,0,0.15)]"
+      className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-background/95 backdrop-blur-md border-t border-border px-4 py-2.5 shadow-[0_-4px_16px_rgba(0,0,0,0.15)]"
       role="region"
       aria-label="Kumbh 2027 Mobile Helpline"
     >
+      {showCookieRow && (
+        <div className="flex items-center justify-between gap-2 pb-2 mb-2 border-b border-border/60 text-[11px] text-muted-foreground max-w-md mx-auto">
+          <span className="inline-flex items-center gap-1.5 truncate">
+            <Cookie className="w-3.5 h-3.5 text-primary shrink-0" />
+            <span className="truncate">{isHi ? 'हम कुकीज़ का उपयोग करते हैं' : 'We use cookies for site analytics.'}</span>
+          </span>
+          <button
+            type="button"
+            onClick={acceptCookies}
+            className="px-2.5 py-0.5 rounded-full bg-primary text-primary-foreground font-semibold text-[10px] shrink-0"
+          >
+            {isHi ? 'स्वीकारें' : 'Accept'}
+          </button>
+        </div>
+      )}
       <div className="flex items-center justify-between gap-3 max-w-md mx-auto">
         <button
           onClick={handleCall}

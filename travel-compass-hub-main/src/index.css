@@ -131,6 +131,56 @@
   }
 }
 
+@keyframes godavari-diya-pulse {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.65; transform: scale(1.06); }
+}
+
+@keyframes marigold-drift {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+  20% { opacity: 0.7; }
+  80% { opacity: 0.7; }
+  100% { transform: translateY(-28px) rotate(35deg); opacity: 0; }
+}
+
+.godavari-diya-glow {
+  animation: godavari-diya-pulse 5s ease-in-out infinite;
+}
+
+.godavari-petal {
+  animation: marigold-drift 6s ease-in-out infinite;
+}
+
+.water-ripple-card {
+  position: relative;
+}
+
+.water-ripple-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(255, 200, 87, 0.16), transparent 65%);
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity 0.35s ease, transform 0.45s ease;
+  pointer-events: none;
+}
+
+.water-ripple-card:hover::after {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .godavari-diya-glow,
+  .godavari-petal {
+    animation: none !important;
+  }
+  .water-ripple-card::after {
+    transition: none !important;
+  }
+}
+
 @layer base {
   * {
     @apply border-border;
