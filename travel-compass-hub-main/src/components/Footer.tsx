@@ -66,8 +66,8 @@ const chhattisgarhCitiesFooter = [
 ];
 
 const socialLinks = [
-  { icon: Facebook, href: 'https://www.facebook.com/people/Rudraksh-Safar/pfbid0iAvSgkmW94itABRQ4h3f8kSkkyT16Kn7ocq97wUWVY35GWgj61YjdQNBeLy2nVTtl/', label: 'Facebook' },
-  { icon: Instagram, href: 'https://www.instagram.com/rudrakshsafar?igsh=MWhnY25ieDBlNDVwbw==', label: 'Instagram' },
+  { icon: Facebook, href: 'https://www.facebook.com/rudrakshsafar', label: 'Facebook' },
+  { icon: Instagram, href: 'https://www.instagram.com/rudrakshsafar', label: 'Instagram' },
   { icon: Youtube, href: 'https://www.youtube.com/@RudrakshSafar', label: 'YouTube' },
 ];
 

@@ -69,13 +69,6 @@ const TestimonialsSection = () => {
     "@type": "TravelAgency",
     "@id": "https://rudrakshsafar.com/#travelagency",
     "name": "Rudraksh Safar",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5",
-      "reviewCount": testimonials.length.toString(),
-      "bestRating": "5",
-      "worstRating": "1"
-    },
     "review": testimonials.map(t => ({
       "@type": "Review",
       "author": {

@@ -25,7 +25,7 @@ function shouldPrerenderRoute(route, sitemapName) {
   // for all non-prerendered dynamic routes (e.g. 660+ city pages). Baking homepage canonical & H1 into
   // dist/index.html causes Googlebot to treat non-prerendered routes as duplicates of '/'.
   if (route === '/') {
-    return false;
+    return true;
   }
   if (sitemapName !== 'sitemap-kumbh.xml' && sitemapName !== 'sitemap-manali.xml') {
     return true;
@@ -58,6 +58,7 @@ for (const s of sitemaps) {
 console.log(`Found ${routes.length} priority routes to prerender.`);
 
 const templateHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
+fs.writeFileSync(path.join(distDir, '200.html'), templateHtml);
 
 const app = express();
 app.use(express.static(distDir, { index: false }));
@@ -68,7 +69,7 @@ const server = app.listen(3000, async () => {
     try {
         const browser = await puppeteer.launch({ headless: 'new' });
         
-        const BATCH_SIZE = 15;
+        const BATCH_SIZE = 6;
         for (let i = 0; i < routes.length; i += BATCH_SIZE) {
             const batch = routes.slice(i, i + BATCH_SIZE);
             console.log(`Prerendering batch ${Math.floor(i / BATCH_SIZE) + 1} of ${Math.ceil(routes.length / BATCH_SIZE)}...`);
@@ -95,7 +96,7 @@ const server = app.listen(3000, async () => {
                             { timeout: 2000 }
                         ).catch(() => {});
                     }
-                    await new Promise(r => setTimeout(r, 150));
+                    await new Promise(r => setTimeout(r, 300));
                     
                     let html = await page.content();
                     

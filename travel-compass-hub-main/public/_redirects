@@ -256,3 +256,6 @@ http://rudrakshsafar.com/* https://rudrakshsafar.com/:splat 301!
 /destinations/shimla /domestic-packages 301
 /destinations/darjeeling /domestic-packages 301
 /destinations/maldives /international-packages 301
+
+# SPA fallback for non-prerendered routes
+/* /200.html 200

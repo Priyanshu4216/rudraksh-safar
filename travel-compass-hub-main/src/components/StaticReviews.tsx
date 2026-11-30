@@ -7,11 +7,6 @@ const StaticReviews = () => {
         "@context": "https://schema.org",
         "@type": "TravelAgency",
         "@id": "https://rudrakshsafar.com/#travelagency",
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": reviewsData.rating.toString(),
-            "reviewCount": reviewsData.totalReviews.toString()
-        },
         "review": reviewsData.reviews.map(r => ({
             "@type": "Review",
             "author": {

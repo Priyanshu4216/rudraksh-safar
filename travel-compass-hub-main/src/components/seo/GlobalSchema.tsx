@@ -24,13 +24,6 @@ const GlobalSchema = () => {
             },
             "telephone": CONTACT.phoneE164,
             "taxID": "22AGBPC7350G1ZZ",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "154",
-                "bestRating": "5",
-                "worstRating": "1"
-            },
             "email": "rudrakshsafar@gmail.com",
             "address": {
                 "@type": "PostalAddress",
