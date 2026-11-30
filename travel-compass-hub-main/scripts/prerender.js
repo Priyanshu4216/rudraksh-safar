@@ -57,6 +57,13 @@ for (const s of sitemaps) {
 
 console.log(`Found ${routes.length} priority routes to prerender.`);
 
+// Add live Nashik Hub routes (Phase 2)
+for (const nashikRoute of ['/kumbh-mela-2027/nashik', '/hi/kumbh-mela-2027/nashik']) {
+  if (!routes.includes(nashikRoute)) {
+    routes.push(nashikRoute);
+  }
+}
+
 const templateHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
 fs.writeFileSync(path.join(distDir, '200.html'), templateHtml);
 

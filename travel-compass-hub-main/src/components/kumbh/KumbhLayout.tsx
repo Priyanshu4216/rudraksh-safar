@@ -10,6 +10,7 @@ import { KUMBH_SITE } from '@/data/kumbh/site';
 import { NASHIK_DISCLAIMERS, NTKMA_PORTAL_URL, NASHIK_DATA_VERIFIED_ON } from '@/data/nashik';
 import type { KumbhHub } from '@/data/nashik/types';
 import { CheckCircle2, ChevronRight, Globe, ShieldAlert, BookOpen, ExternalLink } from 'lucide-react';
+import { HubSwitcher } from './HubSwitcher';
 
 interface KumbhLayoutProps {
   children: React.ReactNode;
@@ -79,7 +80,8 @@ export const KumbhLayout: React.FC<KumbhLayoutProps> = ({
               <span>{verifiedText}</span>
             </div>
 
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-3 flex-wrap">
+              <HubSwitcher activeHub={hub} lang={lang} />
               <Link
                 to={getLanguageToggleUrl()}
                 className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-background border border-border hover:border-primary/50 text-foreground font-medium transition-colors text-xs"

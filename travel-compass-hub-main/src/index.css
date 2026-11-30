@@ -118,6 +118,17 @@
     --gradient-ocean: linear-gradient(180deg, hsl(222 47% 11%) 0%, hsl(217 33% 17%) 100%);
     --gradient-hero: linear-gradient(180deg, rgba(11, 18, 32, 0.3) 0%, rgba(11, 18, 32, 0.8) 100%);
   }
+
+  :root {
+    /* Godavari Dawn Design Tokens (Nashik & Haridwar Hubs) */
+    --dawn-indigo: #0B1026;
+    --dawn-saffron: #F28C28;
+    --dawn-marigold: #FFC857;
+    --dawn-rudraksh: #6B3E26;
+    --dawn-ivory: #FFF8EC;
+    --hub-nashik: #0F766E;
+    --hub-haridwar: #2563EB;
+  }
 }
 
 @layer base {

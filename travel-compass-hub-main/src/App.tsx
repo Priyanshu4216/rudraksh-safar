@@ -380,6 +380,7 @@ const KumbhPackageDetailPage = lazy(() => import("./pages/domestic/kumbh/KumbhPa
 const ChhattisgarhStateLandingPage = lazy(() => import("./pages/domestic/kumbh/ChhattisgarhStateLandingPage"));
 const CityPackagePage = lazy(() => import("./pages/domestic/kumbh/CityPackagePage"));
 const StatePackagePage = lazy(() => import("./pages/domestic/kumbh/StatePackagePage"));
+const NashikKumbhHubPage = lazy(() => import("./pages/domestic/kumbh/NashikKumbhHubPage"));
 const queryClient = new QueryClient();
 
 
@@ -427,6 +428,7 @@ const App = () => (
 
                     {/* Haridwar Ardh Kumbh 2027 Ecosystem (English) */}
                     <Route path="/kumbh-mela-2027" element={<KumbhMela2027Pillar lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik" element={<NashikKumbhHubPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/snan-dates" element={<SnanDatesPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/live-updates" element={<LiveUpdatesPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/how-to-reach" element={<HowToReachPage lang="en" />} />
@@ -451,6 +453,7 @@ const App = () => (
 
                     {/* Haridwar Ardh Kumbh 2027 Ecosystem (Hindi - /hi/...) */}
                     <Route path="/hi/kumbh-mela-2027" element={<KumbhMela2027Pillar lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik" element={<NashikKumbhHubPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/snan-dates" element={<SnanDatesPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/live-updates" element={<LiveUpdatesPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/how-to-reach" element={<HowToReachPage lang="hi" />} />

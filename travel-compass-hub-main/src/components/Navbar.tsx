@@ -29,6 +29,7 @@ const navLinks = [
     isRoute: true,
     badge: '2027',
     dropdown: [
+      { name: 'Nashik–Trimbakeshwar Hub (Simhastha)', href: '/kumbh-mela-2027/nashik', isRoute: true },
       { name: 'Haridwar Kumbh Hub', href: '/kumbh-mela-2027', isRoute: true },
       { name: 'Snan Dates & Calendar', href: '/kumbh-mela-2027/snan-dates', isRoute: true },
       { name: 'Tour Packages', href: '/kumbh-mela-2027/packages', isRoute: true },
