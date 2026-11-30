@@ -104,6 +104,18 @@ export function isNashikCityIndexable(city: NashikCityData): boolean {
   );
 }
 
+export interface NashikPackageDayPlan {
+  day: number;
+  titleEn: string;
+  titleHi: string;
+  stayEn?: string;
+  stayHi?: string;
+  mealsEn?: string;
+  mealsHi?: string;
+  pointsEn: string[];
+  pointsHi: string[];
+}
+
 export interface NashikPackage {
   id: string;
   slug: string;
@@ -112,6 +124,10 @@ export interface NashikPackage {
   duration: string;
   routeEn: string;
   routeHi: string;
+  badgeTextEn?: string;
+  badgeTextHi?: string;
+  categoryTagEn?: string;
+  categoryTagHi?: string;
   /** Confirmed per-person starting price in INR, or null until confirmed by owner */
   priceInr: number | null;
   priceNoteEn: string;
@@ -120,6 +136,9 @@ export interface NashikPackage {
   hotelCategoryHi: string;
   mealsEn: string;
   mealsHi: string;
+  highlightsEn?: string[];
+  highlightsHi?: string[];
+  itinerary?: NashikPackageDayPlan[];
   inclusionsEn: string[];
   inclusionsHi: string[];
   exclusionsEn: string[];

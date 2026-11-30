@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "sitemap:hotels": "node scripts/generate-hotels-sitemap.mjs",
-    "build": "node scripts/generate-hotels-sitemap.mjs && vite build && node scripts/generate-indexnow-key.js && node scripts/prerender.js",
+    "build": "node scripts/generate-hotels-sitemap.mjs && node scripts/generate-nashik-sitemap.mjs && vite build && node scripts/generate-indexnow-key.js && node scripts/prerender.js",
     "build:dev": "vite build --mode development",
     "check:todo": "node scripts/check-todo.ts",
     "check:uniqueness": "node scripts/check-city-uniqueness.ts",
@@ -14,7 +14,9 @@
     "lint": "eslint .",
     "indexnow": "node scripts/indexnow.js",
     "preview": "vite preview",
-    "test:hydration": "node scripts/test-hydration.js"
+    "test:hydration": "node scripts/test-hydration.js",
+    "sitemap:nashik": "node scripts/generate-nashik-sitemap.mjs",
+    "og:nashik": "node scripts/generate-nashik-og.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

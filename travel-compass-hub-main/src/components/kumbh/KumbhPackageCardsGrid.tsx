@@ -63,7 +63,7 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/10" />
                 <div className="absolute top-4 inset-x-4 flex items-center justify-between pointer-events-none">
                   <span className="pointer-events-auto px-3.5 py-1 rounded-full bg-white/95 dark:bg-card/95 text-teal-700 dark:text-teal-400 text-[11px] font-bold uppercase tracking-wider shadow-sm backdrop-blur">
-                    {isHi ? 'नासिक सिंहस्थ 2027' : 'NASHIK SIMHASTHA 2027'}
+                    {isHi ? pkg.badgeTextHi || 'नासिक सिंहस्थ 2027' : pkg.badgeTextEn || 'NASHIK SIMHASTHA 2027'}
                   </span>
                   <button
                     type="button"
@@ -95,11 +95,11 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
                       <span>{pkg.duration}</span>
                     </div>
                     <span className="px-2.5 py-0.5 rounded-md bg-teal-600/10 text-teal-700 dark:text-teal-400 border border-teal-600/20 text-[10px] font-bold uppercase tracking-wider">
-                      {isHi ? 'तीर्थ योजना' : 'CUSTOM PLAN'}
+                      {isHi ? pkg.categoryTagHi || 'तीर्थ योजना' : pkg.categoryTagEn || 'CUSTOM PLAN'}
                     </span>
                   </div>
 
-                  <div className="grid grid-cols-2 gap-2 text-[11px] text-muted-foreground bg-muted/30 p-2.5 rounded-xl border border-border/50 mb-4">
+                  <div className="grid grid-cols-2 gap-2 text-[11px] text-muted-foreground bg-muted/30 p-2.5 rounded-xl border border-border/50 mb-3">
                     <div className="truncate flex items-center gap-1" title={pkg.hotelCategoryEn}>
                       <Hotel className="w-3.5 h-3.5 text-primary shrink-0" />
                       <span className="truncate">{isHi ? pkg.hotelCategoryHi : pkg.hotelCategoryEn}</span>
@@ -109,6 +109,17 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
                       <span className="truncate">{isHi ? pkg.mealsHi : pkg.mealsEn}</span>
                     </div>
                   </div>
+
+                  {(isHi ? pkg.highlightsHi : pkg.highlightsEn)?.length ? (
+                    <ul className="space-y-1 text-xs text-muted-foreground mb-3">
+                      {(isHi ? pkg.highlightsHi : pkg.highlightsEn)!.slice(0, 3).map((pt, idx) => (
+                        <li key={idx} className="flex items-start gap-1.5">
+                          <span className="text-teal-600 font-bold leading-tight">•</span>
+                          <span className="line-clamp-1">{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
 
                   <div className="border-b border-dashed border-border/80 my-3" />
 

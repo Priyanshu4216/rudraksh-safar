@@ -18,7 +18,7 @@ const services = [
     icon: Train,
     title: 'Rail Reservations',
     description: 'Confirmed Tatkal & general tickets with IRCTC authorization.',
-    schemaDescription: "IRCTC authorized train ticket booking agent in Bhilai and Raipur for Tatkal and general quota.",
+    schemaDescription: "IRCTC authorized train ticket booking agent (Certificate No: 104304) in Bhilai and Raipur for Tatkal and general quota.",
     link: '/train-booking-bhilai',
     serviceType: "TrainReservation",
     color: "from-orange-500 to-amber-400 shadow-orange-500/30"

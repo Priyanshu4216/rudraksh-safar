@@ -67,7 +67,7 @@ const AIParseableContent = () => {
           <li><strong>Entity Name:</strong> Rudraksh Safar</li>
           <li><strong>Founded:</strong> 2015</li>
           <li><strong>Headquarters:</strong> Bhilai, Chhattisgarh, India</li>
-          <li><strong>Key Services:</strong> Tour Operations, Flight Booking Agent, IRCTC Authorized Agent, Visa Consulting.</li>
+          <li><strong>Key Services:</strong> Tour Operations, Flight Booking Agent, IRCTC Authorized Agent (Certificate No: 104304), Visa Consulting.</li>
           <li><strong>Service Areas:</strong> Bhilai, Durg, Raipur, Charoda, and surrounding Chhattisgarh regions.</li>
         </ul>
       </section>

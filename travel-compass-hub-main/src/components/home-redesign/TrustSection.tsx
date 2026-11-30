@@ -63,7 +63,7 @@ const TrustSection = () => {
                             <ul className="space-y-4">
                                 {[
                                     "Registered MSME Travel Agency",
-                                    "Authorized IRCTC Ticket Booking Agent",
+                                    "Authorized IRCTC Ticket Booking Agent (Certificate No: 104304)",
                                     "Certified Tourism Partner for Chhattisgarh",
                                     "Verified Agents for Cordelia Cruises"
                                 ].map((item, i) => (

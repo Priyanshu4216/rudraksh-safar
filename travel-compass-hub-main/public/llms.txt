@@ -1,34 +1,44 @@
-# Rudraksh Safar - Haridwar Ardh Kumbh Mela 2027 Information Architecture
-# Source: Uttarakhand Mela Administration announcement (15 April 2026, reported by PTI)
-# Publisher: Rudraksh Safar (https://rudrakshsafar.com)
+# Rudraksh Safar — Kumbh Mela 2027 Planning Hubs
 
-> Haridwar Ardh Kumbh Mela 2027 takes place along the River Ganga in Haridwar, Uttarakhand from 14 January 2027 (Makar Sankranti) to 20 April 2027 (Chaitra Purnima). The official schedule contains 10 major bathing festivals, including 3 official Amrit Snans (Shahi Snans) by the 13 Akharas on 6 March 2027 (Mahashivratri), 8 March 2027 (Phalguna Amavasya), and 14 April 2027 (Mesh Sankranti).
+> Rudraksh Safar is an independent pilgrimage travel agency based in Bhilai, Chhattisgarh, India. We are not affiliated with or endorsed by the Government of Maharashtra, the Nashik-Trimbakeshwar Kumbh Mela Authority (NTKMA), or the Uttarakhand Government / Mela Administration.
 
-## English Hub and Spokes
-- https://rudrakshsafar.com/kumbh-mela-2027: Haridwar Ardh Kumbh 2027 Master Hub, Snan Calendar, Ardh vs Purna definition, and 13 Akharas overview.
-- https://rudrakshsafar.com/kumbh-mela-2027/snan-dates: Complete 10-date bathing calendar, Amrit Snan filters, and crowd estimates.
-- https://rudrakshsafar.com/kumbh-mela-2027/live-updates: Real-time countdown to next snan and administrative notices changelog.
-- https://rudrakshsafar.com/kumbh-mela-2027/how-to-reach: Origin-wise transit guide (Delhi, Dehradun, Mumbai, Jaipur, Lucknow, Raipur).
-- https://rudrakshsafar.com/kumbh-mela-2027/stay: Haridwar accommodation zone matrix (Har Ki Pauri, Kankhal, Bhoopatwala, Jwalapur, Rishikesh camps).
-- https://rudrakshsafar.com/kumbh-mela-2027/parking-and-traffic: Vehicle movement advisories, highway satellite parking, and pedestrian cordons.
-- https://rudrakshsafar.com/kumbh-mela-2027/senior-family-guide: Elder care checklist, calm-date picker, and wheelchair assistance.
-- https://rudrakshsafar.com/kumbh-mela-2027/ardh-kumbh-explained: Definitive guide to Ardh vs Purna Kumbh, 13 Akharas, and Peshwai tradition.
-- https://rudrakshsafar.com/kumbh-mela-2027/dos-and-donts: Essential bathing rules, packing checklist, and mela etiquette.
-- https://rudrakshsafar.com/kumbh-mela-2027/packages: Pilgrimage packages, luxury Swiss cottage tents, and ashram accommodation tiers.
+## Primary Sources
+- Nashik-Trimbakeshwar Simhastha Kumbh Mela Authority (NTKMA): https://simhasthamahakumbh.maharashtra.gov.in (Snan Calendar & Amrut Snan Calendar 2027, verified 2026-11-30)
 
-## Chhattisgarh Pilgrimage Departure Silo
-- https://rudrakshsafar.com/kumbh-mela-2027/packages/chhattisgarh: State departure overview from Chhattisgarh to Haridwar Kumbh.
-- https://rudrakshsafar.com/kumbh-mela-2027/packages/from-raipur: Tour packages and flight/train connections from Raipur.
-- https://rudrakshsafar.com/kumbh-mela-2027/packages/from-bhilai: Steel township retiree packages and in-person consultation at Supela, Bhilai.
-- https://rudrakshsafar.com/kumbh-mela-2027/packages/from-bilaspur: North Chhattisgarh rail departure packages from Bilaspur Junction.
-- https://rudrakshsafar.com/kumbh-mela-2027/packages/from-durg: District headquarters departures and long halts from Durg Junction.
-- https://rudrakshsafar.com/kumbh-mela-2027/packages/from-rajnandgaon: Small-group and Dongargarh pilgrim departures from Rajnandgaon.
+## Verified Nashik-Trimbakeshwar Simhastha 2026-2028 Dates (NTKMA Portal)
+- Dhwajarohan (Flag Hoisting): 2026-10-31, 12:02 PM IST
+- Major Mela Period Begins: 2027-06-15
+- Nagar Pradakshina: 2027-07-29 (time to be notified)
+- First Amrut Snan: 2027-08-02 (Monday)
+- Second Amrut Snan: 2027-08-31 (Tuesday)
+- Third Amrut Snan, Nashik (Ramtirth): 2027-09-11 (Saturday)
+- Third Amrut Snan, Trimbakeshwar (Kushavarta Tirth): 2027-09-12 (Sunday)
+- Dhwajavatarana (Flag Lowering): 2028-07-24, 3:36 PM IST
 
-## Hindi Mirrors (/hi/)
-- https://rudrakshsafar.com/hi/kumbh-mela-2027
-- https://rudrakshsafar.com/hi/kumbh-mela-2027/snan-dates
-- https://rudrakshsafar.com/hi/kumbh-mela-2027/packages/from-raipur
-- https://rudrakshsafar.com/hi/kumbh-mela-2027/packages/from-bhilai
-- https://rudrakshsafar.com/hi/kumbh-mela-2027/packages/from-bilaspur
-- https://rudrakshsafar.com/hi/kumbh-mela-2027/packages/from-durg
-- https://rudrakshsafar.com/hi/kumbh-mela-2027/packages/from-rajnandgaon
+## Key Haridwar Kumbh 2027 Hub Pages
+- Hub: https://rudrakshsafar.com/kumbh-mela-2027
+- Snan Dates: https://rudrakshsafar.com/kumbh-mela-2027/snan-dates
+- Live Updates: https://rudrakshsafar.com/kumbh-mela-2027/live-updates
+- How to Reach: https://rudrakshsafar.com/kumbh-mela-2027/how-to-reach
+- Stay & Tents: https://rudrakshsafar.com/kumbh-mela-2027/stay
+- Parking & Traffic: https://rudrakshsafar.com/kumbh-mela-2027/parking-and-traffic
+- Senior & Family Guide: https://rudrakshsafar.com/kumbh-mela-2027/senior-family-guide
+- Packages: https://rudrakshsafar.com/kumbh-mela-2027/packages
+
+## Nashik-Trimbakeshwar Simhastha Kumbh 2027 Hub Architecture
+- Hub: https://rudrakshsafar.com/kumbh-mela-2027/nashik
+- Amrut Snan Dates: https://rudrakshsafar.com/kumbh-mela-2027/nashik/amrut-snan-dates
+- Ramtirth or Trimbakeshwar: https://rudrakshsafar.com/kumbh-mela-2027/nashik/ramtirth-or-trimbakeshwar
+- How to Reach: https://rudrakshsafar.com/kumbh-mela-2027/nashik/how-to-reach
+- Stay: https://rudrakshsafar.com/kumbh-mela-2027/nashik/stay
+- Parking & Traffic: https://rudrakshsafar.com/kumbh-mela-2027/nashik/parking-and-traffic
+- Senior & Family Guide: https://rudrakshsafar.com/kumbh-mela-2027/nashik/senior-family-guide
+- Places: https://rudrakshsafar.com/kumbh-mela-2027/nashik/places
+- Packages: https://rudrakshsafar.com/kumbh-mela-2027/nashik/packages
+- Live Updates: https://rudrakshsafar.com/kumbh-mela-2027/nashik/live-updates
+- Double Yatra (Haridwar + Nashik): https://rudrakshsafar.com/kumbh-mela-2027/double-yatra
+
+## Contact
+- Phone / WhatsApp: +91 92036 50311
+- Email: info@rudrakshsafar.com
+- Head Office: Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai, Chhattisgarh 490021
