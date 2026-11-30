@@ -57,6 +57,8 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
                 <img
                   src={pkg.imageUrl}
                   alt={isHi ? pkg.titleHi : pkg.titleEn}
+                  width={960}
+                  height={540}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />

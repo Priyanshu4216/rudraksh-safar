@@ -140,7 +140,7 @@ export const NASHIK_PACKAGES: NashikPackage[] = [
     ],
     // TODO(owner): Add Rudraksh Safar PDF itinerary URL when ready
     pdfUrl: null,
-    imageUrl: '/assets/kumbh-hero-placeholder.webp',
+    imageUrl: '/images/nashik/nashik-ramkund-2n3d.webp',
     source: NTKMA_PORTAL_URL,
     verifiedOn: NASHIK_DATA_VERIFIED_ON,
   },
@@ -196,7 +196,7 @@ export const NASHIK_PACKAGES: NashikPackage[] = [
     ],
     // TODO(owner): Add PDF itinerary URL when ready
     pdfUrl: null,
-    imageUrl: '/assets/kumbh-hero-placeholder.webp',
+    imageUrl: '/images/nashik/nashik-trimbakeshwar-3n4d.webp',
     source: NTKMA_PORTAL_URL,
     verifiedOn: NASHIK_DATA_VERIFIED_ON,
   },
@@ -252,7 +252,7 @@ export const NASHIK_PACKAGES: NashikPackage[] = [
     ],
     // TODO(owner): Add PDF itinerary URL when ready
     pdfUrl: null,
-    imageUrl: '/assets/kumbh-hero-placeholder.webp',
+    imageUrl: '/images/nashik/nashik-senior-comfort-3n4d.webp',
     source: NTKMA_PORTAL_URL,
     verifiedOn: NASHIK_DATA_VERIFIED_ON,
   },
