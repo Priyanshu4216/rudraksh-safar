@@ -39,7 +39,7 @@ const NashikPackageDetailPage: React.FC<Props> = ({ lang = 'en', slugOverride })
   }
 
   const title = isHi ? pkg.titleHi : pkg.titleEn;
-  const shortTitle = `${title.slice(0, 42)} | Rudraksh Safar`;
+  const shortTitle = `${title.slice(0, 38)} | Rudraksh Safar`;
 
   const faqs: SimpleFaqItem[] = [
     {
@@ -80,7 +80,7 @@ const NashikPackageDetailPage: React.FC<Props> = ({ lang = 'en', slugOverride })
       routePath={routePath}
       ogSlug="packages"
       title={shortTitle}
-      description={`${title} — ${pkg.duration}. ${isHi ? pkg.routeHi : pkg.routeEn}. Clear day-wise points, inclusions & exclusions.`}
+      description={`${title} (${pkg.duration}). ${isHi ? 'दिन-वार यात्रा विवरण व समावेशन।' : 'Day-wise points, inclusions & exclusions.'}`.slice(0, 155)}
       h1={title}
       subtitle={`${pkg.duration} • ${isHi ? pkg.routeHi : pkg.routeEn}`}
       answerText={

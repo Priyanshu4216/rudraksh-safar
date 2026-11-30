@@ -69,8 +69,8 @@ const NashikLiveUpdatesPage: React.FC<Props> = ({ lang = 'en' }) => {
       ogSlug="live-updates"
       title={
         isHi
-          ? 'नासिक कुंभ 2027 लाइव अपडेट्स व चेंजलॉग | रुद्राक्ष सफ़र'
-          : 'Nashik Kumbh 2027 Live Updates & Changelog | Rudraksh Safar'
+          ? 'नासिक कुंभ 2027 लाइव अपडेट्स | रुद्राक्ष सफ़र'
+          : 'Nashik Kumbh 2027 Live Updates | Rudraksh Safar'
       }
       description={
         isHi

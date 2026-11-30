@@ -130,7 +130,7 @@ const NashikPlacesPage: React.FC<Props> = ({ lang = 'en', placeSlug }) => {
 
   const focusMap = {
     ramtirth: {
-      titleEn: 'Ramtirth & Ramkund, Nashik | Kumbh 2027 Guide | Rudraksh Safar',
+      titleEn: 'Ramtirth & Ramkund, Nashik 2027 | Rudraksh Safar',
       titleHi: 'रामतीर्थ और रामकुंड, नासिक | कुंभ 2027 | रुद्राक्ष सफ़र',
       h1En: 'Ramtirth & Ramkund (Panchavati, Nashik)',
       h1Hi: 'रामतीर्थ एवं रामकुंड (पंचवटी, नासिक)',

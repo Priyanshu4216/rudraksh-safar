@@ -138,7 +138,7 @@ const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) 
   const ogImageUrl = getNashikOgImageUrl('hub');
 
   const pageTitle = isHi
-    ? 'नासिक कुंभ मेला 2027 गाइड: तिथियां, ठहराव व पैकेज | रुद्राक्ष सफ़र'
+    ? 'नासिक कुंभ मेला 2027 गाइड: तिथियां व पैकेज | रुद्राक्ष सफ़र'
     : 'Nashik Kumbh 2027 Guide: Dates & Stay | Rudraksh Safar';
 
   const pageDescription = isHi

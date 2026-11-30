@@ -110,7 +110,7 @@ const DoubleYatraPage: React.FC<Props> = ({ lang = 'en' }) => {
       title={
         isHi
           ? '2027 डबल कुंभ यात्रा: हरिद्वार व नासिक | रुद्राक्ष सफ़र'
-          : '2027 Double Kumbh Yatra: Haridwar & Nashik | Rudraksh Safar'
+          : '2027 Double Kumbh: Haridwar & Nashik | Rudraksh Safar'
       }
       description={
         isHi

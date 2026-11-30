@@ -65,7 +65,7 @@ const NashikStayPage: React.FC<Props> = ({ lang = 'en' }) => {
       ogSlug="stay"
       title={
         isHi
-          ? 'नासिक कुंभ 2027 में कहां ठहरें: होटल व धर्मशाला | रुद्राक्ष सफ़र'
+          ? 'नासिक कुंभ 2027: कहां ठहरें | रुद्राक्ष सफ़र'
           : 'Where to Stay in Nashik Kumbh 2027 | Rudraksh Safar'
       }
       description={

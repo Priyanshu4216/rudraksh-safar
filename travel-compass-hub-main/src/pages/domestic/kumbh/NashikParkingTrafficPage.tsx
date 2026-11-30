@@ -68,8 +68,8 @@ const NashikParkingTrafficPage: React.FC<Props> = ({ lang = 'en' }) => {
       ogSlug="parking-and-traffic"
       title={
         isHi
-          ? 'नासिक कुंभ 2027 पार्किंग, शटल व यातायात | रुद्राक्ष सफ़र'
-          : 'Nashik Kumbh 2027 Parking & Traffic Guide | Rudraksh Safar'
+          ? 'नासिक कुंभ 2027 पार्किंग व यातायात | रुद्राक्ष सफ़र'
+          : 'Nashik Kumbh 2027 Parking & Traffic | Rudraksh Safar'
       }
       description={
         isHi

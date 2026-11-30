@@ -108,13 +108,13 @@ const NashikSeniorFamilyGuidePage: React.FC<Props> = ({ lang = 'en' }) => {
       ogSlug="senior-family-guide"
       title={
         isHi
-          ? 'नासिक कुंभ 2027: वरिष्ठ नागरिक व परिवार गाइड | रुद्राक्ष सफ़र'
-          : 'Senior & Family Guide: Nashik Kumbh 2027 | Rudraksh Safar'
+          ? 'नासिक कुंभ 2027: वरिष्ठ व परिवार गाइड | रुद्राक्ष सफ़र'
+          : 'Senior & Family Guide: Nashik 2027 | Rudraksh Safar'
       }
       description={
         isHi
           ? 'नासिक कुंभ 2027 में बुजुर्गों और परिवारों के लिए सामान्य योजना सुझाव: शांत तिथियां, मानसून तैयारी, दवाइयां और हेल्पलाइन 112।'
-          : 'Practical planning advice for seniors and families at Nashik Kumbh 2027: pacing, hydration, medicines, children, lost-person plan, accessibility, and 112 helpline.'
+          : 'Senior & family planning for Nashik Kumbh 2027: pacing, hydration, medicines, children, lost-person plan, accessibility, and 112 helpline.'
       }
       h1={
         isHi

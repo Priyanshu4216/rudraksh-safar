@@ -68,7 +68,7 @@ const NashikHowToReachPage: React.FC<Props> = ({ lang = 'en' }) => {
       ogSlug="how-to-reach"
       title={
         isHi
-          ? 'नासिक कुंभ 2027 कैसे पहुंचें: रेल व सड़क मार्ग | रुद्राक्ष सफ़र'
+          ? 'नासिक कुंभ 2027 कैसे पहुंचें | रुद्राक्ष सफ़र'
           : 'How to Reach Nashik Kumbh 2027 | Rudraksh Safar'
       }
       description={
