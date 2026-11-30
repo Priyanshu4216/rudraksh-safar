@@ -71,6 +71,10 @@ const nashikLiveBase = [
   '/kumbh-mela-2027/nashik/places/trimbakeshwar',
   '/kumbh-mela-2027/nashik/places/panchavati',
   '/kumbh-mela-2027/nashik/live-updates',
+  '/kumbh-mela-2027/nashik/packages',
+  '/kumbh-mela-2027/nashik/packages/nashik-kumbh-mela-2n-3d',
+  '/kumbh-mela-2027/nashik/packages/nashik-trimbakeshwar-twin-3n-4d',
+  '/kumbh-mela-2027/nashik/packages/nashik-senior-family-comfort-3n-4d',
   '/kumbh-mela-2027/double-yatra',
 ];
 for (const base of nashikLiveBase) {

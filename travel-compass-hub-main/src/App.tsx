@@ -390,6 +390,8 @@ const NashikSeniorFamilyGuidePage = lazy(() => import("./pages/domestic/kumbh/Na
 const NashikPlacesPage = lazy(() => import("./pages/domestic/kumbh/NashikPlacesPage"));
 const NashikLiveUpdatesPage = lazy(() => import("./pages/domestic/kumbh/NashikLiveUpdatesPage"));
 const DoubleYatraPage = lazy(() => import("./pages/domestic/kumbh/DoubleYatraPage"));
+const NashikPackagesPage = lazy(() => import("./pages/domestic/kumbh/NashikPackagesPage"));
+const NashikPackageDetailPage = lazy(() => import("./pages/domestic/kumbh/NashikPackageDetailPage"));
 const queryClient = new QueryClient();
 
 
@@ -449,6 +451,8 @@ const App = () => (
                     <Route path="/kumbh-mela-2027/nashik/places/trimbakeshwar" element={<NashikPlacesPage lang="en" placeSlug="trimbakeshwar" />} />
                     <Route path="/kumbh-mela-2027/nashik/places/panchavati" element={<NashikPlacesPage lang="en" placeSlug="panchavati" />} />
                     <Route path="/kumbh-mela-2027/nashik/live-updates" element={<NashikLiveUpdatesPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages" element={<NashikPackagesPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages/:slug" element={<NashikPackageDetailPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/double-yatra" element={<DoubleYatraPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/snan-dates" element={<SnanDatesPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/live-updates" element={<LiveUpdatesPage lang="en" />} />
@@ -486,6 +490,8 @@ const App = () => (
                     <Route path="/hi/kumbh-mela-2027/nashik/places/trimbakeshwar" element={<NashikPlacesPage lang="hi" placeSlug="trimbakeshwar" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik/places/panchavati" element={<NashikPlacesPage lang="hi" placeSlug="panchavati" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik/live-updates" element={<NashikLiveUpdatesPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages" element={<NashikPackagesPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages/:slug" element={<NashikPackageDetailPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/double-yatra" element={<DoubleYatraPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/snan-dates" element={<SnanDatesPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/live-updates" element={<LiveUpdatesPage lang="hi" />} />
