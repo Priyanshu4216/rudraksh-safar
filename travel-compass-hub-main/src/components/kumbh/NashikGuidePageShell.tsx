@@ -11,7 +11,7 @@ import { KumbhFAQSchema } from '@/components/kumbh/seo/KumbhFAQSchema';
 import { NashikWebPageSchema } from '@/components/kumbh/seo/NashikSchemaHelpers';
 import { NTKMA_PORTAL_URL, NASHIK_DATA_VERIFIED_ON } from '@/data/nashik';
 import { CONTACT, telHref, waHref } from '@/config/contact';
-import { buildCanonicalUrl, buildHreflangUrls, getNashikOgImageUrl } from '@/utils/nashikSeo';
+import { buildCanonicalUrl, buildHreflangUrls, getNashikOgImageUrl, localizeKumbhPath } from '@/utils/nashikSeo';
 import type { BreadcrumbCrumb } from '@/components/kumbh/seo/KumbhArticleSchema';
 
 export interface TocItem {
@@ -69,8 +69,13 @@ export const NashikGuidePageShell: React.FC<NashikGuidePageShellProps> = ({
   const { enUrl, hiUrl, xDefaultUrl } = buildHreflangUrls(routePath);
   const ogImageUrl = getNashikOgImageUrl(ogSlug);
 
+  const localizedBreadcrumbs = breadcrumbs.map((b) => ({
+    ...b,
+    url: localizeKumbhPath(b.url, isHi),
+  }));
+
   return (
-    <KumbhLayout hub="nashik" breadcrumbs={breadcrumbs} lang={lang}>
+    <KumbhLayout hub="nashik" breadcrumbs={localizedBreadcrumbs} lang={lang}>
       <Helmet>
         <html lang={isHi ? 'hi' : 'en'} />
         <title>{title}</title>
@@ -169,7 +174,7 @@ export const NashikGuidePageShell: React.FC<NashikGuidePageShellProps> = ({
           {relatedLinks.map((lnk) => (
             <Link
               key={lnk.to}
-              to={lnk.to}
+              to={localizeKumbhPath(lnk.to, isHi)}
               className="rounded-2xl border border-border bg-card p-4 hover:border-[#0F766E] transition-colors flex flex-col justify-between"
             >
               <div>

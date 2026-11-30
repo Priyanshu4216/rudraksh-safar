@@ -46,3 +46,8 @@ export function getNashikOgImageUrl(slugKey: string): string {
   const safeKey = slugKey.replace(/[^a-z0-9-]/gi, '-').toLowerCase() || 'hub';
   return `${CONTACT.domain}/og/nashik/${safeKey}.png`;
 }
+
+export function localizeKumbhPath(routePath: string, isHi: boolean): string {
+  if (!isHi || !routePath.startsWith('/kumbh-mela-2027')) return routePath;
+  return `/hi${routePath}`;
+}

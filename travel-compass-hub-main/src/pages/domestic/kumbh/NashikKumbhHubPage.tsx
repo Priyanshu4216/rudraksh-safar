@@ -40,7 +40,7 @@ import {
   NASHIK_DATA_VERIFIED_ON,
 } from '@/data/nashik';
 import { CONTACT, telHref, waHref } from '@/config/contact';
-import { buildCanonicalUrl, buildHreflangUrls, getNashikOgImageUrl } from '@/utils/nashikSeo';
+import { buildCanonicalUrl, buildHreflangUrls, getNashikOgImageUrl, localizeKumbhPath } from '@/utils/nashikSeo';
 
 interface NashikKumbhHubPageProps {
   lang?: 'en' | 'hi';
@@ -240,7 +240,7 @@ const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) 
                 </p>
               </div>
               <Link
-                to="/kumbh-mela-2027/nashik/amrut-snan-dates"
+                to={localizeKumbhPath('/kumbh-mela-2027/nashik/amrut-snan-dates', isHi)}
                 className="inline-flex items-center gap-1 text-xs font-bold text-[#0F766E] dark:text-teal-400 hover:underline"
               >
                 <span>{isHi ? 'पूरा कैलेंडर व .ics देखें' : 'Full calendar & .ics downloads'}</span>
@@ -475,7 +475,7 @@ const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) 
             return (
               <Link
                 key={card.to}
-                to={card.to}
+                to={localizeKumbhPath(card.to, isHi)}
                 className="group rounded-2xl border border-border bg-card p-5 hover:border-[#0F766E] hover:shadow-md transition-all flex flex-col justify-between"
               >
                 <div>
@@ -550,11 +550,11 @@ const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) 
             : `Headquartered at ${CONTACT.headOffice.address}, Rudraksh Safar specialises in pilgrimage planning for Chhattisgarh and Central India families. Every date and corridor on this hub is verified directly against the NTKMA portal, and unconfirmed tariffs are never guessed.`}
         </p>
         <div className="flex flex-wrap gap-3 text-xs">
-          <Link to="/kumbh-mela-2027/nashik/live-updates" className="font-bold text-[#0F766E] dark:text-teal-400 underline">
+          <Link to={localizeKumbhPath('/kumbh-mela-2027/nashik/live-updates', isHi)} className="font-bold text-[#0F766E] dark:text-teal-400 underline">
             {isHi ? 'सार्वजनिक तिथि चेंजलॉग देखें' : 'View Public Verification Changelog'}
           </Link>
           <span aria-hidden="true">·</span>
-          <Link to="/kumbh-mela-2027/double-yatra" className="font-bold text-[#0F766E] dark:text-teal-400 underline">
+          <Link to={localizeKumbhPath('/kumbh-mela-2027/double-yatra', isHi)} className="font-bold text-[#0F766E] dark:text-teal-400 underline">
             {isHi ? '2027 डबल कुंभ गाइड (हरिद्वार + नासिक)' : '2027 Double Yatra Guide (Haridwar + Nashik)'}
           </Link>
         </div>
