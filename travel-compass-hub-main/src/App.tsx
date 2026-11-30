@@ -392,6 +392,7 @@ const NashikLiveUpdatesPage = lazy(() => import("./pages/domestic/kumbh/NashikLi
 const DoubleYatraPage = lazy(() => import("./pages/domestic/kumbh/DoubleYatraPage"));
 const NashikPackagesPage = lazy(() => import("./pages/domestic/kumbh/NashikPackagesPage"));
 const NashikPackageDetailPage = lazy(() => import("./pages/domestic/kumbh/NashikPackageDetailPage"));
+const NashikCityPackagePage = lazy(() => import("./pages/domestic/kumbh/NashikCityPackagePage"));
 const queryClient = new QueryClient();
 
 
@@ -452,6 +453,13 @@ const App = () => (
                     <Route path="/kumbh-mela-2027/nashik/places/panchavati" element={<NashikPlacesPage lang="en" placeSlug="panchavati" />} />
                     <Route path="/kumbh-mela-2027/nashik/live-updates" element={<NashikLiveUpdatesPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/nashik/packages" element={<NashikPackagesPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages/from-raipur" element={<NashikCityPackagePage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages/from-bhilai" element={<NashikCityPackagePage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages/from-durg" element={<NashikCityPackagePage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages/from-bilaspur" element={<NashikCityPackagePage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages/from-rajnandgaon" element={<NashikCityPackagePage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages/from-nagpur" element={<NashikCityPackagePage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/packages/from-jabalpur" element={<NashikCityPackagePage lang="en" />} />
                     <Route path="/kumbh-mela-2027/nashik/packages/:slug" element={<NashikPackageDetailPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/double-yatra" element={<DoubleYatraPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/snan-dates" element={<SnanDatesPage lang="en" />} />
@@ -491,6 +499,13 @@ const App = () => (
                     <Route path="/hi/kumbh-mela-2027/nashik/places/panchavati" element={<NashikPlacesPage lang="hi" placeSlug="panchavati" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik/live-updates" element={<NashikLiveUpdatesPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik/packages" element={<NashikPackagesPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages/from-raipur" element={<NashikCityPackagePage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages/from-bhilai" element={<NashikCityPackagePage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages/from-durg" element={<NashikCityPackagePage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages/from-bilaspur" element={<NashikCityPackagePage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages/from-rajnandgaon" element={<NashikCityPackagePage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages/from-nagpur" element={<NashikCityPackagePage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/packages/from-jabalpur" element={<NashikCityPackagePage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik/packages/:slug" element={<NashikPackageDetailPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/double-yatra" element={<DoubleYatraPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/snan-dates" element={<SnanDatesPage lang="hi" />} />

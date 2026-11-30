@@ -1,110 +1,28 @@
 import type { NashikCityData } from '../types';
+import { raipurCity } from './raipur';
+import { bhilaiCity } from './bhilai';
+import { durgCity } from './durg';
+import { bilaspurCity } from './bilaspur';
+import { rajnandgaonCity } from './rajnandgaon';
+import { nagpurCity } from './nagpur';
+import { jabalpurCity } from './jabalpur';
 
-/**
- * Phase 1 target cities for Nashik-Trimbakeshwar Simhastha Kumbh 2027.
- * Each city will be populated with verified transport, boarding points, itinerary,
- * cost band, and >=3 unique FAQs in Phase 5. Until all required fields are non-null,
- * `isNashikCityIndexable(city)` returns false and the route stays `noindex`.
- *
- * TODO(owner): Supply verified train, bus, and road details for each Phase 1 city.
- */
+export {
+  raipurCity,
+  bhilaiCity,
+  durgCity,
+  bilaspurCity,
+  rajnandgaonCity,
+  nagpurCity,
+  jabalpurCity,
+};
+
 export const NASHIK_PHASE1_CITIES: NashikCityData[] = [
-  {
-    slug: 'raipur',
-    nameEn: 'Raipur',
-    nameHi: 'रायपुर',
-    stateEn: 'Chhattisgarh',
-    stateHi: 'छत्तीसगढ़',
-    modes: null,
-    journeyHours: null,
-    boardingPoints: null,
-    sampleItinerary: null,
-    costBand: null,
-    localFaqs: null,
-    verifiedOn: null,
-  },
-  {
-    slug: 'bhilai',
-    nameEn: 'Bhilai',
-    nameHi: 'भिलाई',
-    stateEn: 'Chhattisgarh',
-    stateHi: 'छत्तीसगढ़',
-    modes: null,
-    journeyHours: null,
-    boardingPoints: null,
-    sampleItinerary: null,
-    costBand: null,
-    localFaqs: null,
-    verifiedOn: null,
-  },
-  {
-    slug: 'durg',
-    nameEn: 'Durg',
-    nameHi: 'दुर्ग',
-    stateEn: 'Chhattisgarh',
-    stateHi: 'छत्तीसगढ़',
-    modes: null,
-    journeyHours: null,
-    boardingPoints: null,
-    sampleItinerary: null,
-    costBand: null,
-    localFaqs: null,
-    verifiedOn: null,
-  },
-  {
-    slug: 'bilaspur',
-    nameEn: 'Bilaspur',
-    nameHi: 'बिलासपुर',
-    stateEn: 'Chhattisgarh',
-    stateHi: 'छत्तीसगढ़',
-    modes: null,
-    journeyHours: null,
-    boardingPoints: null,
-    sampleItinerary: null,
-    costBand: null,
-    localFaqs: null,
-    verifiedOn: null,
-  },
-  {
-    slug: 'rajnandgaon',
-    nameEn: 'Rajnandgaon',
-    nameHi: 'राजनांदगांव',
-    stateEn: 'Chhattisgarh',
-    stateHi: 'छत्तीसगढ़',
-    modes: null,
-    journeyHours: null,
-    boardingPoints: null,
-    sampleItinerary: null,
-    costBand: null,
-    localFaqs: null,
-    verifiedOn: null,
-  },
-  {
-    slug: 'nagpur',
-    nameEn: 'Nagpur',
-    nameHi: 'नागपुर',
-    stateEn: 'Maharashtra',
-    stateHi: 'महाराष्ट्र',
-    modes: null,
-    journeyHours: null,
-    boardingPoints: null,
-    sampleItinerary: null,
-    costBand: null,
-    localFaqs: null,
-    verifiedOn: null,
-  },
-  {
-    slug: 'jabalpur',
-    nameEn: 'Jabalpur',
-    nameHi: 'जबलपुर',
-    stateEn: 'Madhya Pradesh',
-    stateHi: 'मध्य प्रदेश',
-    modes: null,
-    journeyHours: null,
-    boardingPoints: null,
-    sampleItinerary: null,
-    costBand: null,
-    localFaqs: null,
-    verifiedOn: null,
-  },
+  raipurCity,
+  bhilaiCity,
+  durgCity,
+  bilaspurCity,
+  rajnandgaonCity,
+  nagpurCity,
+  jabalpurCity,
 ];
