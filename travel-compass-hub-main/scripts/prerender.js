@@ -57,10 +57,27 @@ for (const s of sitemaps) {
 
 console.log(`Found ${routes.length} priority routes to prerender.`);
 
-// Add live Nashik Hub routes (Phase 2)
-for (const nashikRoute of ['/kumbh-mela-2027/nashik', '/hi/kumbh-mela-2027/nashik']) {
-  if (!routes.includes(nashikRoute)) {
-    routes.push(nashikRoute);
+// Add live Nashik Hub & Core Guide routes (Phase 2 + Phase 3)
+const nashikLiveBase = [
+  '/kumbh-mela-2027/nashik',
+  '/kumbh-mela-2027/nashik/amrut-snan-dates',
+  '/kumbh-mela-2027/nashik/ramtirth-or-trimbakeshwar',
+  '/kumbh-mela-2027/nashik/how-to-reach',
+  '/kumbh-mela-2027/nashik/stay',
+  '/kumbh-mela-2027/nashik/parking-and-traffic',
+  '/kumbh-mela-2027/nashik/senior-family-guide',
+  '/kumbh-mela-2027/nashik/places',
+  '/kumbh-mela-2027/nashik/places/ramtirth',
+  '/kumbh-mela-2027/nashik/places/trimbakeshwar',
+  '/kumbh-mela-2027/nashik/places/panchavati',
+  '/kumbh-mela-2027/nashik/live-updates',
+  '/kumbh-mela-2027/double-yatra',
+];
+for (const base of nashikLiveBase) {
+  for (const nashikRoute of [base, `/hi${base}`]) {
+    if (!routes.includes(nashikRoute)) {
+      routes.push(nashikRoute);
+    }
   }
 }
 

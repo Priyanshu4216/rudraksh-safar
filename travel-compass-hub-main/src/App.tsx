@@ -381,6 +381,15 @@ const ChhattisgarhStateLandingPage = lazy(() => import("./pages/domestic/kumbh/C
 const CityPackagePage = lazy(() => import("./pages/domestic/kumbh/CityPackagePage"));
 const StatePackagePage = lazy(() => import("./pages/domestic/kumbh/StatePackagePage"));
 const NashikKumbhHubPage = lazy(() => import("./pages/domestic/kumbh/NashikKumbhHubPage"));
+const NashikAmrutSnanDatesPage = lazy(() => import("./pages/domestic/kumbh/NashikAmrutSnanDatesPage"));
+const NashikRamtirthOrTrimbakeshwarPage = lazy(() => import("./pages/domestic/kumbh/NashikRamtirthOrTrimbakeshwarPage"));
+const NashikHowToReachPage = lazy(() => import("./pages/domestic/kumbh/NashikHowToReachPage"));
+const NashikStayPage = lazy(() => import("./pages/domestic/kumbh/NashikStayPage"));
+const NashikParkingTrafficPage = lazy(() => import("./pages/domestic/kumbh/NashikParkingTrafficPage"));
+const NashikSeniorFamilyGuidePage = lazy(() => import("./pages/domestic/kumbh/NashikSeniorFamilyGuidePage"));
+const NashikPlacesPage = lazy(() => import("./pages/domestic/kumbh/NashikPlacesPage"));
+const NashikLiveUpdatesPage = lazy(() => import("./pages/domestic/kumbh/NashikLiveUpdatesPage"));
+const DoubleYatraPage = lazy(() => import("./pages/domestic/kumbh/DoubleYatraPage"));
 const queryClient = new QueryClient();
 
 
@@ -429,6 +438,18 @@ const App = () => (
                     {/* Haridwar Ardh Kumbh 2027 Ecosystem (English) */}
                     <Route path="/kumbh-mela-2027" element={<KumbhMela2027Pillar lang="en" />} />
                     <Route path="/kumbh-mela-2027/nashik" element={<NashikKumbhHubPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/amrut-snan-dates" element={<NashikAmrutSnanDatesPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/ramtirth-or-trimbakeshwar" element={<NashikRamtirthOrTrimbakeshwarPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/how-to-reach" element={<NashikHowToReachPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/stay" element={<NashikStayPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/parking-and-traffic" element={<NashikParkingTrafficPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/senior-family-guide" element={<NashikSeniorFamilyGuidePage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/places" element={<NashikPlacesPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/nashik/places/ramtirth" element={<NashikPlacesPage lang="en" placeSlug="ramtirth" />} />
+                    <Route path="/kumbh-mela-2027/nashik/places/trimbakeshwar" element={<NashikPlacesPage lang="en" placeSlug="trimbakeshwar" />} />
+                    <Route path="/kumbh-mela-2027/nashik/places/panchavati" element={<NashikPlacesPage lang="en" placeSlug="panchavati" />} />
+                    <Route path="/kumbh-mela-2027/nashik/live-updates" element={<NashikLiveUpdatesPage lang="en" />} />
+                    <Route path="/kumbh-mela-2027/double-yatra" element={<DoubleYatraPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/snan-dates" element={<SnanDatesPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/live-updates" element={<LiveUpdatesPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/how-to-reach" element={<HowToReachPage lang="en" />} />
@@ -454,6 +475,18 @@ const App = () => (
                     {/* Haridwar Ardh Kumbh 2027 Ecosystem (Hindi - /hi/...) */}
                     <Route path="/hi/kumbh-mela-2027" element={<KumbhMela2027Pillar lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik" element={<NashikKumbhHubPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/amrut-snan-dates" element={<NashikAmrutSnanDatesPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/ramtirth-or-trimbakeshwar" element={<NashikRamtirthOrTrimbakeshwarPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/how-to-reach" element={<NashikHowToReachPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/stay" element={<NashikStayPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/parking-and-traffic" element={<NashikParkingTrafficPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/senior-family-guide" element={<NashikSeniorFamilyGuidePage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/places" element={<NashikPlacesPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/places/ramtirth" element={<NashikPlacesPage lang="hi" placeSlug="ramtirth" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/places/trimbakeshwar" element={<NashikPlacesPage lang="hi" placeSlug="trimbakeshwar" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/places/panchavati" element={<NashikPlacesPage lang="hi" placeSlug="panchavati" />} />
+                    <Route path="/hi/kumbh-mela-2027/nashik/live-updates" element={<NashikLiveUpdatesPage lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/double-yatra" element={<DoubleYatraPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/snan-dates" element={<SnanDatesPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/live-updates" element={<LiveUpdatesPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/how-to-reach" element={<HowToReachPage lang="hi" />} />
