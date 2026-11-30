@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Download, AlertTriangle, History } from 'lucide-react';
 import { NashikGuidePageShell } from '@/components/kumbh/NashikGuidePageShell';
 import { SnanCalendarCards } from '@/components/kumbh/SnanCalendarCards';
+import { NashikAeoGlossary } from '@/components/kumbh/NashikAeoGlossary';
 import { NashikAmrutSnanEventsSchema } from '@/components/kumbh/seo/NashikSchemaHelpers';
 import {
   NASHIK_CONFIRMED_EVENTS,
@@ -190,6 +191,8 @@ const NashikAmrutSnanDatesPage: React.FC<Props> = ({ lang = 'en' }) => {
         </h2>
         <SnanCalendarCards lang={lang} />
       </section>
+
+      <NashikAeoGlossary lang={lang} />
 
       <section id="tentative-dates" className="space-y-4">
         <div className="flex items-center gap-2">

@@ -24,6 +24,9 @@ import { NashikDisclaimer } from '@/components/kumbh/NashikDisclaimer';
 import { FaqAccordion, SimpleFaqItem } from '@/components/kumbh/FaqAccordion';
 import { KumbhCityLinksSection } from '@/components/kumbh/KumbhCityLinksSection';
 import { KumbhPackageCardsGrid } from '@/components/kumbh/KumbhPackageCardsGrid';
+import { GodavariRiverMap } from '@/components/kumbh/GodavariRiverMap';
+import { NashikAeoGlossary } from '@/components/kumbh/NashikAeoGlossary';
+import { NashikBeforeYouTravel } from '@/components/kumbh/NashikBeforeYouTravel';
 import { KumbhFAQSchema } from '@/components/kumbh/seo/KumbhFAQSchema';
 import {
   NashikWebPageSchema,
@@ -99,6 +102,24 @@ const HUB_FAQS: SimpleFaqItem[] = [
       'No. Rudraksh Safar is an independent pilgrimage travel agency based in Bhilai, Chhattisgarh. We are not affiliated with the Government of Maharashtra or the NTKMA. All ghat access, passes, and crowd rules are decided solely by the authorities.',
     answerHi:
       'नहीं। रुद्राक्ष सफ़र भिलाई, छत्तीसगढ़ में स्थित एक स्वतंत्र तीर्थ यात्रा एजेंसी है। हम महाराष्ट्र सरकार या NTKMA से संबद्ध नहीं हैं। घाट प्रवेश, पास और भीड़ के नियम केवल प्रशासन द्वारा तय किए जाते हैं।',
+  },
+  {
+    id: 'what-is-nagar-pradakshina',
+    questionEn: 'What is Nagar Pradakshina on 29 Jul 2027 in Nashik?',
+    questionHi: 'नासिक में 29 जुलाई 2027 को नगर प्रदक्षिणा क्या है?',
+    answerEn:
+      'Nagar Pradakshina is a traditional circumambulation walk around Nashik’s sacred temple and ghat circuit before the Amrut Snans begin. The NTKMA calendar confirms the date as 29 Jul 2027 with exact timings to be notified.',
+    answerHi:
+      'नगर प्रदक्षिणा अमृत स्नान से पहले नासिक के पवित्र मंदिरों और घाटों की पारंपरिक पैदल परिक्रमा है। NTKMA कैलेंडर में इसकी तिथि 29 जुलाई 2027 दर्ज है और समय की घोषणा होना शेष है।',
+  },
+  {
+    id: 'monsoon-weather-nashik-kumbh',
+    questionEn: 'What is the weather like during the August–September 2027 Amrut Snans?',
+    questionHi: 'अगस्त–सितंबर 2027 के अमृत स्नान के दौरान मौसम कैसा रहता है?',
+    answerEn:
+      'August and September fall in Maharashtra’s monsoon season, with rain showers and humid conditions around Nashik and the Brahmagiri hills. Pilgrims should pack light rainwear, waterproof phone pouches, and non-slip footwear.',
+    answerHi:
+      'अगस्त और सितंबर महाराष्ट्र में मानसून के महीने हैं, जब नासिक व ब्रह्मगिरि क्षेत्र में बारिश और नमी रहती है। श्रद्धालुओं को रेनकोट, वाटरप्रूफ मोबाइल पाउच और बिना फिसलने वाले जूते साथ रखने चाहिए।',
   },
 ];
 
@@ -508,6 +529,36 @@ const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) 
 
       {/* Reordered Hub Sections */}
       {sectionOrder.map((key) => renderSection(key))}
+
+      {/* Interactive Godavari River Corridor Map */}
+      <GodavariRiverMap lang={lang} />
+
+      {/* AEO Glossary & Definitions */}
+      <NashikAeoGlossary lang={lang} />
+
+      {/* Practical Before-You-Travel Checklist */}
+      <NashikBeforeYouTravel lang={lang} />
+
+      {/* About-the-Team & Bhilai Planning Desk */}
+      <section className="my-10 rounded-3xl border border-border bg-card p-6 md:p-8">
+        <h2 className="font-serif text-2xl font-bold text-foreground mb-2">
+          {isHi ? 'हमारी टीम और संपादकीय नीति के बारे में' : 'About the Rudraksh Safar Planning Desk'}
+        </h2>
+        <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+          {isHi
+            ? `हमारा मुख्य कार्यालय ${CONTACT.headOffice.addressHi} में स्थित है। हम छत्तीसगढ़ और मध्य भारत के परिवारों व वरिष्ठ नागरिकों के लिए केवल आधिकारिक स्रोतों से सत्यापित तिथियों के आधार पर यात्रा योजना बनाते हैं।`
+            : `Headquartered at ${CONTACT.headOffice.address}, Rudraksh Safar specialises in pilgrimage planning for Chhattisgarh and Central India families. Every date and corridor on this hub is verified directly against the NTKMA portal, and unconfirmed tariffs are never guessed.`}
+        </p>
+        <div className="flex flex-wrap gap-3 text-xs">
+          <Link to="/kumbh-mela-2027/nashik/live-updates" className="font-bold text-[#0F766E] dark:text-teal-400 underline">
+            {isHi ? 'सार्वजनिक तिथि चेंजलॉग देखें' : 'View Public Verification Changelog'}
+          </Link>
+          <span aria-hidden="true">·</span>
+          <Link to="/kumbh-mela-2027/double-yatra" className="font-bold text-[#0F766E] dark:text-teal-400 underline">
+            {isHi ? '2027 डबल कुंभ गाइड (हरिद्वार + नासिक)' : '2027 Double Yatra Guide (Haridwar + Nashik)'}
+          </Link>
+        </div>
+      </section>
 
       {/* Chhattisgarh & Central India Departure Helper (Non-indexed) */}
       <KumbhCityLinksSection hub="nashik" lang={lang} />

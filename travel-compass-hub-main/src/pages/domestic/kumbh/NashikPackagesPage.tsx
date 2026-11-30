@@ -4,6 +4,7 @@ import { FileCheck2, ShieldCheck } from 'lucide-react';
 import { NashikGuidePageShell } from '@/components/kumbh/NashikGuidePageShell';
 import { KumbhPackageCardsGrid } from '@/components/kumbh/KumbhPackageCardsGrid';
 import { NashikLeadForm } from '@/components/kumbh/NashikLeadForm';
+import { NashikBeforeYouTravel } from '@/components/kumbh/NashikBeforeYouTravel';
 import { NashikPackageListSchema } from '@/components/kumbh/seo/NashikSchemaHelpers';
 import type { SimpleFaqItem } from '@/components/kumbh/FaqAccordion';
 
@@ -131,6 +132,8 @@ const NashikPackagesPage: React.FC<Props> = ({ lang = 'en' }) => {
       <section id="enquire">
         <NashikLeadForm lang={lang} pagePath={routePath} />
       </section>
+
+      <NashikBeforeYouTravel lang={lang} />
 
       <section className="rounded-2xl border border-border bg-muted/25 p-5 flex flex-wrap items-center justify-between gap-4 text-xs">
         <div className="flex items-center gap-2 text-foreground font-semibold">

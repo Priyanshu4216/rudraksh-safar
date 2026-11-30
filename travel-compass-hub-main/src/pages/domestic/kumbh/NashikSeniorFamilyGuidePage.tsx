@@ -1,6 +1,7 @@
 import React from 'react';
 import { HeartHandshake, ShieldAlert } from 'lucide-react';
 import { NashikGuidePageShell } from '@/components/kumbh/NashikGuidePageShell';
+import { NashikBeforeYouTravel } from '@/components/kumbh/NashikBeforeYouTravel';
 import { NASHIK_DISCLAIMERS } from '@/data/nashik';
 import type { SimpleFaqItem } from '@/components/kumbh/FaqAccordion';
 
@@ -175,6 +176,8 @@ const NashikSeniorFamilyGuidePage: React.FC<Props> = ({ lang = 'en' }) => {
           </article>
         ))}
       </div>
+
+      <NashikBeforeYouTravel lang={lang} />
     </NashikGuidePageShell>
   );
 };
