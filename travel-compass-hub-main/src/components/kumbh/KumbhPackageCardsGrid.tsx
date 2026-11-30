@@ -329,7 +329,7 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
                   </a>
 
                   <a
-                    href={`https://wa.me/${KUMBH_SITE.whatsappNumber}?text=${encodeURIComponent(whatsappText)}`}
+                    href={waHref(whatsappText)}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
