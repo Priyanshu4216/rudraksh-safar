@@ -4,6 +4,8 @@ import { HelmetProvider } from "react-helmet-async";
 import * as Sentry from "@sentry/react";
 import App from "./App.tsx";
 import "./index.css";
+import "./pages/domestic/domestic-theme.css";
+import "./pages/international/international-theme.css";
 import { reportWebVitals } from './reportWebVitals';
 import { monitorHydrationErrors } from './monitorHydration';
 

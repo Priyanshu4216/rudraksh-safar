@@ -16,7 +16,7 @@ import {
   IntlVibeCategory,
   PHONE_E164,
 } from '@/components/international/internationalData';
-import './international/international-theme.css';
+
 
 export const internationalPackages = [
   {

@@ -20,7 +20,7 @@ import {
   INTL_CITY_SILOS,
   getIntlCityBySlug,
 } from '@/components/international/internationalCityData';
-import './international-theme.css';
+
 
 const VIBE_FILTERS: ('All' | IntlVibeCategory)[] = [
   'All',

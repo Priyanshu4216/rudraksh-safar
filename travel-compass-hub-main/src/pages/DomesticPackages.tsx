@@ -14,7 +14,7 @@ import {
   PHONE_E164,
   VibeCategory,
 } from '@/components/domestic/domesticData';
-import './domestic/domestic-theme.css';
+
 
 export const domesticPackages = [
   {
