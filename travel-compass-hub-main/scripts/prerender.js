@@ -9,7 +9,7 @@ const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
 
 const sitemapDir = path.resolve(__dirname, '../public');
-const sitemaps = ['sitemap-main.xml', 'sitemap-packages.xml', 'sitemap-local.xml', 'sitemap-blog.xml', 'sitemap-kumbh.xml', 'sitemap-hotels.xml', 'sitemap-manali.xml'];
+const sitemaps = ['sitemap-main.xml', 'sitemap-packages.xml', 'sitemap-international-cities.xml', 'sitemap-local.xml', 'sitemap-blog.xml', 'sitemap-kumbh.xml', 'sitemap-hotels.xml', 'sitemap-manali.xml'];
 
 // Priority city slugs to statically prerender (all other 660+ city pages serve cleanly via SPA + Helmet within Cloudflare 20-min build limit)
 const PRIORITY_CITY_SLUGS = new Set([
