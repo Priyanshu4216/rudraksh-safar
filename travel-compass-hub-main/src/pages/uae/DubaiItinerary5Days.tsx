@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
+import { waGenericHref } from '@/config/contact';
 
 const DayTimeline = ({ day, title, activities }: { day: number, title: string, activities: any[] }) => (
     <div className="relative pl-8 md:pl-0">
@@ -335,7 +336,7 @@ const DubaiItinerary5Days = () => {
                         </p>
                         <div className="flex justify-center gap-4">
                             <Button size="lg" className="bg-orange-600 hover:bg-orange-700 w-full md:w-auto" asChild>
-                                <a href="https://wa.me/917566788884?text=Hi, I want to book the 5-Day Dubai Itinerary." target="_blank" rel="noopener noreferrer">
+                                <a href={waGenericHref('917566788884')} target="_blank" rel="noopener noreferrer">
                                     Get Quote on WhatsApp
                                 </a>
                             </Button>

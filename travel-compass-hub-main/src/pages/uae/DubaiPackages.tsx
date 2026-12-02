@@ -7,6 +7,7 @@ import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
+import { waGenericHref } from '@/config/contact';
 
 const packages = [
     {
@@ -191,7 +192,7 @@ const DubaiPackages = () => {
                                             <span className="text-xs text-muted-foreground">+ Flights</span>
                                         </div>
                                         <Button className="w-full" asChild>
-                                            <a href={`https://wa.me/917566788884?text=Hi, I am interested in ${pkg.title}`} target="_blank" rel="noopener noreferrer">
+                                            <a href={waGenericHref('917566788884')} target="_blank" rel="noopener noreferrer">
                                                 Get Quote
                                             </a>
                                         </Button>

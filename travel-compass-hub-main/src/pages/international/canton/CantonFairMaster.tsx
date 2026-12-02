@@ -29,7 +29,7 @@ import {
   Sparkles,
   Info
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const CantonFairMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/international-tours/canton-fair-china';
@@ -60,7 +60,7 @@ const CantonFairMaster = () => {
       (b2bFormData.gstin ? `• *GSTIN:* ${b2bFormData.gstin}\n` : '') +
       (b2bFormData.notes ? `• *Note:* ${b2bFormData.notes}\n` : '') +
       `Please share customized trade package quote and China M-Visa assistance.`;
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(msg)}`, '_blank');
+    window.open(waGenericHref('91'), '_blank');
   };
 
   const breadcrumbs = [
@@ -240,7 +240,7 @@ const CantonFairMaster = () => {
                 </div>
                 <div className="pt-6">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Canton Fair Essential 4N/5D Trade Tour. Please share details.')}`}
+                    href={waGenericHref('91')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -284,7 +284,7 @@ const CantonFairMaster = () => {
                 </div>
                 <div className="pt-6">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Canton Fair + Shenzhen 6N/7D package. Please share details.')}`}
+                    href={waGenericHref('91')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

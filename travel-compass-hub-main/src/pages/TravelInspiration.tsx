@@ -6,7 +6,7 @@ import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Compass, Heart, DollarSign, Mountain, Palmtree, Users, Globe, Sun, Snowflake, CloudRain, Filter, Map, TrendingUp } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const TravelInspiration = () => {
 
@@ -166,7 +166,7 @@ const TravelInspiration = () => {
                                         </div>
 
                                         <Button variant="outline" className="w-full group" asChild>
-                                            <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=I need suggestions for ${cat.title}`}>
+                                            <a href={waGenericHref()}>
                                                 Get {cat.title} Quote
                                             </a>
                                         </Button>

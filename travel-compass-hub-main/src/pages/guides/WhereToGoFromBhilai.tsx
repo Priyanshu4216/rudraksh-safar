@@ -11,7 +11,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { CheckCircle, MapPin, Clock, Wallet, ArrowRight, Car, Plane, Train, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import LastUpdated from '@/components/LastUpdated';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const WhereToGoFromBhilai = () => {
     const tocItems = [
@@ -67,7 +67,7 @@ const WhereToGoFromBhilai = () => {
                                 <h3 className="font-bold mb-2">Need a Personal Plan?</h3>
                                 <p className="text-sm text-muted-foreground mb-4">Chat with our Bhilai travel experts.</p>
                                 <Button className="w-full bg-green-600 hover:bg-green-700" asChild>
-                                    <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Suggest a destination for me`}>WhatsApp Us</a>
+                                    <a href={waGenericHref()}>WhatsApp Us</a>
                                 </Button>
                             </div>
                         </aside>
@@ -124,7 +124,7 @@ const WhereToGoFromBhilai = () => {
                                                 <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-green-500" /> Best for Tiger Safari</li>
                                             </ul>
                                             <Button variant="outline" className="w-full" asChild>
-                                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Kanha trip enquiry`}>Check Availability</a>
+                                                <a href={waGenericHref()}>Check Availability</a>
                                             </Button>
                                         </CardContent>
                                     </Card>
@@ -141,7 +141,7 @@ const WhereToGoFromBhilai = () => {
                                                 <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-green-500" /> "Niagara of India"</li>
                                             </ul>
                                             <Button variant="outline" className="w-full" asChild>
-                                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Chitrakote trip enquiry`}>Plan Trip</a>
+                                                <a href={waGenericHref()}>Plan Trip</a>
                                             </Button>
                                         </CardContent>
                                     </Card>
@@ -158,7 +158,7 @@ const WhereToGoFromBhilai = () => {
                                                 <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-green-500" /> Source of Narmada</li>
                                             </ul>
                                             <Button variant="outline" className="w-full" asChild>
-                                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Amarkantak trip enquiry`}>Plan Trip</a>
+                                                <a href={waGenericHref()}>Plan Trip</a>
                                             </Button>
                                         </CardContent>
                                     </Card>
@@ -175,7 +175,7 @@ const WhereToGoFromBhilai = () => {
                                                 <li className="flex gap-2"><CheckCircle className="w-4 h-4 text-green-500" /> "Shimla of Chhattisgarh"</li>
                                             </ul>
                                             <Button variant="outline" className="w-full" asChild>
-                                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Mainpat trip enquiry`}>Plan Trip</a>
+                                                <a href={waGenericHref()}>Plan Trip</a>
                                             </Button>
                                         </CardContent>
                                     </Card>

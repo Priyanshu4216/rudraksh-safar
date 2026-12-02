@@ -10,7 +10,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const GroupTourPackages = () => {
     const faqs = [
@@ -105,7 +105,7 @@ const GroupTourPackages = () => {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <Button size="lg" className="bg-indigo-600 hover:bg-indigo-700 text-white text-lg h-14 px-8 rounded-full shadow-lg" asChild>
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I need a group tour quote`}>
+                                <a href={waGenericHref()}>
                                     <MessageCircle className="w-5 h-5 mr-2" /> Get Group Quote
                                 </a>
                             </Button>
@@ -425,7 +425,7 @@ const GroupTourPackages = () => {
                         </div>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white h-14 px-8 rounded-full" asChild>
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I need help with group booking`}>
+                                <a href={waGenericHref()}>
                                     <MessageCircle className="w-5 h-5 mr-2" /> Chat on WhatsApp
                                 </a>
                             </Button>

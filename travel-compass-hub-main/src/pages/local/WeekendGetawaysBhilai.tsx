@@ -15,7 +15,7 @@ import LastUpdated from '@/components/LastUpdated';
 import DosAndDonts from '@/components/DosAndDonts';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import RelatedServices from '@/components/RelatedServices';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const WeekendGetawaysBhilai = () => {
     const structuredData = {
@@ -151,7 +151,7 @@ const WeekendGetawaysBhilai = () => {
 
                         <div className="flex gap-4 justify-center">
                             <Button size="lg" asChild className="text-lg px-8 shadow-lg">
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to plan a weekend trip from Bhilai`} target="_blank" rel="noopener noreferrer">
+                                <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                                     <Car className="w-5 h-5 mr-2" /> Plan My Trip
                                 </a>
                             </Button>
@@ -597,7 +597,7 @@ const WeekendGetawaysBhilai = () => {
                             Let us plan your perfect weekend escape. Cab, Hotel, and Peace of Mind included.
                         </p>
                         <Button size="lg" className="text-lg px-8" asChild>
-                            <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=I want to book a weekend getaway`}>
+                            <a href={waGenericHref()}>
                                 <Car className="w-5 h-5 mr-2" /> Book Now
                             </a>
                         </Button>

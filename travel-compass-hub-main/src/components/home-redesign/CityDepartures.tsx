@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, ShieldCheck, Clock, ArrowRight, MessageCircle } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 interface CityPackage {
   title: string;
@@ -350,7 +350,7 @@ const CityDepartures: React.FC = () => {
                 </div>
 
                 <a
-                  href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(`Hi Rudraksh Safar, I am looking for package quote for "${pkg.title}" from ${selectedCity}.`)}`}
+                  href={waGenericHref()}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-3.5 py-2 rounded-full bg-gradient-to-r from-[#ff7a1a] to-[#ff4f3d] text-white text-xs font-bold hover:scale-105 active:scale-95 transition-all flex items-center gap-1 shadow-sm"

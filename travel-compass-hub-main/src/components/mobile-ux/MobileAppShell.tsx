@@ -4,7 +4,7 @@ import { Phone, MessageCircle, Briefcase, Compass } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -119,7 +119,7 @@ export default function MobileAppShell() {
                             <span className="text-[9px] font-semibold uppercase tracking-wider">Call</span>
                         </a>
 
-                        <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I am looking for a tour package.`} target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-1 active:scale-90 transition-transform text-slate-300 hover:text-white dark:text-white/90 dark:hover:text-white">
+                        <a href={waGenericHref()} target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-1 active:scale-90 transition-transform text-slate-300 hover:text-white dark:text-white/90 dark:hover:text-white">
                             <span className="p-2 rounded-full bg-emerald-500/20 text-emerald-300 relative">
                                 <span className="absolute -top-1 -right-1 flex h-3 w-3">
                                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>

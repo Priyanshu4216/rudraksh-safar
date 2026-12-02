@@ -16,7 +16,7 @@ import { Badge } from '@/components/ui/badge';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const TravelAgentRaipur = () => {
     // LocalBusiness Schema - Optimized for Raipur
@@ -184,7 +184,7 @@ const TravelAgentRaipur = () => {
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                     <Button size="lg" asChild className="text-lg px-8 h-12 shadow-md hover:shadow-lg transition-all">
-                                        <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I am from Raipur and need travel assistance`} target="_blank" rel="noopener noreferrer">
+                                        <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                                             <MessageCircle className="w-5 h-5 mr-2" />
                                             Chat on WhatsApp
                                         </a>
@@ -318,7 +318,7 @@ const TravelAgentRaipur = () => {
                             Get the best deals and personalized itineraries. Connect with Raipur's trusted travel experts.
                         </p>
                         <Button size="lg" variant="secondary" asChild className="text-lg px-8">
-                            <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=I want to plan a trip from Raipur`}>
+                            <a href={waGenericHref()}>
                                 <MessageCircle className="w-5 h-5 mr-2" /> Get Free Quote
                             </a>
                         </Button>

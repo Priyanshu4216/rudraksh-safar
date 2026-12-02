@@ -9,7 +9,7 @@ import { Badge } from '@/components/ui/badge';
 import { MapPin, Clock, Ticket, Info, CheckCircle2, Navigation, Star, ArrowRight, Anchor, Utensils, Music, Calendar } from 'lucide-react';
 import FAQSection from '@/components/seo/FAQSection';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const ChaoPhrayaCruise = () => {
     useEffect(() => { window.scrollTo(0, 0); }, []);
@@ -252,7 +252,7 @@ const ChaoPhrayaCruise = () => {
                                     </ul>
 
                                     <Button className="w-full text-lg py-6 shadow-xl hover:-translate-y-1 transition-transform mb-4" size="lg" asChild>
-                                        <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to book the Chao Phraya Dinner Cruise in Bangkok.`}>
+                                        <a href={waGenericHref()}>
                                             Get Ticket Pricing
                                         </a>
                                     </Button>

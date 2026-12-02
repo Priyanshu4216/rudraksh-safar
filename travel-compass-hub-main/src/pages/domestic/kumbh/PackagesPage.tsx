@@ -25,6 +25,7 @@ import {
   CheckCircle2,
   FileText
 } from 'lucide-react';
+import { waGenericHref } from '@/config/contact';
 
 interface PackagesPageProps {
   lang?: 'en' | 'hi';
@@ -94,7 +95,7 @@ const PackagesPage: React.FC<PackagesPageProps> = ({ lang = 'en' }) => {
       ? `नमस्ते रुद्राक्ष सफ़र, मैं हरिद्वार कुंभ मेला 2027 पैकेज की जानकारी हेतु संपर्क कर रहा हूँ।\nनाम: ${formData.fullName}\nमोबाइल: ${formData.phone}\nप्रस्थान शहर: ${formData.city}\nसदस्य: ${formData.groupSize}\nपसंदीदा पैकेज: ${formData.preferredPackage}\nयात्रा तिथि: ${formData.preferredDate || 'लचीली'}\nबुजुर्ग शामिल: ${formData.hasSeniors}। कृपया विस्तृत कोटेशन भेजें।`
       : `Hi Rudraksh Safar, I am inquiring about Haridwar Kumbh 2027 Packages.\nName: ${formData.fullName}\nPhone: ${formData.phone}\nDeparture City: ${formData.city}\nGroup Size: ${formData.groupSize}\nPreferred Package: ${formData.preferredPackage}\nTravel Date: ${formData.preferredDate || 'Flexible'}\nSeniors Included: ${formData.hasSeniors}.\nPlease share custom itinerary and price breakdown.`;
 
-    const whatsappUrl = `https://wa.me/${KUMBH_SITE.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    const whatsappUrl = waGenericHref(KUMBH_SITE.whatsappNumber);
     window.open(whatsappUrl, '_blank');
   };
 

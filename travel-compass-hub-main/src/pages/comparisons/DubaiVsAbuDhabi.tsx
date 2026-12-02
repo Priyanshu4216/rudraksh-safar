@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
+import { waGenericHref } from '@/config/contact';
 
 const DubaiVsAbuDhabi = () => {
     return (
@@ -166,7 +167,7 @@ const DubaiVsAbuDhabi = () => {
                         </p>
                         <div className="flex justify-center gap-4">
                             <Button size="lg" className="bg-white text-blue-900 hover:bg-blue-50" asChild>
-                                <a href="https://wa.me/917566788884?text=Hi, I am confused between Dubai and Abu Dhabi." target="_blank" rel="noopener noreferrer">
+                                <a href={waGenericHref('917566788884')} target="_blank" rel="noopener noreferrer">
                                     Chat with Expert
                                 </a>
                             </Button>

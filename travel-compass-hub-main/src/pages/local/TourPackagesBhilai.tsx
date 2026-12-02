@@ -10,7 +10,7 @@ import RelatedServices from '@/components/RelatedServices';
 
 import FAQsSection from '@/components/FAQsSection';
 import { getPrice, formatPrice } from '@/utils/getPrice';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const TourPackagesBhilai = () => {
   const structuredData = {
@@ -186,7 +186,7 @@ const TourPackagesBhilai = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" asChild className="text-lg px-8">
-                  <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to book a tour package`} target="_blank" rel="noopener noreferrer">
+                  <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                     <Phone className="w-5 h-5 mr-2" />
                     Get Custom Quote
                   </a>
@@ -315,7 +315,7 @@ const TourPackagesBhilai = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" variant="secondary" asChild>
-                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to plan a tour package from Bhilai`} target="_blank" rel="noopener noreferrer">
+                <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                   WhatsApp: {CONTACT.phoneDisplay}
                 </a>
               </Button>

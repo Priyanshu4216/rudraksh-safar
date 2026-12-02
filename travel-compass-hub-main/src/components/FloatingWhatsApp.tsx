@@ -1,7 +1,7 @@
 import React, { forwardRef } from 'react';
 import { MessageCircle, Phone } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 interface FloatingWhatsAppProps {
   packageName?: string;
@@ -82,7 +82,7 @@ const FloatingWhatsApp = forwardRef<HTMLButtonElement, FloatingWhatsAppProps>(({
         value: 1
       });
     }
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref('91'), '_blank');
   };
 
   const handleCallClick = () => {

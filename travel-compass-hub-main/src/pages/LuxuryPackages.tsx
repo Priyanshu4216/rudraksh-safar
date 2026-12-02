@@ -13,7 +13,7 @@ import { getBestTimeToVisit } from '@/lib/travelMeta';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const luxuryPackages = [
@@ -72,7 +72,7 @@ const luxuryPackages = [
 const PackageCard = ({ pkg, index }: { pkg: typeof luxuryPackages[0]; index: number }) => {
   const handleWhatsApp = () => {
     const message = `Good day. I'm interested in the ${pkg.title} luxury experience (${pkg.duration}) at ${pkg.price}. Kindly share the complete details.`;
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   const getPackageUrl = (pkgId: string) => {
@@ -278,7 +278,7 @@ const LuxuryPackages = () => {
                 <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-4 tracking-tight">Bespoke Luxury Experiences</h2>
                 <p className="text-muted-foreground mb-8 leading-relaxed">Our luxury travel specialists will craft a personalized itinerary tailored to your preferences</p>
                 <Button
-                  onClick={() => { window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent("Good day. I'm interested in a bespoke luxury travel experience. Kindly connect me with your luxury travel specialist.")}`, '_blank'); }}
+                  onClick={() => { window.open(waGenericHref(), '_blank'); }}
                   className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 text-white px-10 py-4 rounded-full shadow-lg hover:shadow-amber-600/20 transition-all tracking-wide text-base"
                 >
                   <Crown className="w-4 h-4 mr-2" />

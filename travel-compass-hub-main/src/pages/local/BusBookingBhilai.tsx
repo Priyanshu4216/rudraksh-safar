@@ -18,7 +18,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import RelatedServices from '@/components/RelatedServices';
 import { Badge } from '@/components/ui/badge';
 import { Link } from 'react-router-dom';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 
 
@@ -97,7 +97,7 @@ const BusBookingBhilai = () => {
                             </div>
                             <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                 <Button size="lg" className="bg-purple-600 hover:bg-purple-700" asChild>
-                                    <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=I need bus ticket`} target="_blank" rel="noopener noreferrer">
+                                    <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                                         <Phone className="w-5 h-5 mr-2" />
                                         Book Seat Now
                                     </a>
@@ -325,7 +325,7 @@ const BusBookingBhilai = () => {
                         <h2 className="text-3xl font-bold mb-6">How to book a bus seat?</h2>
                         <p className="text-lg opacity-90 mb-8">Secure your preferred seat before the bus fills up.</p>
                         <Button size="lg" variant="secondary" className="text-lg px-8 text-purple-700" asChild>
-                            <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Bus ticket enquiry`}>
+                            <a href={waGenericHref()}>
                                 <Phone className="w-5 h-5 mr-2" /> Book Bus Ticket
                             </a>
                         </Button>

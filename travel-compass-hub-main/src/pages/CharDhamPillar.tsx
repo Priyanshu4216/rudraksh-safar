@@ -9,7 +9,7 @@ import { Badge } from '@/components/ui/badge';
 import { MapPin, Calendar, Activity, AlertTriangle, ShieldCheck, Mountain, Navigation, ArrowRight, MessageCircle, Phone } from 'lucide-react';
 import FAQSection from '@/components/seo/FAQSection';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const CharDhamPillar = () => {
     // Generate FAQ Schema internally if needed, or rely on FAQSection
@@ -465,7 +465,7 @@ const CharDhamPillar = () => {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-6 justify-center">
                             <Button size="lg" className="bg-white text-orange-600 hover:bg-slate-100 font-bold h-16 px-10 rounded-full shadow-2xl text-lg transition-transform hover:scale-105" asChild>
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to inquire about Char Dham Yatra 2026.`}>
+                                <a href={waGenericHref()}>
                                     <MessageCircle className="w-6 h-6 mr-3" /> WhatsApp the Helpdesk
                                 </a>
                             </Button>

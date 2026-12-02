@@ -27,7 +27,7 @@ import {
   Waves,
   Sun
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const GoaMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/domestic-tours/goa';
@@ -320,9 +320,7 @@ const GoaMaster = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
-                'Hello Rudraksh Safar, I am planning a Goa trip. Please send package options and details.'
-              )}`}
+              href={waGenericHref('91')}
               target="_blank"
               rel="noopener noreferrer"
             >

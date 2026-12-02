@@ -9,7 +9,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const WhyChooseUs = () => {
     const reasons = [
@@ -210,7 +210,7 @@ const WhyChooseUs = () => {
                         </p>
                         <div className="flex gap-4 justify-center">
                             <Button size="lg" variant="secondary" asChild className="text-lg px-8 text-emerald-800">
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=I want to experience Rudraksh Safar service`}>
+                                <a href={waGenericHref()}>
                                     Start Planning
                                 </a>
                             </Button>

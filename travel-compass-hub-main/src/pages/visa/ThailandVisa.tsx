@@ -8,7 +8,7 @@ import PageLoader from '@/components/PageLoader';
 import AnimatedSection from '@/components/AnimatedSection';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { FileCheck, Clock, AlertCircle, FileText, Calendar, MessageCircle, ExternalLink, CheckCircle, XCircle, Info, Plane } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
@@ -69,7 +69,7 @@ const ThailandVisa = () => {
 
   const handleWhatsApp = () => {
     const message = "Hello Rudraksh Safar, I am planning a trip to Thailand and need assistance with travel arrangements/visa guidance. Please help me plan my trip.";
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   if (isLoading) {

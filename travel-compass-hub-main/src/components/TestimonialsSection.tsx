@@ -6,7 +6,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Helmet } from 'react-helmet-async';
 import { motion, AnimatePresence } from 'framer-motion';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const testimonials = [
   {
@@ -115,7 +115,7 @@ const TestimonialsSection = () => {
 
   const handleSubmitFeedback = () => {
     const message = `New Feedback from ${feedbackData.name} (${feedbackData.location}): ${feedbackData.message}`;
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
     setFeedbackData({ name: '', location: '', message: '' });
     setShowFeedbackForm(false);
   };

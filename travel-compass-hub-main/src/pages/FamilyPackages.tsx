@@ -13,7 +13,7 @@ import { getBestTimeToVisit } from '@/lib/travelMeta';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const familyPackages = [
@@ -82,7 +82,7 @@ const familyPackages = [
 const PackageCard = ({ pkg, index }: { pkg: typeof familyPackages[0]; index: number }) => {
   const handleWhatsApp = () => {
     const message = `Hi! I'm interested in the ${pkg.title} package (${pkg.duration}) starting from ${pkg.price}. Please share more details.`;
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   return (
@@ -445,7 +445,7 @@ const FamilyPackages = () => {
                 <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-4">Plan Your Family Vacation</h2>
                 <p className="text-muted-foreground mb-6">Let us create a customized family-friendly itinerary for you</p>
                 <Button
-                  onClick={() => { window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent("Hi! I want to plan a safe family trip. Please guide me.")}`, '_blank'); }}
+                  onClick={() => { window.open(waGenericHref(), '_blank'); }}
                   className="bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white px-8 py-4 rounded-full shadow-lg hover:shadow-blue-500/25 transition-all text-lg font-bold"
                 >
                   <Users className="w-5 h-5 mr-2" />

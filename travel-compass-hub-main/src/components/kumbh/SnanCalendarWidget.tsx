@@ -16,7 +16,7 @@ import {
     CalendarCheck,
     Check
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 interface SnanCalendarWidgetProps {
     lang?: 'en' | 'hi';
@@ -106,7 +106,7 @@ export const SnanCalendarWidget: React.FC<SnanCalendarWidgetProps> = ({ lang = '
             `🙏 *Festival:* ${snan.occasionEn}\n` +
             `🏷️ *Type:* ${snan.type === 'amrit' ? 'Shahi Amrit Snan' : 'Major Snan'}\n\n` +
             `Please share packages, tent stays, and transport options from Chhattisgarh for this date.`;
-        window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
+        window.open(waGenericHref(phone), '_blank');
     };
 
     return (
@@ -323,7 +323,7 @@ export const SnanCalendarWidget: React.FC<SnanCalendarWidgetProps> = ({ lang = '
                         </span>
                     </div>
                     <a
-                        href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to book Kumbh Mela 2027 tent stay and pilgrimage package.`}
+                        href={waGenericHref()}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="font-bold text-orange-600 hover:text-orange-700 dark:text-orange-400 shrink-0 flex items-center gap-1"

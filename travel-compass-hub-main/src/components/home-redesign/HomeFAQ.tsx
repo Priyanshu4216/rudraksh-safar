@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown, HelpCircle, PhoneCall, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const FAQS = [
   {
@@ -95,7 +95,7 @@ const HomeFAQ: React.FC = () => {
               <span>Call Us</span>
             </a>
             <a
-              href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%2C%20I%20have%20a%20question%20before%20booking.`}
+              href={waGenericHref()}
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 rounded-full bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-700 transition-all flex items-center gap-1.5"

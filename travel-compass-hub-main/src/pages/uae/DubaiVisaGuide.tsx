@@ -7,6 +7,7 @@ import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
+import { waGenericHref } from '@/config/contact';
 
 const DubaiVisaGuide = () => {
     return (
@@ -141,7 +142,7 @@ const DubaiVisaGuide = () => {
                         </p>
                         <div className="flex justify-center gap-4">
                             <Button size="lg" className="bg-green-600 hover:bg-green-700 w-full md:w-auto" asChild>
-                                <a href="https://wa.me/917566788884?text=Hi, I need help with Dubai Visa application." target="_blank" rel="noopener noreferrer">
+                                <a href={waGenericHref('917566788884')} target="_blank" rel="noopener noreferrer">
                                     Apply via WhatsApp
                                 </a>
                             </Button>

@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Helmet } from 'react-helmet-async';
 import { ReactNode } from 'react';
 import { getPrice, formatPrice } from '@/utils/getPrice';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 interface FAQ {
   question: string;
@@ -158,7 +158,7 @@ const FAQsSection = ({
               <p className="text-foreground font-medium text-lg">
                 Still have specific questions?{' '}
                 <a
-                  href={`https://wa.me/${CONTACT.whatsappDigits}`}
+                  href={waGenericHref()}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-secondary font-bold hover:underline"

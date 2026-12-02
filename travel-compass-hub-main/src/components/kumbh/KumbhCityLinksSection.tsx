@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ALL_KUMBH_CITIES } from '@/data/kumbh/cities';
 import { ALL_INDIA_STATES, getCitiesForState } from '@/data/kumbh/allIndiaCities';
 import { NASHIK_PHASE1_CITIES, isNashikCityIndexable } from '@/data/nashik';
-import { waHref } from '@/config/contact';
+import { waHref , waGenericHref} from '@/config/contact';
 import type { KumbhHub } from '@/data/nashik/types';
 import { Search, MapPin, ArrowRight } from 'lucide-react';
 
@@ -100,7 +100,7 @@ export const KumbhCityLinksSection: React.FC<KumbhCityLinksSectionProps> = ({
               return (
                 <a
                   key={city.slug}
-                  href={waHref(enquiryText)}
+                  href={waGenericHref()}
                   target="_blank"
                   rel="noopener noreferrer nofollow"
                   className="px-4 py-2 rounded-full border border-border/90 bg-card text-foreground/90 hover:border-teal-600 hover:bg-teal-600/5 hover:text-teal-700 dark:hover:text-teal-400 text-xs sm:text-sm font-medium transition-all"

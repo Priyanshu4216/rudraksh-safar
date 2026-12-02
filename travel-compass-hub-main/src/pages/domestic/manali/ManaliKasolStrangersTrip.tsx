@@ -45,7 +45,7 @@ import {
   HelpCircle,
   Share2
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const ManaliKasolStrangersTrip = () => {
   const [selectedBatch, setSelectedBatch] = useState('Weekend Batch 1');
@@ -64,7 +64,7 @@ const ManaliKasolStrangersTrip = () => {
   const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
   const whatsappUrl = (customMsg?: string) => {
     const text = customMsg || `Hello Rudraksh Safar, I am interested in the Manali × Kasol Strangers Trip (₹5,999). I am traveling from ${activeCityTab.toUpperCase()}. Please share upcoming batch dates and seat availability.`;
-    return `https://wa.me/91${contactPhone}?text=${encodeURIComponent(text)}`;
+    return waGenericHref('91');
   };
 
   const handleFormSubmit = (e: React.FormEvent) => {
@@ -77,7 +77,7 @@ const ManaliKasolStrangersTrip = () => {
       `• *No. of Travellers:* ${formData.travelers}\n` +
       (formData.notes ? `• *Note:* ${formData.notes}\n` : '') +
       `Please confirm seat availability.`;
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref('91'), '_blank');
     setBookingModalOpen(false);
   };
 

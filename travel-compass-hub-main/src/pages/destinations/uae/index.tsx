@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MapPin, Calendar, Wallet, Globe, ArrowRight, ShieldCheck, Utensils, Info, CheckCircle2, Plane, Bus, Wifi, Sun, Star } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { waGenericHref } from '@/config/contact';
 
 const UAEHub = () => {
     const [activeCity, setActiveCity] = useState('dubai');
@@ -184,7 +185,7 @@ const UAEHub = () => {
                                     View Packages
                                 </Button>
                             </Link>
-                            <a href="https://wa.me/917884088924" target="_blank" rel="noopener noreferrer">
+                            <a href={waGenericHref('917884088924')} target="_blank" rel="noopener noreferrer">
                                 <Button size="lg" className="w-full sm:w-auto font-bold rounded-full bg-[#25D366] hover:bg-[#1ebe57] text-white shadow-lg shadow-[#25D366]/30">
                                     WhatsApp Plan Trip
                                 </Button>

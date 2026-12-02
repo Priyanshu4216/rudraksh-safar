@@ -5,7 +5,7 @@ import { BilaspurSchema } from '../../components/seo/BilaspurSchema';
 import DepartureLogisticsEngine from '../../components/DepartureLogisticsEngine';
 import { MapPin, Phone, MessageCircle, Star, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const topDestinations = [
   { name: 'Goa', slug: 'goa-package', img: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&auto=format&fit=crop' },
@@ -72,7 +72,7 @@ export const BilaspurHub = () => {
                 <a href={`tel:${CONTACT.phoneE164}`} className="bg-white text-blue-900 font-bold py-4 px-8 rounded-xl shadow-lg hover:bg-blue-50 transition-colors flex items-center gap-2">
                   <Phone className="w-5 h-5" /> Call: {CONTACT.phoneLocalDigits}
                 </a>
-                <a href={`https://wa.me/${CONTACT.whatsappDigits}`} target="_blank" rel="noopener noreferrer" className="bg-[#25D366] text-white font-bold py-4 px-8 rounded-xl shadow-lg hover:bg-[#128C7E] transition-colors flex items-center gap-2">
+                <a href={waGenericHref()} target="_blank" rel="noopener noreferrer" className="bg-[#25D366] text-white font-bold py-4 px-8 rounded-xl shadow-lg hover:bg-[#128C7E] transition-colors flex items-center gap-2">
                   <MessageCircle className="w-5 h-5" /> WhatsApp Us
                 </a>
               </div>

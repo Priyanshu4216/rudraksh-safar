@@ -23,7 +23,7 @@ import {
   FileCheck,
   FileText
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const TravelInsurance = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/travel-services/travel-insurance';
@@ -269,9 +269,7 @@ const TravelInsurance = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
-                'Hello Rudraksh Safar, I need travel insurance for my upcoming trip. Please share quotes and plan details.'
-              )}`}
+              href={waGenericHref('91')}
               target="_blank"
               rel="noopener noreferrer"
             >

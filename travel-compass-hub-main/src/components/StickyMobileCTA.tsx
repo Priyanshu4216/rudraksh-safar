@@ -3,7 +3,7 @@ import React from 'react';
 import { useLocation } from 'react-router-dom';
 import { Phone, MessageSquare } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 interface StickyMobileCTAProps {
     price?: string;
@@ -48,7 +48,7 @@ const StickyMobileCTA: React.FC<StickyMobileCTAProps> = ({ price, onEnquire }) =
                                     'event_label': 'Mobile Sticky CTA'
                                 });
                             }
-                            window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I am interested in this package`, '_blank');
+                            window.open(waGenericHref(), '_blank');
                         }}
                     >
                         <MessageSquare className="h-4 w-4 mr-2" />

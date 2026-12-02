@@ -10,7 +10,7 @@ import { Badge } from '@/components/ui/badge';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import RelatedServices from '@/components/RelatedServices';
 import { getPrice, formatPrice } from '@/utils/getPrice';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const IndiaPackagesBhilai = () => {
   const localBusinessSchema = {
@@ -192,7 +192,7 @@ const IndiaPackagesBhilai = () => {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" asChild className="text-lg px-8">
-                  <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to book an India tour package from Bhilai`} target="_blank" rel="noopener noreferrer">
+                  <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                     <MessageCircle className="w-5 h-5 mr-2" />
                     Get Quote on WhatsApp
                   </a>
@@ -419,7 +419,7 @@ const IndiaPackagesBhilai = () => {
               Get the best deals on national tour packages. Family, honeymoon & group packages available.
             </p>
             <Button size="lg" variant="secondary" asChild>
-              <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to plan an India trip from Bhilai`} target="_blank" rel="noopener noreferrer">
+              <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="w-5 h-5 mr-2" />
                 WhatsApp: {CONTACT.phoneDisplay}
               </a>

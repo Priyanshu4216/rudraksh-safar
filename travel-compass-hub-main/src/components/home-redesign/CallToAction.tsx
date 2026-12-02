@@ -2,6 +2,7 @@
 import { Button } from '@/components/ui/button';
 import { Phone, MessageCircle } from 'lucide-react';
 import { HERO_CONTENT } from '@/data/homeRedesignData';
+import { waGenericHref } from '@/config/contact';
 
 const CallToAction = () => {
     const handleCall = () => {
@@ -9,7 +10,7 @@ const CallToAction = () => {
     };
 
     const handleWhatsApp = () => {
-        window.open(`https://wa.me/${HERO_CONTENT.phoneNumber}?text=Hi, can you help me plan a trip?`, '_blank');
+        window.open(waGenericHref(), '_blank');
     };
 
     return (

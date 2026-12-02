@@ -21,7 +21,7 @@ import TableOfContents from '@/components/content/TableOfContents';
 import DecisionHelper from '@/components/content/DecisionHelper';
 import RelatedServices from '@/components/RelatedServices';
 import { getPrice, formatPrice } from '@/utils/getPrice';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const TravelAgentBhilai = () => {
   // LocalBusiness Schema - Optimized for Google Local Pack
@@ -314,7 +314,7 @@ const TravelAgentBhilai = () => {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Button size="lg" asChild className="text-lg px-8 h-12 shadow-lg hover:shadow-xl transition-all bg-green-600 hover:bg-green-700">
-                    <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to allow trip from Bhilai`} target="_blank" rel="noopener noreferrer">
+                    <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                       <MessageCircle className="w-5 h-5 mr-2" />
                       Chat on WhatsApp
                     </a>
@@ -694,7 +694,7 @@ const TravelAgentBhilai = () => {
 
                 <div className="mt-8 flex gap-4">
                   <Button asChild className="shadow-lg h-12 px-6">
-                    <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to allow appointment`} target="_blank" rel="noopener noreferrer">
+                    <a href={waGenericHref()} target="_blank" rel="noopener noreferrer">
                       <MessageCircle className="w-4 h-4 mr-2" /> Book Appointment
                     </a>
                   </Button>

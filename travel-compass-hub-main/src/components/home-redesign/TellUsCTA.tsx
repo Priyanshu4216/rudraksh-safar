@@ -1,6 +1,6 @@
 import React from 'react';
 import { MessageCircle, Phone, Sparkles, ShieldCheck } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const TellUsCTA: React.FC = () => {
   return (
@@ -30,7 +30,7 @@ const TellUsCTA: React.FC = () => {
 
             <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
               <a
-                href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%2C%20I%20want%20a%20free%20trip%20quote.`}
+                href={waGenericHref()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-[#8c1d2f] font-bold text-sm sm:text-base shadow-xl hover:bg-amber-50 hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2"

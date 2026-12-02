@@ -1,9 +1,17 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import Autoplay from 'embla-carousel-autoplay';
 import { KUMBH_PACKAGES } from '@/data/kumbh/packages';
 import { NASHIK_PACKAGES } from '@/data/nashik/packages';
-import { waHref } from '@/config/contact';
+import { waGenericHref } from '@/config/contact';
 import type { KumbhHub } from '@/data/nashik/types';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from '@/components/ui/carousel';
 import {
   Calendar,
   MapPin,
@@ -18,26 +26,70 @@ interface KumbhPackageCardsGridProps {
   hub?: KumbhHub;
   lang?: 'en' | 'hi';
   cityName?: string;
+  variant?: 'grid' | 'carousel';
 }
 
 export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
   hub = 'haridwar',
   lang = 'en',
-  cityName
+  cityName,
+  variant = 'grid'
 }) => {
   const isHi = lang === 'hi';
   const isNashik = hub === 'nashik';
   const navigate = useNavigate();
   const [favorites, setFavorites] = useState<Record<string, boolean>>({});
+  const autoplayPlugin = useRef(
+    Autoplay({
+      delay: 3200,
+      stopOnInteraction: false,
+      stopOnMouseEnter: true,
+    })
+  );
 
   const toggleFavorite = (id: string) => {
     setFavorites(prev => ({ ...prev, [id]: !prev[id] }));
   };
 
-  if (isNashik) {
+  const renderLayout = (items: { id: string; node: React.ReactNode }[]) => {
+    if (variant === 'carousel') {
+      return (
+        <div className="relative px-1 sm:px-6">
+          <Carousel
+            plugins={[autoplayPlugin.current]}
+            opts={{ align: 'start', loop: true }}
+            className="w-full"
+          >
+            <CarouselContent className="-ml-4 py-2">
+              {items.map(({ id, node }) => (
+                <CarouselItem key={id} className="pl-4 basis-full md:basis-1/2 lg:basis-1/3 flex">
+                  {node}
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious
+              aria-label={isHi ? 'पिछला पैकेज' : 'Previous packages'}
+              className="hidden sm:flex -left-3 lg:-left-5 bg-background/95 border-border shadow-md hover:bg-background"
+            />
+            <CarouselNext
+              aria-label={isHi ? 'अगला पैकेज' : 'Next packages'}
+              className="hidden sm:flex -right-3 lg:-right-5 bg-background/95 border-border shadow-md hover:bg-background"
+            />
+          </Carousel>
+        </div>
+      );
+    }
+
     return (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {NASHIK_PACKAGES.map((pkg) => {
+        {items.map(({ node }) => node)}
+      </div>
+    );
+  };
+
+  if (isNashik) {
+    return renderLayout(
+      NASHIK_PACKAGES.map((pkg) => {
           const detailUrl = isHi
             ? `/hi/kumbh-mela-2027/nashik/packages/${pkg.slug}`
             : `/kumbh-mela-2027/nashik/packages/${pkg.slug}`;
@@ -47,11 +99,13 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
             ? `Hi Rudraksh Safar, I am from ${cityName} and want details for ${pkg.titleEn} (${pkg.duration}) for Nashik Simhastha Kumbh 2027.`
             : `Hi Rudraksh Safar, I want details for ${pkg.titleEn} (${pkg.duration}) for Nashik Simhastha Kumbh 2027.`;
 
-          return (
+          return {
+            id: pkg.id,
+            node: (
             <article
               key={pkg.id}
               onClick={() => navigate(detailUrl)}
-              className="water-ripple-card cursor-pointer rounded-3xl border border-border/80 bg-card overflow-hidden shadow-sm hover:shadow-xl hover:border-teal-600/50 transition-all duration-300 flex flex-col group hover:-translate-y-1"
+              className="w-full water-ripple-card cursor-pointer rounded-3xl border border-border/80 bg-card overflow-hidden shadow-sm hover:shadow-xl hover:border-teal-600/50 transition-all duration-300 flex flex-col group hover:-translate-y-1"
             >
               <div className="relative h-56 sm:h-60 w-full overflow-hidden bg-muted">
                 <img
@@ -173,7 +227,7 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
                       </a>
                     )}
                     <a
-                      href={waHref(whatsappText)}
+                      href={waGenericHref()}
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={(e) => e.stopPropagation()}
@@ -186,15 +240,14 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
                 </div>
               </div>
             </article>
-          );
-        })}
-      </div>
+            ),
+          };
+        })
     );
   }
 
-  return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-      {KUMBH_PACKAGES.map((pkg) => {
+  return renderLayout(
+    KUMBH_PACKAGES.map((pkg) => {
         const detailUrl = isHi
           ? `/hi/kumbh-mela-2027/packages/${pkg.slug}`
           : `/kumbh-mela-2027/packages/${pkg.slug}`;
@@ -204,11 +257,13 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
           ? `Hi Rudraksh Safar, I am from ${cityName} and want to talk to an executive regarding ${pkg.titleEn} (${pkg.duration}). Please connect with me.`
           : `Hi Rudraksh Safar, I want to talk to an executive regarding ${pkg.titleEn} (${pkg.duration}). Please connect with me.`;
 
-        return (
+        return {
+          id: pkg.id,
+          node: (
           <article
             key={pkg.id}
             onClick={() => navigate(detailUrl)}
-            className="cursor-pointer rounded-3xl border border-border/80 bg-card overflow-hidden shadow-sm hover:shadow-xl hover:border-primary/50 transition-all duration-300 flex flex-col group hover:-translate-y-1"
+            className="w-full cursor-pointer rounded-3xl border border-border/80 bg-card overflow-hidden shadow-sm hover:shadow-xl hover:border-primary/50 transition-all duration-300 flex flex-col group hover:-translate-y-1"
           >
             {/* Top Image Banner */}
             <div className="relative h-56 sm:h-60 w-full overflow-hidden bg-muted">
@@ -329,7 +384,7 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
                   </a>
 
                   <a
-                    href={waHref(whatsappText)}
+                    href={waGenericHref()}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
@@ -347,8 +402,8 @@ export const KumbhPackageCardsGrid: React.FC<KumbhPackageCardsGridProps> = ({
               </div>
             </div>
           </article>
-        );
-      })}
-    </div>
+          ),
+        };
+      })
   );
 };

@@ -12,7 +12,7 @@ import FAQSection from '@/components/seo/FAQSection';
 import { useState, useEffect } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { getBestTimeToVisit } from '@/lib/travelMeta';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const faqs = [
   {
@@ -152,7 +152,7 @@ const getThrillColor = (thrill: string) => {
 const PackageCard = ({ pkg, index }: { pkg: AdventurePackage; index: number }) => {
   const handleWhatsApp = () => {
     const message = `Hello, I am interested in the ${pkg.title} package (${pkg.duration}) priced at ${pkg.price}. Please share the detailed itinerary and safety protocols.`;
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   const linkTo = pkg.link || `/package/${pkg.id}`;
@@ -548,7 +548,7 @@ const AdventurePackages = () => {
                 <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-4">Ready for the Challenge?</h2>
                 <p className="text-muted-foreground mb-6">Speak with our adventure experts to plan a safe and thrilling expedition.</p>
                 <Button
-                  onClick={() => { window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent("Hello! I want to plan an adventure trip. Please assist with options.")}`, '_blank'); }}
+                  onClick={() => { window.open(waGenericHref(), '_blank'); }}
                   className="bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white px-8 py-4 rounded-full shadow-lg hover:shadow-orange-500/25 transition-all font-bold text-lg"
                 >
                   <Zap className="w-5 h-5 mr-2" />

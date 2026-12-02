@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Star, CheckCircle2, Navigation, Info, PlaneTakeoff, PhoneSafari } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
+import { waGenericHref } from '@/config/contact';
 
 const KrabiCity = () => {
     useEffect(() => { window.scrollTo(0, 0); }, []);
@@ -121,7 +122,7 @@ const KrabiCity = () => {
                                     View Krabi Packages
                                 </Button>
                             </Link>
-                            <a href="https://wa.me/917884088924" target="_blank" rel="noopener noreferrer">
+                            <a href={waGenericHref('917884088924')} target="_blank" rel="noopener noreferrer">
                                 <Button size="lg" variant="outline" className="w-full sm:w-auto font-bold rounded-full bg-white/10 border-white text-white hover:bg-white hover:text-black text-base h-12 px-8 backdrop-blur-sm">
                                     WhatsApp Enquiry
                                 </Button>
@@ -241,7 +242,7 @@ const KrabiCity = () => {
                                     View Available Packages
                                 </Button>
                             </Link>
-                            <a href="https://wa.me/917884088924" target="_blank" rel="noopener noreferrer">
+                            <a href={waGenericHref('917884088924')} target="_blank" rel="noopener noreferrer">
                                 <Button size="lg" variant="outline" className="w-full sm:w-auto font-bold rounded-full text-base px-8 h-12 bg-background">
                                     WhatsApp Support
                                 </Button>

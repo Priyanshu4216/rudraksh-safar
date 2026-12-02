@@ -6,7 +6,7 @@ import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import PageLoader from '@/components/PageLoader';
 import AnimatedSection from '@/components/AnimatedSection';
 import { FileCheck, Clock, Banknote, AlertCircle, FileText, Plane, Calendar, MessageCircle, ExternalLink } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
@@ -20,7 +20,7 @@ const NepalVisa = () => {
 
   const handleWhatsApp = () => {
     const message = "Hello Rudraksh Safar, I am planning a trip to Nepal. Please assist me with packages and travel details.";
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   if (isLoading) {

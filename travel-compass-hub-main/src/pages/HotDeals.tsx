@@ -46,7 +46,7 @@ import pattayaHero from "@/assets/hot-deals-pattaya-hero.jpg";
 import coralIslandImg from "@/assets/hot-deals-coral-island.jpg";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import LastUpdated from "@/components/LastUpdated";
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
@@ -83,7 +83,7 @@ const HotDeals = () => {
   );
 
   const handleWhatsApp = (message: string) => {
-    const url = `https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`;
+    const url = waGenericHref();
     window.open(url, "_blank", "noopener,noreferrer");
   };
 

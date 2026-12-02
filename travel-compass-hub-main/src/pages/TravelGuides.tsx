@@ -6,7 +6,7 @@ import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import AnimatedSection from '@/components/AnimatedSection';
 import { getPrice, formatPrice } from '@/utils/getPrice';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
@@ -160,7 +160,7 @@ const generateGuideSchema = () => ({
 const TravelGuides = () => {
   const handleWhatsApp = (topic: string) => {
     const message = `Hi! I read your guide on "${topic}" and would like to know more about booking a trip.`;
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   return (

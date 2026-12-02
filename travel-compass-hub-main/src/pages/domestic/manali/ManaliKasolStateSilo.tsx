@@ -25,7 +25,7 @@ import {
   Bed,
   Users
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const ManaliKasolStateSilo: React.FC = () => {
   const { stateSlug } = useParams<{ stateSlug: string }>();
@@ -96,7 +96,7 @@ const ManaliKasolStateSilo: React.FC = () => {
   const handleWhatsAppEnquiry = (e: React.FormEvent) => {
     e.preventDefault();
     const msg = `Hello Rudraksh Safar, I am from ${state.nameEn} and want to book the Manali × Kasol Strangers Trip (₹5,999) for ${groupSize} person(s). Please share train/flight guidance and upcoming Friday batch slots.`;
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(msg)}`, '_blank');
+    window.open(waGenericHref('91'), '_blank');
   };
 
   return (

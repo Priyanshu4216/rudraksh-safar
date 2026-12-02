@@ -24,7 +24,7 @@ import {
   Tent,
   Mountain
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const HaridwarRishikeshMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/domestic-tours/haridwar-rishikesh';
@@ -180,7 +180,7 @@ const HaridwarRishikeshMaster = () => {
                 </CardContent>
                 <div className="p-6 pt-0">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Haridwar Spiritual Darshan (2N/3D) package. Please share dates and pricing.')}`}
+                    href={waGenericHref('91')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -212,7 +212,7 @@ const HaridwarRishikeshMaster = () => {
                 </CardContent>
                 <div className="p-6 pt-0">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Haridwar & Rishikesh Combo (3N/4D) package. Please share details.')}`}
+                    href={waGenericHref('91')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -241,7 +241,7 @@ const HaridwarRishikeshMaster = () => {
                 </CardContent>
                 <div className="p-6 pt-0">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Rishikesh Adventure & Camping (4N/5D) package. Please share itinerary.')}`}
+                    href={waGenericHref('91')}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

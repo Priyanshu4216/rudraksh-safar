@@ -17,7 +17,7 @@ import TLDRSection from '@/components/TLDRSection';
 import LastUpdated from '@/components/LastUpdated';
 import TravelReality from '@/components/TravelReality';
 import RelatedServices from '@/components/RelatedServices';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const VisaAgentBhilai = () => {
   const structuredData = {
@@ -93,7 +93,7 @@ const VisaAgentBhilai = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" className="bg-yellow-500 hover:bg-yellow-600 text-black font-bold h-14 px-8 text-lg" asChild>
-                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=I need visa assistance`}>
+                <a href={waGenericHref()}>
                   <Phone className="w-5 h-5 mr-2" /> Start Visa Process
                 </a>
               </Button>
@@ -229,7 +229,7 @@ const VisaAgentBhilai = () => {
             <div className="mt-8 text-center">
               <p className="text-sm font-medium text-slate-600 dark:text-slate-400 mb-4">Don't see your country? We cover 50+ destinations.</p>
               <Button variant="outline" className="border-indigo-600 text-indigo-600 hover:bg-indigo-50 dark:hover:bg-indigo-950" asChild>
-                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Visa enquiry for other country`}>Check Other Rates</a>
+                <a href={waGenericHref()}>Check Other Rates</a>
               </Button>
             </div>
           </div>
@@ -386,7 +386,7 @@ const VisaAgentBhilai = () => {
                     </div>
                   </div>
                   <Button className="w-full mt-6" asChild>
-                    <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=I need passport help`}>Book Appointment</a>
+                    <a href={waGenericHref()}>Book Appointment</a>
                   </Button>
                 </CardContent>
               </Card>

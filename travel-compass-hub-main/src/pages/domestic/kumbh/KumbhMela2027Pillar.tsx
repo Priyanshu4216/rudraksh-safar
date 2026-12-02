@@ -15,6 +15,7 @@ import { KUMBH_PACKAGES } from '@/data/kumbh/packages';
 import { KUMBH_DISCLAIMERS } from '@/data/kumbh/disclaimers';
 import { KUMBH_SITE } from '@/data/kumbh/site';
 import { MapPin, Calendar, ShieldCheck, ArrowRight, Compass, Users, Tent, ChevronDown, Download, MessageCircle } from 'lucide-react';
+import { waGenericHref } from '@/config/contact';
 
 interface KumbhPillarPageProps {
   lang?: 'en' | 'hi';
@@ -582,9 +583,7 @@ const KumbhMela2027Pillar: React.FC<KumbhPillarPageProps> = ({ lang = 'en' }) =>
                       </a>
 
                       <a
-                        href={`https://wa.me/${KUMBH_SITE.whatsappNumber}?text=${encodeURIComponent(
-                          `Hi Rudraksh Safar, I want to talk to an executive regarding ${pkg.titleEn} (${pkg.duration}).`
-                        )}`}
+                        href={waGenericHref(KUMBH_SITE.whatsappNumber)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="py-2 px-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-400 font-semibold text-[11px] transition-colors flex items-center justify-center gap-1.5 border border-emerald-500/20"

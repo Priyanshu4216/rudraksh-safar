@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Helmet } from 'react-helmet-async';
 import BrevoNewsletter from './newsletter/BrevoNewsletter';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
@@ -1006,7 +1006,7 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
             </div>
             <div className="flex items-center gap-3 whitespace-nowrap">
               <a
-                href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent('Hello Rudraksh Safar, I visited your website and would like to inquire about a package.')}`}
+                href={waGenericHref()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-4 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs transition shadow-lg shadow-emerald-950/40"

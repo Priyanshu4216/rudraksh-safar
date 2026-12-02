@@ -27,7 +27,7 @@ import {
   Sparkles,
   Accessibility
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const SeniorCitizenTourPackages = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/senior-citizen-tour-packages';
@@ -281,9 +281,7 @@ const SeniorCitizenTourPackages = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
-                'Hello Rudraksh Safar, I want to book a senior-friendly tour package for my parents. Please guide me with options.'
-              )}`}
+              href={waGenericHref('91')}
               target="_blank"
               rel="noopener noreferrer"
             >

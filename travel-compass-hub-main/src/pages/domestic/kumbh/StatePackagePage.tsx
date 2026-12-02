@@ -10,6 +10,7 @@ import { ALL_KUMBH_CITIES } from '@/data/kumbh/cities';
 import { getStateBySlug, getCitiesForState } from '@/data/kumbh/allIndiaCities';
 import { KUMBH_SITE } from '@/data/kumbh/site';
 import { MapPin, Train, Plane, Calendar, MessageCircle, ArrowRight } from 'lucide-react';
+import { waGenericHref } from '@/config/contact';
 
 interface StatePackagePageProps {
   lang?: 'en' | 'hi';
@@ -70,7 +71,7 @@ const StatePackagePage: React.FC<StatePackagePageProps> = ({ lang = 'en' }) => {
     const msg = isHi
       ? `नमस्ते रुद्राक्ष सफ़र, मैं ${state.nameHi} से हूँ। हमें ${state.nameHi} से हरिद्वार कुंभ 2027 के लिए (${groupSize} सदस्य) पैकेज की जानकारी चाहिए।`
       : `Hi Rudraksh Safar, I am enquiring from ${state.nameEn} for Haridwar Kumbh Mela 2027 packages for ${groupSize} people. Please share best rates.`;
-    window.open(`https://wa.me/${KUMBH_SITE.whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
+    window.open(waGenericHref(KUMBH_SITE.whatsappNumber), '_blank');
   };
 
   return (

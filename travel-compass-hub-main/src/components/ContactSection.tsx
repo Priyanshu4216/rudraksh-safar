@@ -10,7 +10,7 @@ import { toast } from '@/hooks/use-toast';
 import { useBotProtection } from '@/hooks/useBotProtection';
 import { contactFormSchema, sanitizeUrlParam } from '@/lib/validation';
 import { motion } from 'framer-motion';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
@@ -138,7 +138,7 @@ const ContactSection = ({ showGallery = true }: ContactSectionProps) => {
   };
 
   const handleWhatsAppDirect = () => {
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${sanitizeUrlParam('Hello! I am interested in planning a trip. Please help me with the details.')}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   return (

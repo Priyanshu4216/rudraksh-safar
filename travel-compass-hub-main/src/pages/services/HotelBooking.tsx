@@ -17,7 +17,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import RelatedServices from '@/components/RelatedServices';
 import SEOHead from '@/components/SEOHead';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const HotelBooking = () => {
     const [loading, setLoading] = useState(() => !sessionStorage.getItem('rudraksh_hotel_loader_shown'));
@@ -381,7 +381,7 @@ const HotelBooking = () => {
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                     <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white text-lg px-8 py-6 rounded-full" asChild>
-                                        <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I want to book a hotel`}>
+                                        <a href={waGenericHref()}>
                                             <MessageCircle className="w-5 h-5 mr-2" /> Chat on WhatsApp
                                         </a>
                                     </Button>

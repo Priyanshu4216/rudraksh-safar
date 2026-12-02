@@ -14,6 +14,7 @@ import KumbhPackageDetailPage from './KumbhPackageDetailPage';
 import { KUMBH_DISCLAIMERS } from '@/data/kumbh/disclaimers';
 import { KUMBH_SITE } from '@/data/kumbh/site';
 import { MapPin, Train, Calendar, ShieldCheck, MessageCircle, Phone, ArrowRight, Check, X, Clock, Users } from 'lucide-react';
+import { waGenericHref } from '@/config/contact';
 
 interface CityPackagePageProps {
   slugProp?: string;
@@ -58,7 +59,7 @@ const CityPackagePage: React.FC<CityPackagePageProps> = ({ slugProp, lang = 'en'
       ? `नमस्ते रुद्राक्ष सफ़र, मैं ${city.nameHi} से हूँ। मुझे ${city.nameHi} से हरिद्वार कुंभ मेला 2027 के लिए पैकेज विवरण चाहिए। सदस्यों की संख्या: ${formData.groupSize}, पसंदीदा स्नान तिथि: ${formData.preferredSnan}, बुजुर्ग शामिल: ${formData.hasSeniors}।`
       : `Hi Rudraksh Safar, I'm in ${city.nameEn}. I want details for Kumbh Mela 2027 from ${city.nameEn}. Group size: ${formData.groupSize}, Preferred snan date: ${formData.preferredSnan}, Senior citizens: ${formData.hasSeniors}. Please share package and itinerary options.`;
 
-    const url = `https://wa.me/${KUMBH_SITE.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    const url = waGenericHref(KUMBH_SITE.whatsappNumber);
     window.open(url, '_blank');
   };
 

@@ -11,7 +11,7 @@ import { FileCheck, Clock, Banknote, AlertCircle, FileText, Plane, Calendar, Mes
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
@@ -72,7 +72,7 @@ const DubaiVisa = () => {
 
   const handleWhatsApp = () => {
     const message = "Hello Rudraksh Safar, I need expert assistance with my Dubai Visa application. Please guide me through the process and document requirements.";
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   if (isLoading) {

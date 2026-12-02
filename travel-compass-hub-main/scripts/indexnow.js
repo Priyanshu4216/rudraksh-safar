@@ -9,10 +9,12 @@ const rootDir = path.resolve(__dirname, '..');
 // Auto-load .env variables
 try {
     process.loadEnvFile(path.join(rootDir, '.env'));
-} catch (e) {
+} catch {
     try {
         process.loadEnvFile(path.join(process.cwd(), '.env'));
-    } catch {}
+    } catch {
+        // ignore if no .env file
+    }
 }
 
 async function run() {
@@ -34,9 +36,10 @@ async function run() {
         'sitemap-packages.xml',
         'sitemap-blog.xml',
         'sitemap-kumbh.xml',
+        'sitemap-nashik.xml',
         'sitemap-local.xml',
         'sitemap-hotels.xml',
-        'sitemap-manali.xml'
+        'sitemap-manali.xml',
     ];
     let urlsToSubmit = [];
 
@@ -45,7 +48,7 @@ async function run() {
         if (fs.existsSync(p)) {
             const content = fs.readFileSync(p, 'utf8');
             const matches = [...content.matchAll(/<loc>(.*?)<\/loc>/g)];
-            const extracted = matches.map(m => m[1].trim()).filter(u => u.includes(host));
+            const extracted = matches.map((m) => m[1].trim()).filter((u) => u.includes(host));
             urlsToSubmit.push(...extracted);
             console.log(`✅ Found ${extracted.length} URLs in ${sitemapFile}.`);
         }
@@ -67,14 +70,14 @@ async function run() {
         host: host,
         key: actualKey,
         keyLocation: `https://${host}/${actualKey}.txt`,
-        urlList: batch
+        urlList: batch,
     };
 
     try {
         const response = await fetch('https://api.indexnow.org/indexnow', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json; charset=utf-8' },
-            body: JSON.stringify(payload)
+            body: JSON.stringify(payload),
         });
 
         if (response.ok || response.status === 202) {

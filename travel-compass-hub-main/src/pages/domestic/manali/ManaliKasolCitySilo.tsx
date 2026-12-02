@@ -41,7 +41,7 @@ import {
 } from 'lucide-react';
 import { MANALI_KASOL_SILO_DATA, CitySiloData, getManaliCitySilo } from '@/data/manaliKasolSiloData';
 import { ManaliCityLinksSection } from '@/components/manali/ManaliCityLinksSection';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 interface ManaliKasolCitySiloProps {
   forcedCityKey?: string;
@@ -77,7 +77,7 @@ const ManaliKasolCitySilo: React.FC<ManaliKasolCitySiloProps> = ({ forcedCityKey
 
   const whatsappUrl = (customMsg?: string) => {
     const text = customMsg || `Hello Rudraksh Safar, I am from ${city.cityName} and interested in the Manali × Kasol Strangers Trip (₹5,999). Please share train/flight transit guidance and batch availability.`;
-    return `https://wa.me/91${contactPhone}?text=${encodeURIComponent(text)}`;
+    return waGenericHref('91');
   };
 
   const handleFormSubmit = (e: React.FormEvent) => {
@@ -90,7 +90,7 @@ const ManaliKasolCitySilo: React.FC<ManaliKasolCitySiloProps> = ({ forcedCityKey
       `• *No. of Travellers:* ${formData.travelers}\n` +
       (formData.notes ? `• *Note:* ${formData.notes}\n` : '') +
       `Please confirm seat & transit coordination.`;
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref('91'), '_blank');
     setBookingModalOpen(false);
   };
 

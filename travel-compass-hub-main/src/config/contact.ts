@@ -55,11 +55,22 @@ export function telHref(phoneE164: string = CONTACT.phoneE164): string {
   return `tel:${phoneE164}`;
 }
 
+export const GENERIC_WHATSAPP_MESSAGE = `Hi Rudraksh Safar, I would like to inquire about a trip.
+
+Destination / Package: 
+Travel Dates: 
+No. of Travelers: 
+Departure City: `;
+
 export function waHref(message?: string, digits: string = CONTACT.whatsappDigits): string {
   if (!message) {
     return `https://wa.me/${digits}`;
   }
   return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+}
+
+export function waGenericHref(digits: string = CONTACT.whatsappDigits): string {
+  return `https://wa.me/${digits}?text=${encodeURIComponent(GENERIC_WHATSAPP_MESSAGE)}`;
 }
 
 export function mailtoHref(email: string = CONTACT.email): string {

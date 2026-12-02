@@ -13,6 +13,7 @@ import { dubaiAttractions } from '@/data/uae/dubai-attractions';
 import { abuDhabiAttractions } from '@/data/uae/abu-dhabi-attractions';
 import { AttractionData, VerdictType } from '@/data/uae/types';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
+import { waGenericHref } from '@/config/contact';
 
 // --- Types & Helpers ---
 const allAttractions = [...dubaiAttractions, ...abuDhabiAttractions];
@@ -258,7 +259,7 @@ const AttractionPage = () => {
                                             <p className="text-sm text-purple-700 dark:text-purple-400">Book via Bhilai Office. No Forex Fees.</p>
                                         </div>
                                         <Button className="bg-purple-600 hover:bg-purple-700 text-white w-full md:w-auto">
-                                            <a href={`https://wa.me/917566788884?text=Hi, I want to book ${hero.title} tickets.`} target="_blank" rel="noopener noreferrer">
+                                            <a href={waGenericHref('917566788884')} target="_blank" rel="noopener noreferrer">
                                                 Get {tickets.rudrakshPrice} Offer
                                             </a>
                                         </Button>
@@ -338,7 +339,7 @@ const AttractionPage = () => {
                                         </div>
                                         <div className="space-y-3">
                                             <Button className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg" asChild>
-                                                <a href={`https://wa.me/917566788884?text=Hi, help me book ${hero.title} tickets for Dubai.`}>
+                                                <a href={waGenericHref('917566788884')}>
                                                     <MessageCircle className="w-5 h-5 mr-2" />
                                                     Book Now
                                                 </a>

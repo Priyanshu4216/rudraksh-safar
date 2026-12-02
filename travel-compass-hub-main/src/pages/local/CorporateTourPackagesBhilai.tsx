@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import RelatedServices from '@/components/RelatedServices';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const CorporateTourPackagesBhilai = () => {
     return (
@@ -105,7 +105,7 @@ const CorporateTourPackagesBhilai = () => {
                         </p>
                         <div className="flex gap-4 justify-center">
                             <Button size="lg" className="bg-blue-600 hover:bg-blue-700" asChild>
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=We need corporate tour quote`}>Get Corporate Quote</a>
+                                <a href={waGenericHref()}>Get Corporate Quote</a>
                             </Button>
                         </div>
                     </div>
@@ -449,7 +449,7 @@ const CorporateTourPackagesBhilai = () => {
                 <div className="fixed bottom-4 left-4 right-4 z-50 flex flex-col items-end gap-2 pointer-events-none">
                     <div className="pointer-events-auto w-full md:w-auto">
                         <Button size="lg" className="w-full md:w-auto bg-blue-700 hover:bg-blue-800 text-white shadow-2xl rounded-full font-bold h-14 px-8 border-2 border-white/20" asChild>
-                            <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Requesting Corporate Tour Proposal for my company`} className="flex items-center justify-center gap-2">
+                            <a href={waGenericHref()} className="flex items-center justify-center gap-2">
                                 <FileDown className="w-5 h-5" /> Request Corporate Proposal
                             </a>
                         </Button>

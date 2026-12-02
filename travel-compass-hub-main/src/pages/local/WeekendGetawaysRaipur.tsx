@@ -9,7 +9,7 @@ import { Badge } from '@/components/ui/badge';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const WeekendGetawaysRaipur = () => {
     const faqs = [
@@ -67,7 +67,7 @@ const WeekendGetawaysRaipur = () => {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700 text-white text-lg h-14 px-8 rounded-full shadow-lg" asChild>
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, suggest me a weekend trip from Raipur`}>
+                                <a href={waGenericHref()}>
                                     <MessageCircle className="w-5 h-5 mr-2" /> Plan My Weekend
                                 </a>
                             </Button>
@@ -262,7 +262,7 @@ const WeekendGetawaysRaipur = () => {
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <Button size="lg" className="bg-emerald-600 hover:bg-emerald-700 text-white h-14 px-8 rounded-full" asChild>
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, need weekend trip options`}>
+                                <a href={waGenericHref()}>
                                     <MessageCircle className="w-5 h-5 mr-2" /> Chat on WhatsApp
                                 </a>
                             </Button>

@@ -10,7 +10,7 @@ import AnimatedSection from '@/components/AnimatedSection';
 import SEOHead from '@/components/SEOHead';
 import PageLoader from '@/components/PageLoader';
 import FAQSection from '@/components/seo/FAQSection';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const destinations = [
   {
@@ -480,7 +480,7 @@ const BestTimeToVisit = () => {
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-4">
                 <Button size="lg" className="bg-white text-primary hover:bg-slate-100 font-bold h-14 px-8 rounded-full shadow-lg text-lg" asChild>
-                  <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi, I am looking to plan a trip with optimal weather conditions.`}>
+                  <a href={waGenericHref()}>
                     Consult an Expert via WhatsApp
                   </a>
                 </Button>

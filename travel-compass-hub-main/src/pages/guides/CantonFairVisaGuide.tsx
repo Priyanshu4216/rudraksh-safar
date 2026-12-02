@@ -22,7 +22,7 @@ import {
   HelpCircle,
   ExternalLink
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const CantonFairVisaGuide = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/canton-fair-visa-for-indians';
@@ -331,9 +331,7 @@ const CantonFairVisaGuide = () => {
               </Button>
             </Link>
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
-                'Hello Rudraksh Safar, I need assistance with China Business Visa and Canton Fair package for Indian delegates.'
-              )}`}
+              href={waGenericHref('91')}
               target="_blank"
               rel="noopener noreferrer"
             >

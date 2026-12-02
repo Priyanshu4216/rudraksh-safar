@@ -27,7 +27,7 @@ import {
   Flame,
   Info
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const KashmirMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/domestic-tours/kashmir';
@@ -372,9 +372,7 @@ const KashmirMaster = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
-                'Hello Rudraksh Safar, I want to book a Kashmir tour package. Please share itinerary details and best quotes.'
-              )}`}
+              href={waGenericHref('91')}
               target="_blank"
               rel="noopener noreferrer"
             >

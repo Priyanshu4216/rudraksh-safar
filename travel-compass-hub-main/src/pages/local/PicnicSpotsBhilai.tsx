@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 interface PicnicSpot {
   id: string;
@@ -539,7 +539,7 @@ const PicnicSpotsBhilai = () => {
 
   const whatsappBuilderHref = useMemo(() => {
     const msg = `Hi Rudraksh Safar, I want a picnic trip to ${builderSpot} for ${groupSize} people. Please share a ${vehicleSuggestion.vehicle} quote.`;
-    return `https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(msg)}`;
+    return waGenericHref();
   }, [builderSpot, groupSize, vehicleSuggestion.vehicle]);
 
   const packedCount = useMemo(() => Object.values(packed).filter(Boolean).length, [packed]);

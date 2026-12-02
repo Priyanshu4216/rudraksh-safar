@@ -24,7 +24,7 @@ import {
   Flame,
   Info
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const ManaliInWinter = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/manali-in-winter';
@@ -259,7 +259,7 @@ const ManaliInWinter = () => {
                 </Button>
               </Link>
               <a
-                href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am planning a winter trip to Manali. Please share details and batch availability.')}`}
+                href={waGenericHref('91')}
                 target="_blank"
                 rel="noopener noreferrer"
               >

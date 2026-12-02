@@ -15,7 +15,7 @@ import TourPackageSchema from '@/components/seo/TourPackageSchema';
 import RelatedDestinations from '@/components/internal-linking/RelatedDestinations';
 import RelatedServices from '@/components/internal-linking/RelatedServices';
 import SemanticLinks from '@/components/internal-linking/SemanticLinks';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 
 
@@ -110,7 +110,7 @@ const PackageDetails = ({ packageIdOverride }: PackageDetailsProps = {}) => {
 
   const handleWhatsApp = () => {
     const message = `Hello Rudraksh Safar, I am interested in the ${pkg.title} package (${pkg.duration}) starting from ${pkg.price}. Please share the detailed itinerary and inclusions.`;
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   // Get related packages for internal linking

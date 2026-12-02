@@ -17,7 +17,7 @@ import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
 import RelatedServices from '@/components/RelatedServices';
 import { getPrice, formatPrice } from '@/utils/getPrice';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
@@ -192,7 +192,7 @@ export const internationalPackages = [
 const PackageCard = ({ pkg, index }: { pkg: typeof internationalPackages[0]; index: number }) => {
   const handleWhatsApp = () => {
     const message = `Hello Rudraksh Safar, I am interested in the ${pkg.title} package (${pkg.duration}) starting from ${pkg.price}. Please share the detailed itinerary and inclusions.`;
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   const getPackageUrl = (pkgId: string) => {
@@ -515,7 +515,7 @@ const InternationalPackages = () => {
                   <Button
                     onClick={() => {
                       const message = "Hello, I require visa assistance for my international travel. Please guide me through the document requirements and process.";
-                      window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+                      window.open(waGenericHref(), '_blank');
                     }}
                     variant="outline"
                     className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
@@ -545,7 +545,7 @@ const InternationalPackages = () => {
                 <Button
                   onClick={() => {
                     const message = "Hello, I am looking for a customized international travel package. Please assist me in planning my trip abroad.";
-                    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+                    window.open(waGenericHref(), '_blank');
                   }}
                   className="btn-gold"
                 >

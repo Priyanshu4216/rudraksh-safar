@@ -1,4 +1,4 @@
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 export interface HotelAreaGuide {
   name: string;
   bestFor: string;
@@ -76,7 +76,7 @@ export const HOTEL_NAP = {
   phone: CONTACT.phoneLocalDigits,
   phoneFormatted: CONTACT.phoneDisplay,
   telHref: `tel:${CONTACT.phoneE164}`,
-  whatsappHref: `https://wa.me/${CONTACT.whatsappDigits}?text=Hello%20Rudraksh%20Safar%2C%20I%20need%20help%20booking%20a%20hotel.`,
+  whatsappHref: waGenericHref(),
   email: 'rudrakshsafar@gmail.com',
   gstin: '22AGBPC7350G1ZZ',
   officeAddress: 'GE Road, In Front of Petrol Pump, Bhilai-3, Durg, Chhattisgarh 490021',

@@ -4,7 +4,7 @@ import Footer from '../../../components/Footer';
 import { BilaspurSchema } from '../../../components/seo/BilaspurSchema';
 import { MapPin, Phone, MessageCircle, Calendar, Check, X, Clock, Sun } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 export const BilaspurToKashmir = () => {
   const price = 16500;
@@ -87,7 +87,7 @@ export const BilaspurToKashmir = () => {
                 </div>
               </div>
               <div className="flex gap-4">
-                <a href={`https://wa.me/${CONTACT.whatsappDigits}`} target="_blank" rel="noopener noreferrer" className="bg-[#25D366] text-white font-bold py-3 px-6 rounded-xl shadow hover:bg-[#128C7E] transition-colors flex items-center gap-2">
+                <a href={waGenericHref()} target="_blank" rel="noopener noreferrer" className="bg-[#25D366] text-white font-bold py-3 px-6 rounded-xl shadow hover:bg-[#128C7E] transition-colors flex items-center gap-2">
                   <MessageCircle className="w-5 h-5" /> Get Custom Quote
                 </a>
               </div>

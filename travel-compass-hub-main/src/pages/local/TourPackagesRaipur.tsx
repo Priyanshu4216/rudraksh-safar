@@ -10,7 +10,7 @@ import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge';
 import FAQsSection from '@/components/FAQsSection';
 import RelatedServices from '@/components/RelatedServices';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 const TourPackagesRaipur = () => {
     const { scrollYProgress } = useScroll();
@@ -156,7 +156,7 @@ const TourPackagesRaipur = () => {
                                 <a href="#packages">Explore Packages</a>
                             </Button>
                             <Button size="lg" variant="outline" asChild>
-                                <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Send me package details from Raipur`}>Enquire Now</a>
+                                <a href={waGenericHref()}>Enquire Now</a>
                             </Button>
                         </div>
                     </div>
@@ -590,7 +590,7 @@ const TourPackagesRaipur = () => {
             {/* Sticky Mobile CTA */}
             <div className="fixed bottom-4 left-4 right-4 z-50 md:hidden">
                 <Button size="lg" className="w-full bg-green-600 hover:bg-green-700 text-white shadow-xl rounded-full font-bold h-14" asChild>
-                    <a href={`https://wa.me/${CONTACT.whatsappDigits}?text=Get Raipur Price for Packages`} className="flex items-center justify-center gap-2">
+                    <a href={waGenericHref()} className="flex items-center justify-center gap-2">
                         <Phone className="w-5 h-5 fill-current" /> Get Raipur Package Price
                     </a>
                 </Button>

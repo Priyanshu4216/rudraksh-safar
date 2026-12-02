@@ -10,7 +10,7 @@ import { FaqAccordion, SimpleFaqItem } from '@/components/kumbh/FaqAccordion';
 import { KumbhFAQSchema } from '@/components/kumbh/seo/KumbhFAQSchema';
 import { NashikWebPageSchema } from '@/components/kumbh/seo/NashikSchemaHelpers';
 import { NTKMA_PORTAL_URL, NASHIK_DATA_VERIFIED_ON } from '@/data/nashik';
-import { CONTACT, telHref, waHref } from '@/config/contact';
+import { CONTACT, telHref, waHref , waGenericHref} from '@/config/contact';
 import { buildCanonicalUrl, buildHreflangUrls, getNashikOgImageUrl, localizeKumbhPath } from '@/utils/nashikSeo';
 import type { BreadcrumbCrumb } from '@/components/kumbh/seo/KumbhArticleSchema';
 
@@ -204,7 +204,7 @@ export const NashikGuidePageShell: React.FC<NashikGuidePageShellProps> = ({
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">
           <a
-            href={waHref(`Hi Rudraksh Safar, I am reading ${h1} and want help planning Nashik Kumbh 2027.`)}
+            href={waGenericHref()}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors"

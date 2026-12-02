@@ -40,7 +40,7 @@ import {
   NTKMA_PORTAL_URL,
   NASHIK_DATA_VERIFIED_ON,
 } from '@/data/nashik';
-import { CONTACT, telHref, waHref } from '@/config/contact';
+import { CONTACT, telHref, waHref , waGenericHref} from '@/config/contact';
 import { buildCanonicalUrl, buildHreflangUrls, getNashikOgImageUrl, localizeKumbhPath } from '@/utils/nashikSeo';
 
 interface NashikKumbhHubPageProps {
@@ -427,11 +427,7 @@ const NashikKumbhHubPage: React.FC<NashikKumbhHubPageProps> = ({ lang = 'en' }) 
 
             <div className="flex flex-wrap gap-3 pt-2">
               <a
-                href={waHref(
-                  isHi
-                    ? 'नमस्ते रुद्राक्ष सफ़र, मुझे नासिक-त्र्यंबकेश्वर कुंभ 2027 की जानकारी चाहिए।'
-                    : 'Hi Rudraksh Safar, I want planning help for Nashik-Trimbakeshwar Simhastha Kumbh 2027.'
-                )}
+                href={waGenericHref()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#F28C28] hover:bg-[#F28C28]/90 text-[#0B1026] font-bold text-sm shadow-md transition-colors"

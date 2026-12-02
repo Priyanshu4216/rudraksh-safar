@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Phone, MessageCircle, Cookie } from 'lucide-react';
-import { CONTACT, telHref, waHref } from '@/config/contact';
+import { CONTACT, telHref, waHref , waGenericHref} from '@/config/contact';
 import type { KumbhHub } from '@/data/nashik/types';
 
 interface KumbhStickyMobileCTAProps {
@@ -66,7 +66,7 @@ export const KumbhStickyMobileCTA: React.FC<KumbhStickyMobileCTAProps> = ({
         event_label: city || hubLabel,
       });
     }
-    window.open(waHref(message), '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   const handleCall = () => {

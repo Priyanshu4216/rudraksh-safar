@@ -28,7 +28,7 @@ import {
   ChevronRight,
   Info
 } from 'lucide-react';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 
 interface KumbhPackageDetailPageProps {
   slug?: string;
@@ -76,7 +76,7 @@ const KumbhPackageDetailPage: React.FC<KumbhPackageDetailPageProps> = ({ slug: p
       ? `नमस्ते रुद्राक्ष सफ़र, मैं "${pkg.titleHi} (${pkg.duration})" पैकेज की बुकिंग एवं कोटेशन हेतु संपर्क कर रहा हूँ।\nनाम: ${formData.fullName}\nमोबाइल: ${formData.phone}\nप्रस्थान शहर: ${formData.city}\nसदस्यों की संख्या: ${formData.groupSize}\nयात्रा तिथि: ${formData.travelDate || 'लचीली'}\nबुजुर्ग शामिल: ${formData.hasSeniors}\nकृपया विस्तृत कार्यक्रम व आधिकारिक दरें साझा करें।`
       : `Hi Rudraksh Safar, I am inquiring about the "${pkg.titleEn} (${pkg.duration})" package for Haridwar Kumbh 2027.\nName: ${formData.fullName}\nPhone: ${formData.phone}\nDeparture City: ${formData.city}\nGroup Size: ${formData.groupSize}\nTravel Date: ${formData.travelDate || 'Flexible'}\nSenior Citizens: ${formData.hasSeniors}\nPlease share the detailed quotation and payment voucher details.`;
 
-    const whatsappUrl = `https://wa.me/${KUMBH_SITE.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = waGenericHref(KUMBH_SITE.whatsappNumber);
     window.open(whatsappUrl, '_blank');
   };
 
@@ -284,9 +284,7 @@ const KumbhPackageDetailPage: React.FC<KumbhPackageDetailPageProps> = ({ slug: p
           </a>
 
           <a
-            href={`https://wa.me/${KUMBH_SITE.whatsappNumber}?text=${encodeURIComponent(
-              `Hi Rudraksh Safar, I would like to book or inquire about the ${pkg.titleEn} (${pkg.duration}). Please share custom rates.`
-            )}`}
+            href={waGenericHref(KUMBH_SITE.whatsappNumber)}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-green-600 hover:bg-green-700 text-white font-semibold text-xs md:text-sm shadow transition-all active:scale-95"

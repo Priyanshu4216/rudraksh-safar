@@ -15,7 +15,7 @@ import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import FAQsSection from '@/components/FAQsSection';
 import RelatedServices from '@/components/RelatedServices';
-import { CONTACT } from '@/config/contact';
+import { CONTACT , waGenericHref} from '@/config/contact';
 const PHONE_NUMBER = CONTACT.whatsappDigits;
 
 const honeymoonPackages = [
@@ -114,7 +114,7 @@ const honeymoonPackages = [
 const PackageCard = ({ pkg, index }: { pkg: typeof honeymoonPackages[0]; index: number }) => {
   const handleWhatsApp = () => {
     const message = `Hi! I'm interested in the ${pkg.title} honeymoon package (${pkg.duration}) starting from ${pkg.price}. Please share more details.`;
-    window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(waGenericHref(), '_blank');
   };
 
   return (
@@ -396,7 +396,7 @@ const HoneymoonPackages = () => {
                 <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-4">Plan Your Perfect Honeymoon</h2>
                 <p className="text-muted-foreground mb-6">Let us create a personalized romantic itinerary just for you two</p>
                 <Button
-                  onClick={() => { window.open(`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent("Hi! I'd like to plan a customized honeymoon package.")}`, '_blank'); }}
+                  onClick={() => { window.open(waGenericHref(), '_blank'); }}
                   className="bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-white px-8 py-4 rounded-full shadow-lg hover:shadow-rose-500/25 transition-all"
                 >
                   <Heart className="w-4 h-4 mr-2 fill-current" />
