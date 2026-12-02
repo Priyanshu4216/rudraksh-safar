@@ -9,6 +9,7 @@ import { Badge } from '@/components/ui/badge';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import LastUpdated from '@/components/LastUpdated';
 import { getAllCategories } from './blog/BlogData';
+import { INTL_CITY_SILOS } from '@/components/international/internationalCityData';
 
 const Sitemap = () => {
     // Content Data
@@ -75,6 +76,16 @@ const Sitemap = () => {
                 { name: 'Island Holiday Packages', href: '/beach-holiday-packages', desc: 'Coastal destinations' },
                 { name: 'Mountain Holiday Packages', href: '/mountain-holiday-packages', desc: 'Hill stations and mountain travel' },
             ]
+        },
+        {
+            title: "International Tour Packages by Departure City (30 Cities)",
+            description: "City-specific international tour packages with airport gateway, flight routes, and visa assistance across India.",
+            icon: Globe,
+            links: INTL_CITY_SILOS.map((c) => ({
+                name: `International Packages from ${c.city}`,
+                href: `/international-packages/from-${c.slug}`,
+                desc: `Flights via ${c.iata} · ${c.state}`,
+            })),
         },
                 {
             title: "Manali × Kasol Strangers Trip (?5,999 Special ??)",

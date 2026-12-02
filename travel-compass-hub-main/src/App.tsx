@@ -40,6 +40,7 @@ const Contact = lazy(() => import('./pages/Contact'));
 // Route-level code splitting (improves initial load on slow networks)
 const DomesticPackages = lazy(() => import("./pages/DomesticPackages"));
 const InternationalPackages = lazy(() => import("./pages/InternationalPackages"));
+const InternationalCitySilo = lazy(() => import("./pages/international/InternationalCitySilo"));
 
 // Where To Go SEO Ecosystem (Phase 1 & 2)
 const WhereToGoHub = lazy(() => import("./pages/where-to-go/WhereToGoHub"));
@@ -431,6 +432,7 @@ const App = () => (
                     <Route path="/old-home" element={<Index />} />
                     <Route path="/domestic-packages" element={<DomesticPackages />} />
                     <Route path="/international-packages" element={<InternationalPackages />} />
+                    <Route path="/international-packages/:citySlug" element={<InternationalCitySilo />} />
                     <Route path="/honeymoon-packages" element={<HoneymoonPackages />} />
                     <Route path="/family-packages" element={<FamilyPackages />} />
                     <Route path="/adventure-packages" element={<AdventurePackages />} />

@@ -2,34 +2,38 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://rudrakshsafar.com/sitemap-main.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://rudrakshsafar.com/sitemap-packages.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://rudrakshsafar.com/sitemap-international-cities.xml</loc>
+    <lastmod>2026-12-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://rudrakshsafar.com/sitemap-local.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://rudrakshsafar.com/sitemap-blog.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://rudrakshsafar.com/sitemap-kumbh.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://rudrakshsafar.com/sitemap-nashik.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://rudrakshsafar.com/sitemap-hotels.xml</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://rudrakshsafar.com/sitemap-manali.xml</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </sitemap>
 </sitemapindex>
