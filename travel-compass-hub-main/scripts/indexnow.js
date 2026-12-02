@@ -32,8 +32,10 @@ async function run() {
     const sitemapsToCheck = [
         'sitemap-main.xml',
         'sitemap-packages.xml',
+        'sitemap-international-cities.xml',
         'sitemap-blog.xml',
         'sitemap-kumbh.xml',
+        'sitemap-nashik.xml',
         'sitemap-local.xml',
         'sitemap-hotels.xml',
         'sitemap-manali.xml'
