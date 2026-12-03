@@ -82,7 +82,7 @@ const FloatingWhatsApp = forwardRef<HTMLButtonElement, FloatingWhatsAppProps>(({
         value: 1
       });
     }
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(message)}`, '_blank');
   };
 
   const handleCallClick = () => {

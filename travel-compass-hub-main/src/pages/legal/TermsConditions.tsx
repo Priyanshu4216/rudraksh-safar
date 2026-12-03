@@ -303,7 +303,7 @@ const TermsConditions = () => {
               <p className="text-muted-foreground">
                 For any questions, clarifications, or formal notices regarding these Terms &amp; Conditions:<br />
                 <strong>Rudraksh Safar</strong><br />
-                GE Road, Bhilai 3, Chhattisgarh – 490021<br />
+                GE Road, Bhilai 3, Chhattisgarh – 490023<br />
                 Email: rudrakshsafar@gmail.com<br />
                 Phone / WhatsApp: {CONTACT.phoneDisplay}
               </p>

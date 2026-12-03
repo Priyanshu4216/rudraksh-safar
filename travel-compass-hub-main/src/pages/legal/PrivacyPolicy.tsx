@@ -52,7 +52,7 @@ const PrivacyPolicy = () => {
           <div>
             <div className="bg-card border border-border rounded-2xl p-6 md:p-8 prose prose-sm max-w-none">
               <p className="text-muted-foreground leading-relaxed">
-                Rudraksh Safar ("we", "us", "our"), located at GE Road, Bhilai 3, Chhattisgarh – 490021, India, is committed to protecting your privacy and the security of your personal information. This Privacy Policy explains in detail how we collect, use, store, share, and protect your personal data when you use our website or services.
+                Rudraksh Safar ("we", "us", "our"), located at GE Road, Bhilai 3, Chhattisgarh – 490023, India, is committed to protecting your privacy and the security of your personal information. This Privacy Policy explains in detail how we collect, use, store, share, and protect your personal data when you use our website or services.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 By using our website, making an inquiry, or booking any service with Rudraksh Safar, you consent to the collection and use of your personal information as described in this Privacy Policy.
@@ -228,7 +228,7 @@ const PrivacyPolicy = () => {
               </p>
               <p className="text-muted-foreground mt-2">
                 <strong>Rudraksh Safar — Grievance Officer</strong><br />
-                GE Road, Bhilai 3, Chhattisgarh – 490021<br />
+                GE Road, Bhilai 3, Chhattisgarh – 490023<br />
                 Email: rudrakshsafar@gmail.com<br />
                 Phone / WhatsApp: {CONTACT.phoneDisplay}<br />
                 <em>Response Time: Within 30 days of complaint receipt</em>

@@ -1,25 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/international-tours</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/corporate-tours</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/travel-guide-from-bhilai</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/guides/where-to-go-from-bhilai</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/comparisons/goa-vs-manali-from-chhattisgarh</loc>
     <priority>0.5</priority>
     <image:image>
@@ -27,107 +25,107 @@
       <image:title>Goa Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/destinations/thailand/trip-cost-from-india</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-25</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/travel-agent-bhilai</loc>
     <priority>0.8</priority>
     <lastmod>2026-01-28</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/india-tour-packages-bhilai</loc>
     <priority>0.5</priority>
     <lastmod>2026-01-28</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/visa-agent-bhilai</loc>
     <priority>0.4</priority>
     <lastmod>2026-01-28</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai</loc>
     <priority>1</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/weekend-getaways</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ticket-booking-bhilai</loc>
     <priority>0.4</priority>
     <lastmod>2026-01-31</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/train-booking-bhilai</loc>
     <priority>0.4</priority>
     <lastmod>2026-01-31</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/flight-booking-bhilai</loc>
     <priority>0.4</priority>
     <lastmod>2026-01-31</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/bus-booking-bhilai</loc>
     <priority>0.4</priority>
     <lastmod>2026-01-31</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/travel-agent-raipur</loc>
     <priority>0.8</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-raipur</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-raipur/weekend-getaways</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-raipur</loc>
     <priority>1</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-raipur/international-tours</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/honeymoon-packages</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/picnic-spots</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/waterfalls</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/dams-and-lakes</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/hidden-gems</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tour-packages-from-bhilai/cheapest-trips</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/travel-agent-durg</loc>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/goa-trip-under-10000-from-bhilai</loc>
     <priority>0.5</priority>
     <image:image>
@@ -135,7 +133,7 @@
       <image:title>Goa Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/goa-budget-itinerary-from-bhilai</loc>
     <priority>0.5</priority>
     <image:image>
@@ -143,86 +141,52 @@
       <image:title>Goa Tour Package</image:title>
     </image:image>
   </url>
-<url>
-    <loc>https://rudrakshsafar.com/domestic-tours/chardham-from-bhilai</loc>
-    <priority>0.6</priority>
-  </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/bhilai-to-kedarnath-yatra-package-2026</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-tour-package-from-bhilai</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-tour-package-from-raipur</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-tour-packages-from-chhattisgarh</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/faqs/bhilai</loc>
     <priority>0.4</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/faqs/raipur</loc>
     <priority>0.4</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/faqs/durg</loc>
     <priority>0.4</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/bilaspur</loc>
     <priority>0.8</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/blog/bhilai</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-06</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/blog/raipur</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-06</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/blog/bhilai/best-travel-agency-in-bhilai-guide</loc>
     <priority>0.5</priority>
     <lastmod>2025-02-01</lastmod>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-bhilai</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-raipur</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-durg</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-bilaspur</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-rajnandgaon</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://rudrakshsafar.com/travel-agent-bilaspur</loc>

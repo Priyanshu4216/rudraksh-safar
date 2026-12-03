@@ -300,7 +300,7 @@ const KumbhPackageDetailPage: React.FC<KumbhPackageDetailPageProps> = ({ slug: p
             className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-border bg-background hover:bg-muted text-foreground font-medium text-xs md:text-sm transition-colors"
           >
             <Phone className="w-4 h-4 text-primary" />
-            <span>{CONTACT.secondaryPhoneCompact} / {CONTACT.phoneLocalDigits}</span>
+            <span>{CONTACT.phoneE164} / {CONTACT.phoneLocalDigits}</span>
           </a>
         </div>
       </section>

@@ -1,142 +1,140 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
     <loc>https://rudrakshsafar.com/faqs/tour-packages</loc>
     <priority>0.4</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/domestic-packages</loc>
     <priority>0.9</priority>
     <lastmod>2026-12-02</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/international-packages</loc>
     <priority>0.9</priority>
     <lastmod>2026-12-02</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/honeymoon-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/family-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/adventure-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/luxury-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/budget-tour-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/summer-holiday-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/group-tour-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/beach-holiday-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/mountain-holiday-packages</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-01</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/andaman</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/udaipur</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/kodaikanal</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/chardham</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/ladakh</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/munnar</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/haridwar-rishikesh</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/gangtok-darjeeling</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/darjeeling</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/spiti</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/singapore</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/srilanka</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/nepal</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/maldives</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/bali</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/manali-honeymoon</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
@@ -145,46 +143,37 @@
       <image:title>Manali Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/kashmir-honeymoon</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/goa-honeymoon</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&amp;w=2070</image:loc>
-      <image:title>Goa Tour Package</image:title>
-    </image:image>
-  </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/bali-honeymoon</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/maldives-honeymoon</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/paris-honeymoon</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/rajasthan-family</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/singapore-family</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/dubai-family</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
@@ -193,134 +182,80 @@
       <image:title>Dubai Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/thailand-family</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/himachal-family</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/ladakh-bike</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/rishikesh-rafting</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/nepal-trek</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/package/andaman-scuba</loc>
     <priority>0.6</priority>
     <lastmod>2026-01-17</lastmod>
   </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/meghalaya-caving</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/spiti-expedition</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/udaipur-luxury</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/maldives-luxury</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/swiss-luxury</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/dubai-luxury</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1512453979798-5ea90b7cadc9?q=80&amp;w=2074</image:loc>
-      <image:title>Dubai Tour Package</image:title>
-    </image:image>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/kashmir-luxury</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/package/bali-luxury</loc>
-    <priority>0.6</priority>
-    <lastmod>2026-01-17</lastmod>
-  </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/chardham-yatra-package</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/kedarnath-temple</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/badrinath-temple</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/gangotri-temple</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/yamunotri-temple</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/tungnath-temple</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/rudranath-temple</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/madhyamaheshwar-temple</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/kalpeshwar-temple</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/international-tours/thailand</loc>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/plan-your-thailand-trip</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/international-tours/dubai</loc>
     <priority>0.6</priority>
     <image:image>
@@ -328,7 +263,7 @@
       <image:title>Dubai Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/dubai-all-packages</loc>
     <priority>0.5</priority>
     <image:image>
@@ -336,7 +271,7 @@
       <image:title>Dubai Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/dubai-travel-guide</loc>
     <priority>0.5</priority>
     <image:image>
@@ -344,7 +279,7 @@
       <image:title>Dubai Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/dubai-4-day-itinerary</loc>
     <priority>0.5</priority>
     <image:image>
@@ -352,7 +287,7 @@
       <image:title>Dubai Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/dubai-5-day-itinerary</loc>
     <priority>0.5</priority>
     <image:image>
@@ -360,7 +295,7 @@
       <image:title>Dubai Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/domestic-tours/goa-cheap-trip-guide</loc>
     <priority>0.6</priority>
     <image:image>
@@ -368,23 +303,23 @@
       <image:title>Goa Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-ultimate-expedition</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/domestic-tours/ladakh</loc>
     <priority>0.6</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-tour-via-srinagar</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-tour-via-manali</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/manali-vs-srinagar-route-ladakh</loc>
     <priority>0.5</priority>
     <image:image>
@@ -392,135 +327,75 @@
       <image:title>Manali Tour Package</image:title>
     </image:image>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-trip-cost</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/best-time-to-visit-ladakh</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-bike-trip-packages</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/is-ladakh-safe</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/ladakh-packing-list</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/pangong-lake-guide</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/summer-special-packages</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/spiti-valley-tour-package</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/sikkim-tour-package</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/munsiyari-tour-package</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/chardham-yatra-route-map</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/is-chardham-yatra-safe</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/chardham-yatra-for-seniors</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/what-to-pack-for-chardham-yatra</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/chardham-yatra-registration-process</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/plan-your-yatra</loc>
     <priority>0.5</priority>
   </url>
-<url>
+  <url>
     <loc>https://rudrakshsafar.com/chardham-yatra-price</loc>
     <priority>0.5</priority>
     <lastmod>2026-02-09</lastmod>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?q=80&amp;w=1200</image:loc>
-      <image:title>Manali Kasol Strangers Trip - 5N/6D Social Group Tour ₹5,999</image:title>
-    </image:image>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-bhilai</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?q=80&amp;w=1200</image:loc>
-      <image:title>Manali Kasol Strangers Trip from Bhilai ₹5,999</image:title>
-    </image:image>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-raipur</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?q=80&amp;w=1200</image:loc>
-      <image:title>Manali Kasol Strangers Trip from Raipur ₹5,999</image:title>
-    </image:image>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-durg</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?q=80&amp;w=1200</image:loc>
-      <image:title>Manali Kasol Strangers Trip from Durg ₹5,999</image:title>
-    </image:image>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-bilaspur</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?q=80&amp;w=1200</image:loc>
-      <image:title>Manali Kasol Strangers Trip from Bilaspur ₹5,999</image:title>
-    </image:image>
-  </url>
-<url>
-    <loc>https://rudrakshsafar.com/manali-kasol-strangers-trip/from-rajnandgaon</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?q=80&amp;w=1200</image:loc>
-      <image:title>Manali Kasol Strangers Trip from Rajnandgaon ₹5,999</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://rudrakshsafar.com/international-tours/thailand/krabi</loc>

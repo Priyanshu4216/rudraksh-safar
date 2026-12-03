@@ -82,7 +82,7 @@ const legalContent = {
     content: `
       <p><strong>Last Updated:</strong> January 2026</p>
 
-      <p>Rudraksh Safar (“we”, “us”, “our”), located at Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490021, India, is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and protect your personal information.</p>
+      <p>Rudraksh Safar (“we”, “us”, “our”), located at Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490023, India, is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and protect your personal information.</p>
       <p>By using our website or services, you agree to the terms of this Privacy Policy.</p>
 
       <h3>1. Information We Collect</h3>
@@ -170,7 +170,7 @@ const legalContent = {
 
       <h3>10. Contact Us</h3>
       <p><strong>Rudraksh Safar</strong><br/>
-      Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490021<br/>
+      Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490023<br/>
       Email: rudrakshsafar@gmail.com<br/>
       Phone: ${CONTACT.phoneDisplay}</p>
     `,
@@ -242,7 +242,7 @@ const legalContent = {
 
       <h3>12. Contact Information</h3>
       <p><strong>Rudraksh Safar</strong><br/>
-      Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490021<br/>
+      Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490023<br/>
       Email: rudrakshsafar@gmail.com<br/>
       Phone: ${CONTACT.phoneDisplay}</p>
     `,
@@ -369,7 +369,7 @@ const legalContent = {
 
       <h3>10. Contact Information</h3>
       <p><strong>Rudraksh Safar</strong><br/>
-      Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490021<br/>
+      Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Chhattisgarh – 490023<br/>
       Email: rudrakshsafar@gmail.com<br/>
       Phone: ${CONTACT.phoneDisplay}</p>
     `,
@@ -709,7 +709,7 @@ const legalContent = {
       <p>Rudraksh Safar has been crafting memorable travel experiences, serving thousands of happy travelers across domestic and international destinations.</p>
       
       <h4>Where are you located?</h4>
-      <p>Our office is at GE Road, In Front of Petrol Pump, Bhilai 3, Chhattisgarh 490021, India. We serve clients across India and cater to travel worldwide.</p>
+      <p>Our office is at GE Road, In Front of Petrol Pump, Bhilai 3, Chhattisgarh 490023, India. We serve clients across India and cater to travel worldwide.</p>
       
       <h4>Can I visit your office?</h4>
       <p>Yes! Walk-ins are welcome during business hours. For detailed consultations, we recommend scheduling an appointment to ensure a dedicated travel expert is available.</p>
@@ -777,7 +777,7 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
                   </div>
                   <span className="text-white/70">
                     <strong className="text-white">Main Office:</strong><br />
-                    Shop No. 106, Satya Shanti Complex,<br />Near Amantran Hotel, Supela,<br />Chhattisgarh 490021
+                    Shop No. 106, Satya Shanti Complex,<br />Near Amantran Hotel, Supela,<br />Chhattisgarh 490023
                   </span>
                 </div>
                 {/* Associate Office */}
@@ -787,7 +787,7 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
                   </div>
                   <span className="text-white/70">
                     <strong className="text-white">Associate Office:</strong><br />
-                    Sanjeev Enterprises, GE Road,<br />In Front of Petrol Pump,<br />Bhilai-3, Durg 490021
+                    Sanjeev Enterprises, GE Road,<br />In Front of Petrol Pump,<br />Bhilai-3, Durg 490023
                   </span>
                 </div>
                 {/* Uttarakhand Support Office */}
@@ -1000,7 +1000,7 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
                 </span>
               </div>
               <p className="text-white/60 text-xs leading-relaxed max-w-2xl">
-                Head Office: Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai, Chhattisgarh 490021.
+                Head Office: Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai, Chhattisgarh 490023.
                 Direct Support Hotline: <a href="tel:+919229150311" className="text-white font-medium hover:underline">+91 9229150311</a> / <a href={`tel:${CONTACT.phoneE164}`} className="text-white font-medium hover:underline">+91 {CONTACT.phoneLocalDigits}</a> | Email: <a href="mailto:rudrakshsafar@gmail.com" className="text-white font-medium hover:underline">rudrakshsafar@gmail.com</a>
               </p>
             </div>

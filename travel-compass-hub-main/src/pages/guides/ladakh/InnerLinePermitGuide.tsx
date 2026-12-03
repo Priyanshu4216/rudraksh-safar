@@ -5,7 +5,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
-import { ShieldCheck, Navigation, FileText, CheckCircle2, AlertTriangle, Map, Download, HelpCircle, XCircle, FileQuestion, MapPin, CheckSquare, Clock } from 'lucide-react';
+import { ShieldCheck, Navigation, FileText, CheckCircle2, AlertTriangle, Map, Download, HelpCircle, XCircle, FileQuestion, MapPin, CheckSquare, Clock, Users } from 'lucide-react';
 
 const InnerLinePermitGuide = () => {
     return (

@@ -44,7 +44,7 @@ export const BookingConfirmation = () => {
               firstName: 'Priyanshu',
               lastName: 'Chaudhary',
               email: 'rudrakshsafar@gmail.com',
-              phone: `${CONTACT.secondaryPhoneDisplay}`,
+              phone: `${CONTACT.phoneDisplay}`,
               gstin: '22AAAAA0000A1Z5',
               roomName: 'Luxury Lake View Suite',
               boardName: 'Complimentary Buffet Breakfast Included',
@@ -65,7 +65,7 @@ export const BookingConfirmation = () => {
             firstName: 'Priyanshu',
             lastName: 'Chaudhary',
             email: 'rudrakshsafar@gmail.com',
-            phone: `${CONTACT.secondaryPhoneDisplay}`,
+            phone: `${CONTACT.phoneDisplay}`,
             gstin: '22AAAAA0000A1Z5',
             specialRequests: 'High floor with Lake Pichola view'
           });

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
-import { MapPin, Bus, Hotel, Users, Shield, BadgeCheck, Phone, CheckCircle, Handshake, LifeBuoy, Map, Clock, Scale, TrendingUp, FileText, Building2, Navigation } from 'lucide-react';
+import { MapPin, Bus, Hotel, Users, Shield, BadgeCheck, Phone, CheckCircle, Handshake, LifeBuoy, Map, Clock, Scale, TrendingUp, FileText, Building2, Navigation, Heart } from 'lucide-react';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
 import AgentProtection from '@/components/b2b/AgentProtection';
 import FAQsSection from '@/components/FAQsSection';

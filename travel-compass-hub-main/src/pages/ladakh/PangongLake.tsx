@@ -34,7 +34,7 @@ const PangongLake = () => {
                 title="Pangong Lake Ladakh 2026 | Permit, Stay & Temperature"
                 description="Complete guide to Pangong Tso Lake. Best time to visit, temperature in May/June, permit requirements, and best camps to stay near the lake."
                 keywords="pangong lake ladakh, pangong tso weather, 3 idiots point ladakh, pangong lake permit, camping at pangong lake price"
-                canonicalUrl="https://rudrakshsafar.com/places-to-visit-in-ladakh/pangong-lake"
+                canonicalUrl="https://rudrakshsafar.com/pangong-lake-guide"
                 ogImage={heroImage}
                 structuredData={structuredData}
             />

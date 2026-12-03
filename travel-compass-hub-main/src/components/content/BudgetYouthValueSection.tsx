@@ -209,11 +209,11 @@ export const BudgetYouthValueSection: React.FC<BudgetYouthValueSectionProps> = (
               Book At ₹5,999
             </Button>
             <a
-              href={`tel:${CONTACT.secondaryPhoneCompact}`}
+              href={`tel:${CONTACT.phoneE164}`}
               className="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-bold px-5 py-3 rounded-lg border border-slate-700 text-sm"
             >
               <Phone className="w-4 h-4 text-amber-400" />
-              Call {CONTACT.secondaryPhoneCompact}
+              Call {CONTACT.phoneE164}
             </a>
           </div>
         </div>

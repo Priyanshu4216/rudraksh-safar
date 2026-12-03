@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Lightbulb, Shield, Globe, AlertTriangle, CheckCircle, Plane, CreditCard, Clock, BookOpen, Map, Phone, Briefcase, FileText } from 'lucide-react';
+import { Lightbulb, Shield, Globe, AlertTriangle, AlertCircle, CheckCircle, Plane, CreditCard, Clock, BookOpen, Map, Phone, Briefcase, FileText } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';

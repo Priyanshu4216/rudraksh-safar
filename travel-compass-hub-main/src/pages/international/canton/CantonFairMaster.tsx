@@ -33,7 +33,7 @@ import { CONTACT } from '@/config/contact';
 
 const CantonFairMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/international-tours/canton-fair-china';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const [b2bFormData, setB2bFormData] = useState({
     companyName: '',
@@ -60,7 +60,7 @@ const CantonFairMaster = () => {
       (b2bFormData.gstin ? `• *GSTIN:* ${b2bFormData.gstin}\n` : '') +
       (b2bFormData.notes ? `• *Note:* ${b2bFormData.notes}\n` : '') +
       `Please share customized trade package quote and China M-Visa assistance.`;
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(msg)}`, '_blank');
+    window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(msg)}`, '_blank');
   };
 
   const breadcrumbs = [
@@ -79,7 +79,7 @@ const CantonFairMaster = () => {
     'provider': {
       '@type': 'TravelAgency',
       'name': 'Rudraksh Safar',
-      'telephone': `${CONTACT.secondaryPhoneE164}`,
+      'telephone': `${CONTACT.phoneE164}`,
       'url': 'https://rudrakshsafar.com'
     }
   };
@@ -240,7 +240,7 @@ const CantonFairMaster = () => {
                 </div>
                 <div className="pt-6">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Canton Fair Essential 4N/5D Trade Tour. Please share details.')}`}
+                    href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Canton Fair Essential 4N/5D Trade Tour. Please share details.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -284,7 +284,7 @@ const CantonFairMaster = () => {
                 </div>
                 <div className="pt-6">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Canton Fair + Shenzhen 6N/7D package. Please share details.')}`}
+                    href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Canton Fair + Shenzhen 6N/7D package. Please share details.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -430,7 +430,7 @@ const CantonFairMaster = () => {
                   <Briefcase className="w-4 h-4 mr-2" /> Submit Business Quote Request via WhatsApp
                 </Button>
                 <p className="text-[11px] text-slate-500 mt-2">
-                  Prefer direct phone conversation? Call our business travel lead at <a href={`tel:${contactPhone}`} className="text-amber-400 font-bold hover:underline">{CONTACT.secondaryPhoneCompact}</a>.
+                  Prefer direct phone conversation? Call our business travel lead at <a href={`tel:${contactPhone}`} className="text-amber-400 font-bold hover:underline">{CONTACT.phoneE164}</a>.
                 </p>
               </div>
             </form>

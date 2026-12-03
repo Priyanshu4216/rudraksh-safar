@@ -33,7 +33,7 @@ export const BilaspurSchema: React.FC<BilaspurSchemaProps> = ({
       "streetAddress": "Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3",
       "addressLocality": "Durg",
       "addressRegion": "Chhattisgarh",
-      "postalCode": "490021",
+      "postalCode": "490023",
       "addressCountry": "IN"
     },
     "areaServed": [

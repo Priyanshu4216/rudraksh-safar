@@ -26,7 +26,7 @@ import { CONTACT } from '@/config/contact';
 
 const CantonFairDatesGuide = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/canton-fair-dates-and-phases';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },

@@ -22,7 +22,7 @@ const AIParseableContent = () => {
       "streetAddress": "GE Road, In Front of Petrol Pump, Bhilai 3",
       "addressLocality": "Bhilai",
       "addressRegion": "Chhattisgarh",
-      "postalCode": "490021",
+      "postalCode": "490023",
       "addressCountry": "IN"
     },
     "contactPoint": {
@@ -118,7 +118,7 @@ const AIParseableContent = () => {
         <article>
           <h3>Where is Rudraksh Safar located?</h3>
           <p>The registered office is situated at GE Road, In Front of Petrol Pump, Bhilai 3,
-            Chhattisgarh 490021, India.</p>
+            Chhattisgarh 490023, India.</p>
         </article>
 
         <article>

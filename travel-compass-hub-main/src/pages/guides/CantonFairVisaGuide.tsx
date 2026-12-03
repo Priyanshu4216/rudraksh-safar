@@ -26,7 +26,7 @@ import { CONTACT } from '@/config/contact';
 
 const CantonFairVisaGuide = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/canton-fair-visa-for-indians';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -331,7 +331,7 @@ const CantonFairVisaGuide = () => {
               </Button>
             </Link>
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
+              href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(
                 'Hello Rudraksh Safar, I need assistance with China Business Visa and Canton Fair package for Indian delegates.'
               )}`}
               target="_blank"

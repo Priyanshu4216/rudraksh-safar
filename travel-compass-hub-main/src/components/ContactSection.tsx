@@ -18,12 +18,12 @@ const contactInfo = [
   {
     icon: MapPin,
     title: 'Main Office',
-    details: ['Shop No. 106, Satya Shanti Complex', 'Near Amantran Hotel, Supela', 'Chhattisgarh 490021'],
+    details: ['Shop No. 106, Satya Shanti Complex', 'Near Amantran Hotel, Supela', 'Chhattisgarh 490023'],
   },
   {
     icon: MapPin,
     title: 'Associate Office (Sanjeev Enterprises)',
-    details: ['GE Road, In Front of Petrol Pump', 'Bhilai-3, Durg 490021'],
+    details: ['GE Road, In Front of Petrol Pump', 'Bhilai-3, Durg 490023'],
   },
   {
     icon: MapPin,
@@ -43,7 +43,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: 'Talk to an Expert',
-    details: [`${CONTACT.phoneDisplay} (Office)`, `${CONTACT.phoneDisplay} (Sanjeev Chaudhary)`, `${CONTACT.secondaryPhoneDisplay} (Priyanshu Chaudhary)`],
+    details: [`${CONTACT.phoneDisplay} (Office & WhatsApp)`],
   },
   {
     icon: Mail,
@@ -158,7 +158,7 @@ const ContactSection = ({ showGallery = true }: ContactSectionProps) => {
               "streetAddress": "Shop No. 106, Satya Shanti Complex, Near Amantran Hotel",
               "addressLocality": "Supela",
               "addressRegion": "Chhattisgarh",
-              "postalCode": "490021",
+              "postalCode": "490023",
               "addressCountry": "IN"
             },
             "department": [
@@ -169,7 +169,7 @@ const ContactSection = ({ showGallery = true }: ContactSectionProps) => {
                   "@type": "PostalAddress",
                   "streetAddress": "GE Road, In Front of Petrol Pump",
                   "addressLocality": "Bhilai-3, Durg",
-                  "postalCode": "490021",
+                  "postalCode": "490023",
                   "addressCountry": "IN"
                 }
               },

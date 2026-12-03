@@ -52,7 +52,7 @@ const Contact = () => {
                                 "streetAddress": "Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela",
                                 "addressLocality": "Durg",
                                 "addressRegion": "Chhattisgarh",
-                                "postalCode": "490021",
+                                "postalCode": "490023",
                                 "addressCountry": "IN"
                             },
                             "department": [
@@ -65,7 +65,7 @@ const Contact = () => {
                                         "streetAddress": "GE Road, In Front of Petrol Pump",
                                         "addressLocality": "Bhilai-3, Durg",
                                         "addressRegion": "Chhattisgarh",
-                                        "postalCode": "490021",
+                                        "postalCode": "490023",
                                         "addressCountry": "IN"
                                     }
                                 },
@@ -196,7 +196,7 @@ const Contact = () => {
                                             <span className="text-xl">🏢</span>
                                             <div>
                                                 <span className="block font-bold text-foreground">Main Office (Rudraksh Safar)</span>
-                                                <span className="text-muted-foreground text-sm block">Shop No. 106, Satya Shanti Complex,<br />Near Amantran Hotel, Supela, Chhattisgarh 490021</span>
+                                                <span className="text-muted-foreground text-sm block">Shop No. 106, Satya Shanti Complex,<br />Near Amantran Hotel, Supela, Chhattisgarh 490023</span>
                                                 <span className="text-primary text-sm font-semibold block mt-1">{CONTACT.phoneDisplay}</span>
                                             </div>
                                         </div>
@@ -207,7 +207,7 @@ const Contact = () => {
                                             <span className="text-xl">🏬</span>
                                             <div>
                                                 <span className="block font-bold text-foreground">Associate Office (Sanjeev Enterprises)</span>
-                                                <span className="text-muted-foreground text-sm block">GE Road, In Front of Petrol Pump,<br />Bhilai-3, Durg, Chhattisgarh 490021</span>
+                                                <span className="text-muted-foreground text-sm block">GE Road, In Front of Petrol Pump,<br />Bhilai-3, Durg, Chhattisgarh 490023</span>
                                                 <span className="text-primary text-sm font-semibold block mt-1">{CONTACT.phoneDisplay}</span>
                                             </div>
                                         </div>

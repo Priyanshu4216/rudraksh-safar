@@ -63,7 +63,7 @@ const ManaliKasolCitySilo: React.FC<ManaliKasolCitySiloProps> = ({ forcedCityKey
 
   const city: CitySiloData = getManaliCitySilo(resolvedKey) || MANALI_KASOL_SILO_DATA.bhilai;
   const officialPdfUrl = '/Pdf/Rudraksh_Safar_Manali_Kasol_5999.pdf';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const [bookingModalOpen, setBookingModalOpen] = useState(false);
   const [formData, setFormData] = useState({
@@ -77,7 +77,7 @@ const ManaliKasolCitySilo: React.FC<ManaliKasolCitySiloProps> = ({ forcedCityKey
 
   const whatsappUrl = (customMsg?: string) => {
     const text = customMsg || `Hello Rudraksh Safar, I am from ${city.cityName} and interested in the Manali × Kasol Strangers Trip (₹5,999). Please share train/flight transit guidance and batch availability.`;
-    return `https://wa.me/91${contactPhone}?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(text)}`;
   };
 
   const handleFormSubmit = (e: React.FormEvent) => {
@@ -90,7 +90,7 @@ const ManaliKasolCitySilo: React.FC<ManaliKasolCitySiloProps> = ({ forcedCityKey
       `• *No. of Travellers:* ${formData.travelers}\n` +
       (formData.notes ? `• *Note:* ${formData.notes}\n` : '') +
       `Please confirm seat & transit coordination.`;
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(message)}`, '_blank');
     setBookingModalOpen(false);
   };
 

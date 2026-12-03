@@ -27,7 +27,7 @@ import { CONTACT } from '@/config/contact';
 
 const TravelInsurance = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/travel-services/travel-insurance';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -43,7 +43,7 @@ const TravelInsurance = () => {
     'provider': {
       '@type': 'TravelAgency',
       'name': 'Rudraksh Safar',
-      'telephone': `${CONTACT.secondaryPhoneE164}`,
+      'telephone': `${CONTACT.phoneE164}`,
       'url': 'https://rudrakshsafar.com'
     },
     'description': 'Comprehensive international and domestic travel insurance plans for Indian travelers. Cashless hospitalization abroad, Schengen €30,000 visa compliance, flight delay, baggage loss, and emergency medical evacuation.'
@@ -269,7 +269,7 @@ const TravelInsurance = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
+              href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(
                 'Hello Rudraksh Safar, I need travel insurance for my upcoming trip. Please share quotes and plan details.'
               )}`}
               target="_blank"
@@ -281,7 +281,7 @@ const TravelInsurance = () => {
             </a>
             <a href={`tel:+91${contactPhone}`}>
               <Button variant="outline" className="border-slate-700 text-slate-200 hover:bg-slate-800">
-                <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.secondaryPhoneCompact}
+                <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.phoneE164}
               </Button>
             </a>
           </div>

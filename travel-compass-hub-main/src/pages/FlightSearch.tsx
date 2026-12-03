@@ -51,6 +51,7 @@ const FlightSearch = () => {
           background: '#0f172a',
         }}
       >
+        <h1 className="sr-only">Search Cheap Flights from Raipur, Bhilai &amp; India — Rudraksh Safar</h1>
         {/* Search form renders here */}
         <div id="tpwl-search" />
 

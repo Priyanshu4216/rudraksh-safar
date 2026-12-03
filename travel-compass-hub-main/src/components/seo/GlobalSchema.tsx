@@ -30,7 +30,7 @@ const GlobalSchema = () => {
                 "streetAddress": "Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela",
                 "addressLocality": "Bhilai",
                 "addressRegion": "Chhattisgarh",
-                "postalCode": "490021",
+                "postalCode": "490023",
                 "addressCountry": "IN"
             },
             "geo": {

@@ -63,7 +63,7 @@ const TravelAgentBhilai = () => {
             "streetAddress": "Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3",
             "addressLocality": "Durg",
             "addressRegion": "Chhattisgarh",
-            "postalCode": "490021",
+            "postalCode": "490023",
             "addressCountry": "IN"
         },
     "geo": {
@@ -677,7 +677,7 @@ const TravelAgentBhilai = () => {
                     </div>
                     <div>
                       <h3 className="font-semibold text-lg">Address</h3>
-                      <p className="text-muted-foreground">GE Road, In Front of Petrol Pump, Bhilai 3<br />(Near SBI Branch), Chhattisgarh 490021</p>
+                      <p className="text-muted-foreground">GE Road, In Front of Petrol Pump, Bhilai 3<br />(Near SBI Branch), Chhattisgarh 490023</p>
                     </div>
                   </div>
 

@@ -412,7 +412,7 @@ function buildManaliCitySilo(cityName: string, key: string, state: StateSiloConf
     localOfficeSupport: {
       location: `Rudraksh Safar Pan-India Coordination Desk (Serving ${cityName}, ${state.nameEn})`,
       supportNote: `Instant WhatsApp trip planning, train/flight sync, and verified booking vouchers for ${cityName} travellers.`,
-      contactNumber: `${CONTACT.secondaryPhoneCompact}`
+      contactNumber: `${CONTACT.phoneE164}`
     },
     localFaqs: [
       {

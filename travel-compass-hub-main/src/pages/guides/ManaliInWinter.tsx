@@ -28,7 +28,7 @@ import { CONTACT } from '@/config/contact';
 
 const ManaliInWinter = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/manali-in-winter';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -259,7 +259,7 @@ const ManaliInWinter = () => {
                 </Button>
               </Link>
               <a
-                href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am planning a winter trip to Manali. Please share details and batch availability.')}`}
+                href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent('Hello Rudraksh Safar, I am planning a winter trip to Manali. Please share details and batch availability.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
               >

@@ -38,7 +38,7 @@ const ManaliKasolStateSilo: React.FC = () => {
   const stateCities = getManaliCitiesForState(state.slug, state.nameEn);
   const canonicalUrl = `https://rudrakshsafar.com/manali-kasol-strangers-trip/state/${state.slug}`;
   const officialPdfUrl = '/Pdf/Rudraksh_Safar_Manali_Kasol_5999.pdf';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const [groupSize, setGroupSize] = useState('1');
 
@@ -96,7 +96,7 @@ const ManaliKasolStateSilo: React.FC = () => {
   const handleWhatsAppEnquiry = (e: React.FormEvent) => {
     e.preventDefault();
     const msg = `Hello Rudraksh Safar, I am from ${state.nameEn} and want to book the Manali × Kasol Strangers Trip (₹5,999) for ${groupSize} person(s). Please share train/flight guidance and upcoming Friday batch slots.`;
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(msg)}`, '_blank');
+    window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(msg)}`, '_blank');
   };
 
   return (

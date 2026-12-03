@@ -534,9 +534,9 @@ export function formatItineraryForSharing(itinerary: GeneratedItinerary, trip: T
     (itinerary.costEstimator?.excludes || []).forEach(exc => out += `  ✗ ${exc}\n`);
 
     out += `\n📞 CONTACT RUDRAKSH SAFAR:\n`;
-    out += `Main Office: Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai, CG - 490021\n`;
-    out += `Associate Office: Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3, Durg 490021\n`;
-    out += `Phone: {CONTACT.phoneDisplay} (Office) | {CONTACT.phoneDisplay} (Sanjeev Chaudhary) | {CONTACT.secondaryPhoneDisplay} (Priyanshu Chaudhary)\n`;
+    out += `Main Office: Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela, Bhilai, CG - 490023\n`;
+    out += `Associate Office: Sanjeev Enterprises, GE Road, In Front of Petrol Pump, Bhilai-3, Durg 490023\n`;
+    out += `Phone: {CONTACT.phoneDisplay} (Office) | {CONTACT.phoneDisplay} (Sanjeev Chaudhary) | {CONTACT.phoneDisplay} (Priyanshu Chaudhary)\n`;
     out += `Email: rudrakshsafar@gmail.com | Web: https://rudrakshsafar.com\n`;
 
     return out;

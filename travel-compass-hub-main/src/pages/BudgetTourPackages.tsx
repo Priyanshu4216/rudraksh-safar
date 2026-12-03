@@ -50,7 +50,7 @@ const BudgetTourPackages = () => {
                 <title>Best Budget Tour Packages | Affordable Holidays | Rudraksh Safar</title>
                 <meta name="description" content="Plan affordable holidays with our premium budget tour packages. Discover cost-effective, transparent trips to Goa, Himachal, Thailand, and Dubai. Book today!" />
                 <meta name="keywords" content="budget tour packages, cheap holiday packages from india, low cost tour packages, affordable travel deals, budget international trips" />
-                <link rel="canonical" href="https://rudrakshsafar.com/BudgetTourPackages" />
+                <link rel="canonical" href="https://rudrakshsafar.com/budget-tour-packages" />
                 <script type="application/ld+json">
                     {JSON.stringify({
                         "@context": "https://schema.org",

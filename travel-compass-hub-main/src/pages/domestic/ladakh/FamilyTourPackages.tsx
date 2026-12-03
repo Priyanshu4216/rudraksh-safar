@@ -5,7 +5,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import Breadcrumbs from '@/components/seo/Breadcrumbs';
-import { CheckCircle2, AlertTriangle, ShieldCheck, HeartPulse, Navigation, Building, Calendar, ThermometerSnowflake, FileText, XCircle, Info, Plane, Bus, Coffee, Moon, Sun, Download, FileQuestion, Users, Baby, HandHeart } from 'lucide-react';
+import { waGenericHref } from '@/config/contact';
+import { CheckCircle2, AlertTriangle, ShieldCheck, HeartPulse, Navigation, Building, Calendar, ThermometerSnowflake, FileText, XCircle, Info, Plane, Bus, Coffee, Moon, Sun, Download, FileQuestion, Users, Baby, HandHeart, Truck, Clock } from 'lucide-react';
 
 const FamilyTourPackages = () => {
     return (
@@ -93,7 +94,7 @@ const FamilyTourPackages = () => {
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
                         <Link to="#itinerary" className="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-700 transition shadow-lg text-lg">View Itineraries</Link>
-                        <a href="https://wa.me/91XXXXXXXXXX" className="bg-green-500 text-white px-8 py-4 rounded-xl font-bold hover:bg-green-600 transition shadow-lg text-lg">Talk to a Family Planner</a>
+                        <a href={waGenericHref()} target="_blank" rel="noopener noreferrer" className="bg-green-500 text-white px-8 py-4 rounded-xl font-bold hover:bg-green-600 transition shadow-lg text-lg">Talk to a Family Planner</a>
                     </div>
                 </div>
             </section>
@@ -499,7 +500,7 @@ const FamilyTourPackages = () => {
 
             {/* CONVERSION ELEMENTS: Sticky Mobile CTA */}
             <div className="fixed bottom-0 left-0 right-0 bg-white border-t p-4 z-40 md:hidden flex gap-4 shadow-[0_-4px_10px_-1px_rgba(0,0,0,0.1)]">
-                <a href="https://wa.me/91XXXXXXXXXX" className="flex-1 bg-green-500 text-white text-center py-3 rounded-lg font-bold">WhatsApp</a>
+                <a href={waGenericHref()} target="_blank" rel="noopener noreferrer" className="flex-1 bg-green-500 text-white text-center py-3 rounded-lg font-bold">WhatsApp</a>
                 <Link to="/contact" className="flex-1 bg-blue-600 text-white text-center py-3 rounded-lg font-bold">Get Custom Price</Link>
             </div>
 

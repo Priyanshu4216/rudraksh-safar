@@ -61,10 +61,10 @@ const ManaliKasolStrangersTrip = () => {
   });
 
   const officialPdfUrl = '/Pdf/Rudraksh_Safar_Manali_Kasol_5999.pdf';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
   const whatsappUrl = (customMsg?: string) => {
     const text = customMsg || `Hello Rudraksh Safar, I am interested in the Manali × Kasol Strangers Trip (₹5,999). I am traveling from ${activeCityTab.toUpperCase()}. Please share upcoming batch dates and seat availability.`;
-    return `https://wa.me/91${contactPhone}?text=${encodeURIComponent(text)}`;
+    return `https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(text)}`;
   };
 
   const handleFormSubmit = (e: React.FormEvent) => {
@@ -77,7 +77,7 @@ const ManaliKasolStrangersTrip = () => {
       `• *No. of Travellers:* ${formData.travelers}\n` +
       (formData.notes ? `• *Note:* ${formData.notes}\n` : '') +
       `Please confirm seat availability.`;
-    window.open(`https://wa.me/91${contactPhone}?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(message)}`, '_blank');
     setBookingModalOpen(false);
   };
 
@@ -220,14 +220,14 @@ const ManaliKasolStrangersTrip = () => {
         'provider': {
           '@type': 'TravelAgency',
           'name': 'Rudraksh Safar',
-          'telephone': `${CONTACT.secondaryPhoneE164}`,
+          'telephone': `${CONTACT.phoneE164}`,
           'url': 'https://rudrakshsafar.com',
           'address': {
             '@type': 'PostalAddress',
             'streetAddress': 'GE Road, Bhilai 3',
             'addressLocality': 'Bhilai',
             'addressRegion': 'Chhattisgarh',
-            'postalCode': '490021',
+            'postalCode': '490023',
             'addressCountry': 'IN'
           }
         },
@@ -389,7 +389,7 @@ const ManaliKasolStrangersTrip = () => {
         <title>Manali × Kasol The Strangers Trip ₹5,999 | 5N/6D Social Group Tour | Rudraksh Safar</title>
         <meta
           name="description"
-          content={`Come Solo. Meet Your Squad. Book 5N/6D Manali × Kasol Strangers Trip for ₹5,999 with AC Tempo Traveller, Kasol riverside camp, Solang Valley & bonfire. Special transit assistance from Bhilai, Raipur & Durg! Call ${CONTACT.secondaryPhoneCompact}.`}
+          content={`Come Solo. Meet Your Squad. Book 5N/6D Manali × Kasol Strangers Trip for ₹5,999 with AC Tempo Traveller, Kasol riverside camp, Solang Valley & bonfire. Special transit assistance from Bhilai, Raipur & Durg! Call ${CONTACT.phoneE164}.`}
         />
         <meta
           name="keywords"
@@ -411,7 +411,7 @@ const ManaliKasolStrangersTrip = () => {
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Manali × Kasol The Strangers Trip ₹5,999 | Rudraksh Safar" />
-        <meta name="twitter:description" content={`Come Solo. Meet Your Squad. Join our 5N/6D social group trip to Manali & Kasol. Special booking assistance from Bhilai, Raipur & Durg. Call ${CONTACT.secondaryPhoneCompact}.`} />
+        <meta name="twitter:description" content={`Come Solo. Meet Your Squad. Join our 5N/6D social group trip to Manali & Kasol. Special booking assistance from Bhilai, Raipur & Durg. Call ${CONTACT.phoneE164}.`} />
         <meta name="twitter:image" content="https://images.unsplash.com/photo-1626621341476-3b37d7a9693c?q=80&w=1200" />
         
         {/* Geo Tags for Local SEO */}
@@ -434,7 +434,7 @@ const ManaliKasolStrangersTrip = () => {
         </span>
         <span>Delhi Departures Every Friday | Dedicated Transit Sync for Travellers from <strong>Bhilai</strong>, <strong>Raipur</strong> &amp; <strong>Durg</strong>!</span>
         <a href={`tel:${contactPhone}`} className="underline font-bold hover:text-amber-100 ml-1 inline-flex items-center gap-1">
-          <Phone className="w-3 h-3 inline" /> Call {CONTACT.secondaryPhoneCompact}
+          <Phone className="w-3 h-3 inline" /> Call {CONTACT.phoneE164}
         </a>
       </div>
 
@@ -605,7 +605,7 @@ const ManaliKasolStrangersTrip = () => {
                     className="w-full inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-amber-300 font-bold py-2.5 px-4 rounded-lg border border-slate-700 transition text-sm"
                   >
                     <Phone className="w-4 h-4 text-amber-400" />
-                    Call Us: {CONTACT.secondaryPhoneCompact}
+                    Call Us: {CONTACT.phoneE164}
                   </a>
                 </div>
               </div>
@@ -1811,7 +1811,7 @@ const ManaliKasolStrangersTrip = () => {
             <div className="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
               <span>Rudraksh Safar • Registered Travel Agency • GST: 22AGBPC7350G1ZZ</span>
               <a href={`tel:${contactPhone}`} className="text-amber-600 font-bold hover:underline">
-                Direct Helpdesk: {CONTACT.secondaryPhoneCompact}
+                Direct Helpdesk: {CONTACT.phoneE164}
               </a>
             </div>
           </div>
@@ -1848,7 +1848,7 @@ const ManaliKasolStrangersTrip = () => {
               className="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3.5 rounded-lg border border-slate-600 transition"
             >
               <Phone className="w-5 h-5 text-amber-400" />
-              Call {CONTACT.secondaryPhoneCompact}
+              Call {CONTACT.phoneE164}
             </a>
 
             <a
@@ -1938,7 +1938,7 @@ const ManaliKasolStrangersTrip = () => {
                 <input
                   type="tel"
                   required
-                  placeholder={`e.g. ${CONTACT.secondaryPhoneCompact}`}
+                  placeholder={`e.g. ${CONTACT.phoneE164}`}
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                   className="w-full text-sm px-3.5 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-amber-500"
@@ -2001,7 +2001,7 @@ const ManaliKasolStrangersTrip = () => {
                 <p className="text-xs text-slate-500">
                   Prefer direct phone conversation? <br />
                   <a href={`tel:${contactPhone}`} className="text-amber-600 font-bold hover:underline">
-                    Call {CONTACT.secondaryPhoneCompact} directly
+                    Call {CONTACT.phoneE164} directly
                   </a>
                 </p>
               </div>
@@ -2068,7 +2068,7 @@ const ManaliKasolStrangersTrip = () => {
         </div>
         <div className="flex items-center gap-2">
           <a
-            href={`tel:${CONTACT.secondaryPhoneCompact}`}
+            href={`tel:${CONTACT.phoneE164}`}
             className="p-2.5 rounded-lg bg-slate-800 text-slate-200 border border-slate-700 hover:bg-slate-700 transition"
             aria-label="Call Trip Advisor"
           >

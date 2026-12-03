@@ -301,7 +301,7 @@ const PilgrimagePackages = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
+              href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(
                 'Hello Rudraksh Safar, I want to book a pilgrimage tour package. Please share itinerary details and quotes.'
               )}`}
               target="_blank"

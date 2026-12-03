@@ -30,7 +30,7 @@ import { CONTACT } from '@/config/contact';
 
 const RajasthanMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/domestic-tours/rajasthan';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -338,7 +338,7 @@ const RajasthanMaster = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
-              href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent(
+              href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent(
                 'Hello Rudraksh Safar, I want to book a Rajasthan tour package. Please share itinerary details and quotes.'
               )}`}
               target="_blank"
@@ -350,7 +350,7 @@ const RajasthanMaster = () => {
             </a>
             <a href={`tel:+91${contactPhone}`}>
               <Button variant="outline" className="border-slate-700 text-slate-200 hover:bg-slate-800">
-                <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.secondaryPhoneCompact}
+                <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.phoneE164}
               </Button>
             </a>
           </div>

@@ -28,7 +28,7 @@ import { CONTACT } from '@/config/contact';
 
 const HaridwarRishikeshMaster = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/domestic-tours/haridwar-rishikesh';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },
@@ -46,7 +46,7 @@ const HaridwarRishikeshMaster = () => {
     'provider': {
       '@type': 'TravelAgency',
       'name': 'Rudraksh Safar',
-      'telephone': `${CONTACT.secondaryPhoneE164}`,
+      'telephone': `${CONTACT.phoneE164}`,
       'url': 'https://rudrakshsafar.com'
     }
   };
@@ -180,7 +180,7 @@ const HaridwarRishikeshMaster = () => {
                 </CardContent>
                 <div className="p-6 pt-0">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Haridwar Spiritual Darshan (2N/3D) package. Please share dates and pricing.')}`}
+                    href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Haridwar Spiritual Darshan (2N/3D) package. Please share dates and pricing.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -212,7 +212,7 @@ const HaridwarRishikeshMaster = () => {
                 </CardContent>
                 <div className="p-6 pt-0">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Haridwar & Rishikesh Combo (3N/4D) package. Please share details.')}`}
+                    href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Haridwar & Rishikesh Combo (3N/4D) package. Please share details.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -241,7 +241,7 @@ const HaridwarRishikeshMaster = () => {
                 </CardContent>
                 <div className="p-6 pt-0">
                   <a
-                    href={`https://wa.me/91${contactPhone}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Rishikesh Adventure & Camping (4N/5D) package. Please share itinerary.')}`}
+                    href={`https://wa.me/${CONTACT.whatsappDigits}?text=${encodeURIComponent('Hello Rudraksh Safar, I am interested in the Rishikesh Adventure & Camping (4N/5D) package. Please share itinerary.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -296,7 +296,7 @@ const HaridwarRishikeshMaster = () => {
             <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <a href={`tel:${contactPhone}`}>
                 <Button className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-6 py-2.5">
-                  <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.secondaryPhoneCompact}
+                  <Phone className="w-4 h-4 mr-2" /> Call {CONTACT.phoneE164}
                 </Button>
               </a>
               <Link to="/kumbh-mela-2027">

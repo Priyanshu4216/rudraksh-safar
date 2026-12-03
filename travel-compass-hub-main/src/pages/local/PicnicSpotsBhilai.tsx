@@ -560,7 +560,7 @@ const PicnicSpotsBhilai = () => {
           streetAddress: 'GE Road, Bhilai-3',
           addressLocality: 'Durg',
           addressRegion: 'Chhattisgarh',
-          postalCode: '490021',
+          postalCode: '490023',
           addressCountry: 'IN',
         },
         aggregateRating: {

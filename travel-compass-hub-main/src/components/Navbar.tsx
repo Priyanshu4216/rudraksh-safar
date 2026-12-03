@@ -169,10 +169,6 @@ const Navbar = forwardRef<HTMLElement>((_, ref) => {
               Planners Online · Call{' '}
               <a href={`tel:${CONTACT.phoneE164}`} className="font-bold underline hover:text-amber-200">
                 {CONTACT.phoneDisplay}
-              </a>{' '}
-              /{' '}
-              <a href={`tel:${CONTACT.secondaryPhoneE164}`} className="font-bold underline hover:text-amber-200">
-                {CONTACT.secondaryPhoneDisplay}
               </a>
             </span>
           </div>
@@ -475,7 +471,7 @@ const Navbar = forwardRef<HTMLElement>((_, ref) => {
             {/* Mobile Quick Contacts Footer */}
             <div className="pt-4 mt-3 border-t border-white/10 flex items-center justify-between gap-3">
               <a
-                href={`https://wa.me/91${CONTACT.secondaryPhoneCompact}?text=Hi%20Rudraksh%20Safar%2C%20I%20would%20like%20to%20plan%20a%20trip.`}
+                href={`https://wa.me/${CONTACT.whatsappDigits}?text=Hi%20Rudraksh%20Safar%2C%20I%20would%20like%20to%20plan%20a%20trip.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-md transition-colors"
@@ -484,7 +480,7 @@ const Navbar = forwardRef<HTMLElement>((_, ref) => {
                 <span>WhatsApp</span>
               </a>
               <a
-                href={`tel:${CONTACT.secondaryPhoneE164}`}
+                href={`tel:${CONTACT.phoneE164}`}
                 className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-white/15 hover:bg-white/20 text-white font-bold text-xs border border-white/20 transition-colors"
               >
                 <Phone className="w-4 h-4" />

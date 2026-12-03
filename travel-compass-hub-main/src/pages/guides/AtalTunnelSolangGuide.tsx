@@ -27,7 +27,7 @@ import { CONTACT } from '@/config/contact';
 
 const AtalTunnelSolangGuide = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/atal-tunnel-solang-guide';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },

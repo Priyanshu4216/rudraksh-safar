@@ -219,7 +219,7 @@ const InternationalPackages = () => {
           '@type': 'PostalAddress',
           addressLocality: 'Bhilai',
           addressRegion: 'Chhattisgarh',
-          postalCode: '490021',
+          postalCode: '490023',
           addressCountry: 'IN',
         },
       },

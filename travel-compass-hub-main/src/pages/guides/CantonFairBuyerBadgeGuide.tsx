@@ -27,7 +27,7 @@ import { CONTACT } from '@/config/contact';
 
 const CantonFairBuyerBadgeGuide = () => {
   const canonicalUrl = 'https://rudrakshsafar.com/guides/canton-fair-buyer-registration-guide';
-  const contactPhone = `${CONTACT.secondaryPhoneCompact}`;
+  const contactPhone = `${CONTACT.phoneE164}`;
 
   const breadcrumbs = [
     { label: 'Home', path: '/' },

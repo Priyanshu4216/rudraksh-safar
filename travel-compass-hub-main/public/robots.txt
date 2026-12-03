@@ -1,7 +1,6 @@
 # Robots.txt for Rudraksh Safar
 # Best Travel Agency in Bhilai, Chhattisgarh
 # https://rudrakshsafar.com
-# Updated: February 2026
 
 # ---------------------------------------------------------------------------
 # 1. Major Search Engines (No Crawl-delay)
@@ -53,6 +52,12 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: ClaudeBot
 Allow: /
 
@@ -90,11 +95,15 @@ User-agent: *
 Allow: /
 
 Disallow: /admin/
+Disallow: /api/
+Disallow: /cart/
+Disallow: /thank-you
 Disallow: /private/
 Disallow: /src/
 Disallow: /node_modules/
 Disallow: /*.json$
 Disallow: /*.map$
+Disallow: /*?utm_
 Disallow: /*?filter=
 Disallow: /*?sort=
 Disallow: /*?order=
@@ -102,7 +111,6 @@ Disallow: /search
 Disallow: /search/
 
 # ---------------------------------------------------------------------------
-# 5. Sitemap & Host
+# 5. Sitemap
 # ---------------------------------------------------------------------------
 Sitemap: https://rudrakshsafar.com/sitemap.xml
-Host: https://rudrakshsafar.com

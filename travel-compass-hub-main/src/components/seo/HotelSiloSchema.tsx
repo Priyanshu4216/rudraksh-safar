@@ -83,7 +83,7 @@ export const HotelSiloSchema: React.FC<HotelSiloSchemaProps> = ({
         streetAddress: 'GE Road, In Front of Petrol Pump, Bhilai-3',
         addressLocality: 'Durg',
         addressRegion: 'Chhattisgarh',
-        postalCode: '490021',
+        postalCode: '490023',
         addressCountry: 'IN',
       },
       sameAs: [

@@ -79,7 +79,7 @@ export const HOTEL_NAP = {
   whatsappHref: `https://wa.me/${CONTACT.whatsappDigits}?text=Hello%20Rudraksh%20Safar%2C%20I%20need%20help%20booking%20a%20hotel.`,
   email: 'rudrakshsafar@gmail.com',
   gstin: '22AGBPC7350G1ZZ',
-  officeAddress: 'GE Road, In Front of Petrol Pump, Bhilai-3, Durg, Chhattisgarh 490021',
+  officeAddress: 'GE Road, In Front of Petrol Pump, Bhilai-3, Durg, Chhattisgarh 490023',
 };
 
 export const HOTEL_STATES: Record<string, HotelStateData> = {

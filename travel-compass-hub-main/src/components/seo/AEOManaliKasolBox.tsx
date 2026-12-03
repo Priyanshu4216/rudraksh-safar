@@ -48,13 +48,13 @@ export const AEOManaliKasolBox: React.FC<AEOManaliKasolBoxProps> = ({
       'seller': {
         '@type': 'TravelAgency',
         'name': 'Rudraksh Safar',
-        'telephone': `${CONTACT.secondaryPhoneE164}`,
+        'telephone': `${CONTACT.phoneE164}`,
         'address': {
           '@type': 'PostalAddress',
           'streetAddress': 'GE Road, In Front of Petrol Pump, Bhilai 3',
           'addressLocality': 'Bhilai',
           'addressRegion': 'Chhattisgarh',
-          'postalCode': '490021',
+          'postalCode': '490023',
           'addressCountry': 'IN'
         }
       }
@@ -63,7 +63,7 @@ export const AEOManaliKasolBox: React.FC<AEOManaliKasolBoxProps> = ({
       '@type': 'TravelAgency',
       'name': 'Rudraksh Safar',
       'taxID': '22AGBPC7350G1ZZ',
-      'telephone': `${CONTACT.secondaryPhoneE164}`,
+      'telephone': `${CONTACT.phoneE164}`,
       'url': 'https://rudrakshsafar.com'
     },
     'speakable': {
@@ -107,7 +107,7 @@ export const AEOManaliKasolBox: React.FC<AEOManaliKasolBoxProps> = ({
           <p className="text-xs sm:text-sm text-slate-600">
             For travellers from <strong>{cityName}</strong>, Rudraksh Safar provides complete train and flight synchronization 
             (including direct Superfast trains from Bhilai/Durg/Raipur/Bilaspur/Rajnandgaon to Delhi) and connects local travellers in a 
-            dedicated WhatsApp group before departure. Contact helpline: <strong>{CONTACT.secondaryPhoneCompact}</strong>.
+            dedicated WhatsApp group before departure. Contact helpline: <strong>{CONTACT.phoneE164}</strong>.
           </p>
         </div>
 
@@ -213,7 +213,7 @@ export const AEOManaliKasolBox: React.FC<AEOManaliKasolBoxProps> = ({
               <div>
                 <strong className="text-slate-100 block">Direct Telephonic Support</strong>
                 <p className="text-slate-400 text-xs mt-0.5">
-                  Speak directly with a mountain coordinator at <a href={`tel:${CONTACT.secondaryPhoneCompact}`} className="text-amber-400 font-bold hover:underline">{CONTACT.secondaryPhoneCompact}</a> without robotic IVR delays.
+                  Speak directly with a mountain coordinator at <a href={`tel:${CONTACT.phoneE164}`} className="text-amber-400 font-bold hover:underline">{CONTACT.phoneE164}</a> without robotic IVR delays.
                 </p>
               </div>
             </div>
