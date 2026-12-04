@@ -75,7 +75,7 @@ const server = app.listen(3000, async () => {
           });
 
           const url = `http://localhost:3000${route}`;
-          await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+          try { await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 }); } catch { await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 }); }
 
           // Wait for React lazy route + Helmet to replace loader shell
           await page.waitForFunction(

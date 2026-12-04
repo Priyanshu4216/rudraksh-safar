@@ -36,8 +36,15 @@ export const ManaliCityLinksSection: React.FC<ManaliCityLinksSectionProps> = ({
       return getManaliCitiesForState(activeState.slug, activeState.nameEn);
     }
 
-    // Default: Priority 5 + Top Metro Cities (first 75)
-    return ALL_MANALI_CITIES.slice(0, 75);
+    const prioritySet = new Set([
+      'bhilai', 'raipur', 'durg', 'bilaspur', 'rajnandgaon',
+      'delhi', 'chandigarh', 'mumbai', 'pune', 'bangalore', 'bengaluru', 'hyderabad',
+      'chennai', 'kolkata', 'jaipur', 'lucknow', 'indore', 'bhopal', 'nagpur',
+      'patna', 'agra', 'dehradun', 'ahmedabad', 'surat', 'varanasi'
+    ]);
+    const priorityCities = ALL_MANALI_CITIES.filter(c => prioritySet.has(c.cityKey));
+    const rest = ALL_MANALI_CITIES.filter(c => !prioritySet.has(c.cityKey)).slice(0, 50);
+    return [...priorityCities, ...rest];
   }, [searchQuery, activeState]);
 
   return (

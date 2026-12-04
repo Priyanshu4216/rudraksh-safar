@@ -46,8 +46,16 @@ export const KumbhCityLinksSection: React.FC<KumbhCityLinksSectionProps> = ({
       return getCitiesForState(activeState, ALL_KUMBH_CITIES);
     }
 
-    // Default: Top 75 ranked cities across India
-    return ALL_KUMBH_CITIES.slice(0, 75);
+    const prioritySlugs = new Set([
+      'from-raipur', 'from-bhilai', 'from-durg', 'from-bilaspur', 'from-rajnandgaon',
+      'from-delhi', 'from-chandigarh', 'from-mumbai', 'from-pune', 'from-bangalore', 'from-bengaluru',
+      'from-hyderabad', 'from-chennai', 'from-kolkata', 'from-jaipur', 'from-lucknow', 'from-indore',
+      'from-bhopal', 'from-nagpur', 'from-patna', 'from-agra', 'from-dehradun', 'from-ahmedabad',
+      'from-surat', 'from-varanasi'
+    ]);
+    const priorityCities = ALL_KUMBH_CITIES.filter(c => prioritySlugs.has(c.slug));
+    const rest = ALL_KUMBH_CITIES.filter(c => !prioritySlugs.has(c.slug)).slice(0, 50);
+    return [...priorityCities, ...rest];
   }, [searchQuery, activeState]);
 
   if (isNashik) {

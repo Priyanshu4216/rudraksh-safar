@@ -1,4 +1,6 @@
 import React from 'react';
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { DOMESTIC_SILO_LINKS } from '@/data/siloLinks';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
@@ -321,6 +323,7 @@ const PilgrimagePackages = () => {
       </main>
 
       <FloatingWhatsApp />
+            <SiloLinksSection title="Explore More Domestic & Pilgrimage Routes" links={DOMESTIC_SILO_LINKS} />
       <Footer />
     </div>
   );

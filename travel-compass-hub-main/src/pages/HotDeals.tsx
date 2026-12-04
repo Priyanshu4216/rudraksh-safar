@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { INTL_SILO_LINKS, THAILAND_SILO_LINKS } from '@/data/siloLinks';
 import { Link } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -830,7 +832,9 @@ const HotDeals = () => {
           </AnimatedSection>
         </section>
 
-        <Footer />
+              <SiloLinksSection title="Explore International Packages & Visas" links={INTL_SILO_LINKS} />
+      <SiloLinksSection title="Thailand Travel Guides & Attractions" links={THAILAND_SILO_LINKS} />
+      <Footer />
         <FloatingWhatsApp />
       </main>
     </>

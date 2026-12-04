@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { INTL_SILO_LINKS, THAILAND_SILO_LINKS } from '@/data/siloLinks';
 import { Link } from 'react-router-dom';
 import { FileText, ArrowRight, Globe, Clock, CheckCircle, ShieldCheck, Briefcase, Phone, Plane, BookOpen, Shield, CreditCard, Map } from 'lucide-react';
 import Navbar from '@/components/Navbar';
@@ -116,6 +118,8 @@ const VisaGuide: React.FC = () => {
         </div>
       </main>
 
+            <SiloLinksSection title="Explore Country Visas & International Tours" links={INTL_SILO_LINKS} />
+      <SiloLinksSection title="Thailand Travel Guides & Attractions" links={THAILAND_SILO_LINKS} />
       <Footer />
       <FloatingWhatsApp />
     </>

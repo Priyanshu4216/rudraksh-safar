@@ -548,17 +548,6 @@ const App = () => (
                     <Route path="/destinations/uae" element={<UAEHub />} />
 
                     {/* Where To Go Destinations Fallbacks (Redirect to existing master/package pages) */}
-                    <Route path="/destinations/spiti-valley" element={<Navigate to="/spiti-valley-tour-package" replace />} />
-                    <Route path="/destinations/manali" element={<Navigate to="/domestic-tours/manali" replace />} />
-                    <Route path="/destinations/gulmarg" element={<Navigate to="/domestic-tours/kashmir" replace />} />
-                    <Route path="/destinations/chitkul" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/destinations/kalpa" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/destinations/jibhi" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/destinations/andaman" element={<Navigate to="/domestic-tours/andaman" replace />} />
-                    <Route path="/destinations/gokarna" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/destinations/lakshadweep" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/destinations/hanle" element={<Navigate to="/domestic-tours/ladakh" replace />} />
-                    <Route path="/destinations/chadar-trek" element={<Navigate to="/domestic-tours/ladakh" replace />} />
 
                     {/* UAE Missing Attractions Fallback */}
                     <Route path="/destinations/uae/:cityId" element={<Navigate to="/destinations/uae" replace />} />
@@ -696,18 +685,13 @@ const App = () => (
                     <Route path="/visa/malaysia" element={<MalaysiaVisa />} />
                     <Route path="/travel-services/cab-rental" element={<CabRental />} />
                     <Route path="/travel-services/cruise-booking" element={<CruiseBooking />} />
-                    <Route path="/cruise-booking" element={<Navigate to="/travel-services/cruise-booking" replace />} />
-                    <Route path="/visa-guide" element={<Navigate to="/travel-services/visa-assistance" replace />} />
                     <Route path="/visa" element={<VisaGuide />} />
-                    <Route path="/cab-rental" element={<Navigate to="/travel-services/cab-rental" replace />} />
-                    <Route path="/hotel-booking" element={<Navigate to="/travel-services/hotel-booking" replace />} />
 
                     <Route path="/how-it-works" element={<HowItWorks />} />
                     <Route path="/travel-documents" element={<TravelDocuments />} />
                     <Route path="/travel-safety" element={<TravelSafety />} />
                     <Route path="/travel-inspiration" element={<TravelInspiration />} />
                     <Route path="/about-rudraksh-safar" element={<AboutUs />} />
-                    <Route path="/about-us" element={<Navigate to="/about-rudraksh-safar" replace />} />
                     <Route path="/about/why-rudraksh-safar" element={<WhyRudrakshSafar />} />
                     <Route path="/travel-guide-from-bhilai" element={<TravelGuideBhilai />} />
                     <Route path="/legal-disclaimer" element={<LegalDisclaimer />} />
@@ -737,12 +721,6 @@ const App = () => (
                     <Route path="/bhilai-to-kedarnath-yatra-package-2026" element={<BhilaiToKedarnath />} />
 
                     {/* Thailand Dominance - MOVED TO MASTER SILO */}
-                    <Route path="/thailand-tour-packages" element={<Navigate to="/international-tours/thailand" replace />} />
-                    <Route path="/thailand-tour-packages-from-raipur" element={<Navigate to="/international-tours/thailand-from-raipur" replace />} />
-                    <Route path="/thailand-tour-packages/bangkok" element={<Navigate to="/international-tours/thailand/bangkok" replace />} />
-                    <Route path="/thailand-tour-packages/pattaya" element={<Navigate to="/international-tours/thailand/pattaya" replace />} />
-                    <Route path="/thailand-tour-packages/phuket" element={<Navigate to="/international-tours/thailand/phuket" replace />} />
-                    <Route path="/thailand-tour-packages/krabi" element={<Navigate to="/international-tours/thailand/krabi" replace />} />
                     <Route path="/thailand-tour-packages/:cityId" element={<Navigate to="/international-tours/thailand" replace />} />
                     {/* <Route path="/plan-your-thailand-trip" element={<ThailandPlanner />} /> */}
 
@@ -752,12 +730,9 @@ const App = () => (
                     <Route path="/dubai-all-packages" element={<DubaiPackages />} />
                     <Route path="/dubai-visa-for-indians" element={<DubaiVisaGuide />} />
                     <Route path="/uae/dubai-itinerary-3-days" element={<DubaiItinerary3Days />} />
-                    <Route path="/dubai-3-day-itinerary" element={<DubaiItinerary3Days />} />
                     <Route path="/dubai-4-day-itinerary" element={<DubaiItinerary4Days />} />
                     <Route path="/dubai-5-day-itinerary" element={<DubaiItinerary5Days />} />
                     <Route path="/uae/dubai-trip-cost" element={<DubaiTripCost />} />
-                    <Route path="/destinations/uae/dubai-trip-cost" element={<Navigate to="/uae/dubai-trip-cost" replace />} />
-                    <Route path="/dubai-tour-packages-from-raipur" element={<Navigate to="/international-tours/dubai" replace />} />
                     <Route path="/dubai/:slug" element={<AttractionPage />} />
                     <Route path="/abu-dhabi/:slug" element={<AttractionPage />} />
                     {/* Redirect Legacy if needed or just keep /uae as fallback if links exist */}
@@ -783,7 +758,6 @@ const App = () => (
 
                     {/* Missing sitemap routes — Weekend Getaways Bhilai + Passport Guide */}
                     <Route path="/weekend-getaways-bhilai" element={<WeekendGetawaysBhilai />} />
-                    <Route path="/passport-guide" element={<Navigate to="/travel-services/passport-assistance" replace />} />
 
                     {/* Ladakh SEO Pages */}
                     <Route path="/ladakh-opening-date-2026" element={<LadakhOpeningDate />} />
@@ -794,17 +768,11 @@ const App = () => (
 
                     {/* Kashmir Master Silo */}
                     <Route path="/domestic-tours/kashmir" element={<KashmirMaster />} />
-                    <Route path="/domestic-tours/kashmir-from-bhilai" element={<Navigate to="/domestic-tours/kashmir" replace />} />
-                    <Route path="/domestic-tours/kashmir-from-bilaspur" element={<Navigate to="/bilaspur/kashmir-package" replace />} />
                     <Route path="/domestic/kashmir/kashmir-trip-cost" element={<KashmirTripCost />} />
 
                     {/* Manali Master Silo */}
                     <Route path="/domestic-tours/manali" element={<ManaliMaster />} />
-                    <Route path="/domestic-tours/manali-from-bhilai" element={<Navigate to="/domestic-tours/manali" replace />} />
-                    <Route path="/domestic-tours/manali-from-bilaspur" element={<Navigate to="/bilaspur/manali-package" replace />} />
                     <Route path="/manali-kasol-strangers-trip" element={<ManaliKasolStrangersTrip />} />
-                    <Route path="/manali-kasol-group-trip" element={<Navigate to="/manali-kasol-strangers-trip" replace />} />
-                    <Route path="/packages/manali-kasol-strangers-trip" element={<Navigate to="/manali-kasol-strangers-trip" replace />} />
                     {/* Manali Kasol Local SEO Silos */}
                     <Route path="/manali-kasol-strangers-trip/from-bhilai" element={<ManaliKasolCitySilo forcedCityKey="bhilai" />} />
                     <Route path="/manali-kasol-strangers-trip/from-raipur" element={<ManaliKasolCitySilo forcedCityKey="raipur" />} />
@@ -816,14 +784,9 @@ const App = () => (
 
                     {/* Kerala Master Silo */}
                     <Route path="/domestic-tours/kerala" element={<KeralaMaster />} />
-                    <Route path="/domestic-tours/kerala-from-bhilai" element={<Navigate to="/domestic-tours/kerala" replace />} />
-                    <Route path="/domestic-tours/kerala-from-bilaspur" element={<Navigate to="/bilaspur/kerala-package" replace />} />
 
                     {/* Thailand Master Silo */}
                     <Route path="/international-tours/thailand" element={<ThailandMaster />} />
-                    <Route path="/international-tours/thailand-from-raipur" element={<Navigate to="/international-tours/thailand" replace />} />
-                    <Route path="/international-tours/thailand-from-bhilai" element={<Navigate to="/international-tours/thailand" replace />} />
-                    <Route path="/international-tours/thailand-from-bilaspur" element={<Navigate to="/bilaspur/thailand-package" replace />} />
 
                     {/* Thailand Prominence Routes */}
                     <Route path="/international-tours/thailand/krabi" element={<KrabiDestinationAuthority />} />
@@ -834,43 +797,24 @@ const App = () => (
 
                     {/* Dubai Master Silo */}
                     <Route path="/international-tours/dubai" element={<DubaiMaster />} />
-                    <Route path="/dubai-tour-packages" element={<Navigate to="/international-tours/dubai" replace />} />
-                    <Route path="/international-tours/dubai-from-raipur" element={<Navigate to="/international-tours/dubai" replace />} />
-                    <Route path="/international-tours/dubai-from-bhilai" element={<Navigate to="/international-tours/dubai" replace />} />
-                    <Route path="/international-tours/dubai-from-bilaspur" element={<Navigate to="/bilaspur/dubai-package" replace />} />
 
                     {/* Singapore Master Silo */}
                     <Route path="/international-tours/singapore" element={<SingaporeMaster />} />
-                    <Route path="/international-tours/singapore-from-bhilai" element={<Navigate to="/international-tours/singapore" replace />} />
-                    <Route path="/international-tours/singapore-from-bilaspur" element={<Navigate to="/bilaspur/singapore-package" replace />} />
 
                     {/* Bali Master Silo */}
                     <Route path="/international-tours/bali" element={<BaliMaster />} />
-                    <Route path="/international-tours/bali-from-raipur" element={<Navigate to="/international-tours/bali" replace />} />
-                    <Route path="/international-tours/bali-from-bhilai" element={<Navigate to="/international-tours/bali" replace />} />
-                    <Route path="/international-tours/bali-from-bilaspur" element={<Navigate to="/bilaspur/bali-package" replace />} />
 
                     {/* Sri Lanka Master Silo */}
                     <Route path="/international-tours/srilanka" element={<SriLankaMaster />} />
-                    <Route path="/international-tours/srilanka-from-raipur" element={<Navigate to="/international-tours/srilanka" replace />} />
-                    <Route path="/international-tours/srilanka-from-bhilai" element={<Navigate to="/international-tours/srilanka" replace />} />
-                    <Route path="/international-tours/srilanka-from-bilaspur" element={<Navigate to="/international-tours/srilanka" replace />} />
 
                     {/* Andaman Master Silo */}
                     <Route path="/domestic-tours/andaman" element={<AndamanMaster />} />
-                    <Route path="/domestic-tours/andaman-from-bhilai" element={<Navigate to="/domestic-tours/andaman" replace />} />
-                    <Route path="/domestic-tours/andaman-from-bilaspur" element={<Navigate to="/bilaspur/andaman-package" replace />} />
 
                     {/* Goa Master Silo */}
                     <Route path="/domestic-tours/goa" element={<GoaMaster />} />
-                    <Route path="/domestic-tours/goa-from-bhilai" element={<Navigate to="/domestic-tours/goa" replace />} />
-                    <Route path="/domestic-tours/goa-from-raipur" element={<Navigate to="/domestic-tours/goa" replace />} />
-                    <Route path="/domestic-tours/goa-from-durg" element={<Navigate to="/domestic-tours/goa" replace />} />
 
-                    <Route path="/domestic-tours/goa-trip-from-supela" element={<Navigate to="/domestic-tours/goa" replace />} />
 
                     <Route path="/domestic-tours/goa-trip-under-10000" element={<GoaTripUnder10000 />} />
-                    <Route path="/goa-trip-under-10000-from-bhilai" element={<GoaTripUnder10000 />} />
 
                     <Route path="/domestic-tours/goa-cheap-trip-guide" element={<GoaCheapTripGuide />} />
 
@@ -897,9 +841,7 @@ const App = () => (
                     <Route path="/best-time-to-visit-ladakh" element={<BestTimeLadakh />} />
                     <Route path="/ladakh-bike-trip-packages" element={<LadakhBikePackages />} />
                     <Route path="/ladakh-ultimate-expedition" element={<LadakhUltimateExpedition />} />
-                    <Route path="/domestic-tours/ladakh-from-raipur" element={<Navigate to="/domestic-tours/ladakh" replace />} />
 
-                    <Route path="/domestic-tours/ladakh-from-bhilai" element={<Navigate to="/domestic-tours/ladakh" replace />} />
 
                     <Route path="/ladakh-tour-packages-from-chhattisgarh" element={<LadakhFromChhattisgarh />} />
                     <Route path="/ladakh-tour-package-from-bhilai" element={<LadakhFromChhattisgarh />} />
@@ -925,7 +867,6 @@ const App = () => (
                     <Route path="/thailand-tour-package-from-bhilai" element={<ThailandMaster />} />
                     <Route path="/dubai-tour-package-from-bhilai" element={<DubaiMaster />} />
                     <Route path="/singapore-tour-package-from-bhilai" element={<SingaporeMaster />} />
-                    <Route path="/nepal-tour-package-from-bhilai" element={<Navigate to="/international-packages" replace />} />
                     <Route path="/sri-lanka-tour-package-from-bhilai" element={<SriLankaMaster />} />
                     <Route path="/bali-tour-package-from-bhilai" element={<BaliMaster />} />
                     <Route path="/bali-tour-package-from-raipur" element={<BaliMaster />} />
@@ -941,8 +882,6 @@ const App = () => (
                     {/* Local SEO Routes */}
                     <Route path="/travel-agent-bhilai" element={<TravelAgentBhilai />} />
                     <Route path="/visa-agent-bhilai" element={<VisaAgentBhilai />} />
-                    <Route path="/passport-agent-bhilai" element={<Navigate to="/travel-services/passport-assistance" replace />} />
-                    <Route path="/tour-packages-bhilai" element={<Navigate to="/tour-packages-from-bhilai" replace />} />
                     <Route path="/india-tour-packages-bhilai" element={<IndiaPackagesBhilai />} />
                     <Route path="/tour-packages-from-bhilai/weekend-getaways" element={<WeekendGetawaysBhilai />} />
                     <Route path="/ticket-booking-bhilai" element={<TicketBookingBhilai />} />
@@ -963,7 +902,6 @@ const App = () => (
 
                     <Route path="/tour-packages-from-bhilai" element={<TourPackagesFromBhilai />} />
                     <Route path="/tour-packages-from-raipur" element={<TourPackagesFromRaipur />} />
-                    <Route path="/dubai-tour-packages-from-bhilai" element={<Navigate to="/international-tours/dubai" replace />} />
 
                     {/* Raipur Silo Children */}
                     <Route path="/tour-packages-from-raipur/international-tours" element={<InternationalToursFromRaipur />} />
@@ -975,21 +913,8 @@ const App = () => (
 
                     {/* Phase 1: Goa Search Monopoly */}
                     <Route path="/chardham-yatra-package-from-bhilai" element={<ChardhamYatraPackageFromBhilai />} />
-                    <Route path="/rajasthan-tour-package-from-bhilai" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/nepal-tour-package-from-bhilai" element={<Navigate to="/international-packages" replace />} />
 
                     {/* Bilaspur Legacy Redirects */}
-                    <Route path="/domestic-tours/goa-from-bilaspur" element={<Navigate to="/bilaspur/goa-package" replace />} />
-                    <Route path="/domestic-tours/shimla-from-bilaspur" element={<Navigate to="/bilaspur/shimla-package" replace />} />
-                    <Route path="/domestic-tours/ladakh-from-bilaspur" element={<Navigate to="/bilaspur/ladakh-package" replace />} />
-                    <Route path="/domestic-tours/rajasthan-from-bilaspur" element={<Navigate to="/bilaspur/rajasthan-package" replace />} />
-                    <Route path="/international-tours/malaysia-from-bilaspur" element={<Navigate to="/bilaspur/malaysia-package" replace />} />
-                    <Route path="/international-tours/vietnam-from-bilaspur" element={<Navigate to="/bilaspur/vietnam-package" replace />} />
-                    <Route path="/domestic-tours/darjeeling-from-bilaspur" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/domestic-tours/uttarakhand-from-bilaspur" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/domestic-tours/meghalaya-from-bilaspur" element={<Navigate to="/domestic-packages" replace />} />
-                    <Route path="/international-tours/maldives-from-bilaspur" element={<Navigate to="/international-packages" replace />} />
-                    <Route path="/international-tours/europe-from-bilaspur" element={<Navigate to="/international-packages" replace />} />
 
                     {/* Sitemap */}
                     <Route path="/sitemap" element={<Sitemap />} />
@@ -1015,7 +940,6 @@ const App = () => (
                     <Route path="/travel-services/travel-insurance" element={<TravelInsurance />} />
                     <Route path="/corporate-tours" element={<CorporateTourPackagesBhilai />} />
                     <Route path="/mice-tours" element={<CorporateTourPackagesBhilai />} />
-                    <Route path="/travel-services/forex-assistance" element={<CurrencyGuide />} />
                     <Route path="/comparisons/goa-vs-manali-from-chhattisgarh" element={<GoaVsManali />} />
                     <Route path="/comparisons/pattaya-vs-phuket" element={<PattayaVsPhuket />} />
                     <Route path="/comparisons/dubai-vs-abu-dhabi" element={<DubaiVsAbuDhabi />} />

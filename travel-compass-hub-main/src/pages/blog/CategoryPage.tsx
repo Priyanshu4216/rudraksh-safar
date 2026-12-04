@@ -1,4 +1,6 @@
 import { Helmet } from 'react-helmet-async';
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { BLOG_SILO_LINKS } from '@/data/siloLinks';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -156,7 +158,8 @@ const CategoryPage = () => {
                 )}
             </main>
 
-            <Footer />
+                  <SiloLinksSection title="Browse All Travel Blog Categories & Authors" links={BLOG_SILO_LINKS} />
+      <Footer />
             <FloatingWhatsApp />
         </>
     );

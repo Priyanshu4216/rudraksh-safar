@@ -27,6 +27,14 @@ const quickLinks = [
   { name: 'Pre-Travel Checklist', href: '/travel-checklist' },
   { name: 'Passport Application Guide', href: '/travel-services/passport-assistance' },
   { name: 'Visa Assistance Center', href: '/travel-services/visa-assistance' },
+  { name: 'Where To Go Hub', href: '/where-to-go' },
+  { name: 'Pilgrimage Packages', href: '/pilgrimage-packages' },
+  { name: 'Senior Citizen Tours', href: '/senior-citizen-tour-packages' },
+  { name: 'Corporate & MICE Tours', href: '/corporate-tours' },
+  { name: 'Hot Deals & Offers', href: '/hot-deals' },
+  { name: 'Summer Special Tours', href: '/summer-special-packages' },
+  { name: 'Flight Search', href: '/flights' },
+  { name: 'HTML Sitemap', href: '/sitemap' },
 ];
 
 const legalLinks = [
@@ -34,6 +42,7 @@ const legalLinks = [
   { name: 'Terms & Conditions', href: '/terms-conditions' },
   { name: 'Cookie Policy', id: 'cookies' },
   { name: 'Disclaimer', href: '/disclaimer' },
+  { name: 'Legal Disclaimer', href: '/legal-disclaimer' },
   { name: 'Refund Policy', href: '/refund-policy' },
 ];
 
@@ -42,6 +51,11 @@ const supportLinks = [
   { name: 'Cancellation Policy', href: '/cancellation-policy' },
   { name: 'Booking Policy', id: 'booking' },
   { name: 'How It Works', href: '/how-it-works' },
+  { name: 'Why Choose Us', href: '/why-choose-us' },
+  { name: 'For Travellers', href: '/for-travellers' },
+  { name: 'Travel Insurance', href: '/travel-services/travel-insurance' },
+  { name: 'Travel Documents', href: '/travel-documents' },
+  { name: 'Travel Inspiration', href: '/travel-inspiration' },
   { name: 'FAQs', href: '/faqs' },
 ];
 

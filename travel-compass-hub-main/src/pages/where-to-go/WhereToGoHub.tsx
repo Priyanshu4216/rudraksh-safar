@@ -1,4 +1,6 @@
 import { Helmet } from 'react-helmet-async';
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { WHERE_TO_GO_LINKS } from '@/data/siloLinks';
 import CinematicHero from '@/components/where-to-go/CinematicHero';
 import CategoryCarousel from '@/components/where-to-go/CategoryCarousel';
 import Navbar from '@/components/Navbar';
@@ -133,7 +135,8 @@ export default function WhereToGoHub() {
                 </section>
             </main>
 
-            <Footer />
+                  <SiloLinksSection title="Explore All Where To Go Guides" links={WHERE_TO_GO_LINKS} />
+      <Footer />
             <FloatingWhatsApp />
         </div>
     );

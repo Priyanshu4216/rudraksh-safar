@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { INTL_SILO_LINKS, THAILAND_SILO_LINKS } from '@/data/siloLinks';
 import { Helmet } from 'react-helmet-async';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -347,6 +349,8 @@ const InternationalPackages = () => {
         <InternationalGuideAndFaq onSelectCountryQuery={handleSelectCountryQuery} />
       </main>
 
+            <SiloLinksSection title="Explore International Destinations, Visas & Guides" links={INTL_SILO_LINKS} />
+      <SiloLinksSection title="Thailand Travel Guides & Attractions" links={THAILAND_SILO_LINKS} />
       <Footer />
       <FloatingWhatsApp />
     </>

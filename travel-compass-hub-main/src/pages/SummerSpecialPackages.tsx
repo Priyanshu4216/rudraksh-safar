@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { DOMESTIC_SILO_LINKS, WHERE_TO_GO_LINKS } from '@/data/siloLinks';
 import { Helmet } from 'react-helmet-async';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -129,7 +131,9 @@ const SummerSpecialPackages = () => {
 
                 </section>
 
-                <Footer />
+                      <SiloLinksSection title="Explore Domestic Destinations & Guides" links={DOMESTIC_SILO_LINKS} />
+      <SiloLinksSection title="Discover Where To Go" links={WHERE_TO_GO_LINKS} />
+      <Footer />
             </main>
             <FloatingWhatsApp />
         </div>

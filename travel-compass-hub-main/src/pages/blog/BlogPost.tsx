@@ -1,4 +1,6 @@
 import { useState, useEffect } from 'react';
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { BLOG_SILO_LINKS } from '@/data/siloLinks';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Calendar, User, Clock, CheckCircle, ArrowRight, MapPin, Tag, Share2 } from 'lucide-react';
@@ -299,7 +301,8 @@ const BlogPost = () => {
                 </article>
             </main>
 
-            <Footer />
+                  <SiloLinksSection title="Browse All Travel Blog Categories & Authors" links={BLOG_SILO_LINKS} />
+      <Footer />
             <FloatingWhatsApp />
         </>
     );

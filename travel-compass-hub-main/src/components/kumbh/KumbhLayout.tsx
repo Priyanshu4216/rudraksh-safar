@@ -1,4 +1,6 @@
 import React from 'react';
+import { SiloLinksSection } from '@/components/seo/SiloLinksSection';
+import { KUMBH_CROSS_LINKS } from '@/data/siloLinks';
 import { Link, useLocation } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -198,6 +200,7 @@ export const KumbhLayout: React.FC<KumbhLayoutProps> = ({
         </section>
       </main>
 
+            <SiloLinksSection title="Explore Haridwar & Nashik Kumbh 2027 Guides" links={KUMBH_CROSS_LINKS} />
       <Footer />
       <KumbhStickyMobileCTA hub={hub} lang={lang} city={city} preferredSnan={preferredSnan} />
     </div>

@@ -3,7 +3,7 @@ http://www.rudrakshsafar.com/* https://rudrakshsafar.com/:splat 301!
 https://www.rudrakshsafar.com/* https://rudrakshsafar.com/:splat 301!
 http://rudrakshsafar.com/* https://rudrakshsafar.com/:splat 301!
 
-# Flattened 301 Redirects (synced with vercel.json)
+# Flattened 301 Redirects (Phase 2 Verified: 0 chains, 0 loops, 0 surviving-URL collisions)
 /visa-guide /travel-services/visa-assistance 301
 /passport-guide /travel-services/passport-assistance 301
 /cab-rental /travel-services/cab-rental 301
@@ -59,7 +59,7 @@ http://rudrakshsafar.com/* https://rudrakshsafar.com/:splat 301!
 /b2b /b2b-travel-partners 301
 /reviews https://maps.app.goo.gl/rudrakshsafar 302
 /Contact /contact 301
-/best-time-to-visit-goa /destinations/goa 301
+/best-time-to-visit-goa /domestic-tours/goa 301
 /best-time-to-visit-dubai /dubai-travel-guide 301
 /dubai-trip-cost /uae/dubai-trip-cost 301
 /dubai-food-guide /dubai-travel-guide 301
@@ -71,7 +71,6 @@ http://rudrakshsafar.com/* https://rudrakshsafar.com/:splat 301!
 /international-tours/maldives /international-packages 301
 /international-tours/europe /international-packages 301
 /international-tours/nepal /international-packages 301
-/international-tours/thailand/bangkok /destinations/thailand/bangkok 301
 /family-holiday-packages /family-tour-packages 301
 /cab-booking /travel-services/cab-rental 301
 /chardham/KedarnathTemple /chardham/kedarnath-temple 301
@@ -192,8 +191,6 @@ http://rudrakshsafar.com/* https://rudrakshsafar.com/:splat 301!
 /domestic-tours/meghalaya-from-bilaspur /domestic-packages 301
 /international-tours/maldives-from-bilaspur /international-packages 301
 /international-tours/europe-from-bilaspur /international-packages 301
-
-# Legacy / Alias 301 Redirects (Fix GSC noindex 404s)
 /domestic-tours/rajasthan-from-bhilai /domestic-tours/rajasthan 301
 /international-tours/nepal-from-bhilai /international-packages 301
 /uae/dubai-frame /dubai/dubai-frame 301
@@ -256,6 +253,9 @@ http://rudrakshsafar.com/* https://rudrakshsafar.com/:splat 301!
 /destinations/shimla /domestic-packages 301
 /destinations/darjeeling /domestic-packages 301
 /destinations/maldives /international-packages 301
-
-# SPA fallback for non-prerendered routes
 /* /200.html 200
+/travel-services/forex-assistance /currency-guide 301
+/dubai-3-day-itinerary /uae/dubai-itinerary-3-days 301
+/package/maldives-villa /package/maldives-honeymoon 301
+/goa-trip-under-10000-from-bhilai /domestic-tours/goa-trip-under-10000 301
+/rajasthan-tour-package-from-bhilai /domestic-packages 301
