@@ -39,9 +39,9 @@ const HomeRedesign: React.FC = () => {
     return (
         <div className="min-h-screen bg-[#fffbf5] dark:bg-slate-950 font-sans selection:bg-amber-200 selection:text-amber-950">
             <SEOHead
-                title="Trusted Travel Agency in Bhilai & Raipur - Rudraksh Safar"
-                description="Book customized domestic, international & pilgrimage tour packages from Bhilai and Raipur. Best verified deals on Kedarnath, Char Dham, Kumbh Mela 2027, Ladakh, Thailand, and Dubai."
-                keywords="Travel Agency in Bhilai, Tour Packages from Bhilai, Best Travel Agent Raipur, Kumbh Mela 2027 Packages, Char Dham Yatra from Raipur, Rudraksh Safar"
+                title="India & International Tour Packages | Pan-India Tours"
+                description="Book verified domestic, international & pilgrimage tour packages across India from ₹5,999. Flights, hotels, visas & 24/7 trip support. Enquire now."
+                keywords="India tour packages, international tour packages from India, Manali group trip 5999, Char Dham yatra 2026, Kumbh Mela 2027, Rudraksh Safar"
                 canonicalUrl="https://rudrakshsafar.com/"
             />
 

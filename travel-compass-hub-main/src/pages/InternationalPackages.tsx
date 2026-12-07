@@ -206,30 +206,13 @@ const InternationalPackages = () => {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'TravelAgency',
-        '@id': 'https://rudrakshsafar.com/#agency',
-        name: 'Rudraksh Safar',
-        url: 'https://rudrakshsafar.com/',
-        telephone: PHONE_E164,
-        areaServed: { '@type': 'Country', name: 'India' },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.9',
-          reviewCount: '154',
-        },
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'Bhilai',
-          addressRegion: 'Chhattisgarh',
-          postalCode: '490023',
-          addressCountry: 'IN',
-        },
-      },
-      {
         '@type': 'Service',
         serviceType: 'International tour packages',
-        provider: { '@id': 'https://rudrakshsafar.com/#agency' },
-        areaServed: INDIA_CITIES.map((c) => ({ '@type': 'City', name: c })),
+        provider: { '@id': 'https://rudrakshsafar.com/#organization' },
+        areaServed: [
+          { '@type': 'Country', name: 'India' },
+          ...INDIA_CITIES.map((c) => ({ '@type': 'City', name: c })),
+        ],
       },
       {
         '@type': 'ItemList',

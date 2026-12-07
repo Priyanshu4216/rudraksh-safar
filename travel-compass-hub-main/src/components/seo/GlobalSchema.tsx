@@ -52,6 +52,7 @@ const GlobalSchema = () => {
                 "https://www.youtube.com/@rudrakshsafar"
             ],
             "areaServed": [
+                { "@type": "Country", "name": "India" },
                 { "@type": "AdministrativeArea", "name": "Bhilai" },
                 { "@type": "AdministrativeArea", "name": "Durg" },
                 { "@type": "AdministrativeArea", "name": "Raipur" },
@@ -59,8 +60,7 @@ const GlobalSchema = () => {
                 { "@type": "Place", "name": "Naya Raipur" },
                 { "@type": "Place", "name": "Supela" },
                 { "@type": "Place", "name": "Durg-Bhilai" },
-                { "@type": "AdministrativeArea", "name": "Chhattisgarh" },
-                { "@type": "Country", "name": "India" }
+                { "@type": "AdministrativeArea", "name": "Chhattisgarh" }
             ],
             "priceRange": "₹₹",
             "contactPoint": {
@@ -77,6 +77,7 @@ const GlobalSchema = () => {
             "@type": "LocalBusiness",
             "@id": `${siteUrl}/#office-uttarakhand`,
             "name": "Rudraksh Safar (Support Office Uttarakhand)",
+            "telephone": CONTACT.phoneE164,
             "branchOf": {
                 "@id": `${siteUrl}/#organization`
             },
@@ -94,6 +95,7 @@ const GlobalSchema = () => {
             "@type": "LocalBusiness",
             "@id": `${siteUrl}/#office-thailand`,
             "name": "Rudraksh Safar (Support Office Thailand)",
+            "telephone": CONTACT.phoneE164,
             "branchOf": {
                 "@id": `${siteUrl}/#organization`
             },
@@ -112,6 +114,7 @@ const GlobalSchema = () => {
             "@type": "LocalBusiness",
             "@id": `${siteUrl}/#office-kashmir`,
             "name": "Rudraksh Safar (Support Office Kashmir)",
+            "telephone": CONTACT.phoneE164,
             "branchOf": {
                 "@id": `${siteUrl}/#organization`
             },
@@ -131,14 +134,9 @@ const GlobalSchema = () => {
             "@id": `${siteUrl}/#website`,
             "url": siteUrl,
             "name": "Rudraksh Safar",
-            "description": "Best Travel Agent in Bhilai & Raipur for Chardham, Dubai, Thailand & Goa Tours.",
+            "description": "Pan-India & International Tour Operator ? Customized Domestic, International & Pilgrimage Tour Packages across India.",
             "publisher": {
                 "@id": `${siteUrl}/#organization`
-            },
-            "potentialAction": {
-                "@type": "SearchAction",
-                "target": `${siteUrl}/search?q={search_term_string}`,
-                "query-input": "required name=search_term_string"
             }
         }
     ];
