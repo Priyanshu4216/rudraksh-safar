@@ -30,8 +30,8 @@ const Contact = () => {
     return (
         <>
             <Helmet>
-                <title>Contact Rudraksh Safar | Top Travel Agency in Bhilai, Chhattisgarh</title>
-                <meta name="description" content="Get in touch with Rudraksh Safar, the best travel agency in Bhilai. Call us or visit our GE Road office for customized flight bookings, tour packages, and visa services." />
+                <title>Contact Rudraksh Safar | 24/7 Pan-India Travel Support</title>
+                <meta name="description" content="Get in touch with Rudraksh Safar for customized domestic & international tour packages across India. Call us or visit our GE Road office for customized flight bookings, tour packages, and visa services." />
                 <meta name="keywords" content="travel agency bhilai, tour operator chhattisgarh, rudraksh safar contact, best travel agent near me, holiday planner bhilai" />
                 <link rel="canonical" href="https://rudrakshsafar.com/contact" />
                 <script type="application/ld+json">
@@ -39,7 +39,7 @@ const Contact = () => {
                         "@context": "https://schema.org",
                         "@type": "ContactPage",
                         "name": "Contact Rudraksh Safar",
-                        "description": "Get in touch with Rudraksh Safar, the best travel agency in Bhilai.",
+                        "description": "Get in touch with Rudraksh Safar for customized domestic & international tour packages across India.",
                         "url": "https://rudrakshsafar.com/contact",
                         "mainEntity": {
                             "@type": "TravelAgency",

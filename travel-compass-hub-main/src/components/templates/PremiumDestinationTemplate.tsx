@@ -55,7 +55,7 @@ const PremiumDestinationTemplate = ({ data }: PremiumDestinationTemplateProps) =
         <div className="min-h-screen bg-white dark:bg-slate-950 font-sans">
             <Helmet>
                 <title>{`${data.title} Package 2026 | ${data.subtitle} | Rudraksh Safar`}</title>
-                <meta name="description" content={`${data.overview} Book ${data.title} from Bhilai & Raipur. ${data.duration} tour with best hotels & meals.`} />
+                <meta name="description" content={`${data.overview} Book ${data.title} from anywhere in India. ${data.duration} tour with best hotels & meals.`} />
                 <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
                 <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
             </Helmet>

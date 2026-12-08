@@ -107,7 +107,7 @@ const srilankaData: DestinationData = {
     ],
     meta: {
         title: 'Sri Lanka Tour Packages 2026 | Ramayana Trail & Beaches from Raipur',
-        description: 'Premium Sri Lanka Tour Packages from Bhilai & Raipur. Visit Ashok Vatika, Kandy, Bentota. Free Visa assistance. 5N/6D Itinerary.',
+        description: 'Premium Sri Lanka Tour Packages from India with Free Visa Guidance. Visit Ashok Vatika, Kandy, Bentota. Free Visa assistance. 5N/6D Itinerary.',
         keywords: 'sri lanka tour package from bhilai, sri lanka ramayana tour, sri lanka honeymoon package, colombo tour package'
     }
 };

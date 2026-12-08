@@ -107,7 +107,7 @@ const singaporeData: DestinationData = {
     ],
     meta: {
         title: 'Singapore Tour Packages 2026 | Universal Studios & Cruise from Bhilai',
-        description: 'Best Singapore Tour Packages from Bhilai & Raipur. Visa Assistance included. Visit Gardens by the Bay, Sentosa. 4-Star Hotels & Indian Meals.',
+        description: 'Best Singapore Tour Packages from India with Visa Assistance. Visa Assistance included. Visit Gardens by the Bay, Sentosa. 4-Star Hotels & Indian Meals.',
         keywords: 'singapore tour package from bhilai, singapore visa agent raipur, singapore trip cost from chhattisgarh, singapore honeymoon package, universal studios singapore tickets'
     }
 };

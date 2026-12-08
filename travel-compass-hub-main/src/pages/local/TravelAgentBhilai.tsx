@@ -100,13 +100,6 @@ const TravelAgentBhilai = () => {
       "https://www.instagram.com/rudrakshsafar",
       "https://www.youtube.com/@rudrakshsafar"
     ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "150",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
     "review": [
       {
         "@type": "Review",

@@ -93,7 +93,7 @@ const ServicesSection = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Travel Services in Bhilai & Raipur",
+    "name": "Pan-India Travel & Booking Services",
     "description": "Comprehensive travel management services provided by Rudraksh Safar for residents of Chhattisgarh.",
     "numberOfItems": services.length,
     "itemListElement": services.map((service, index) => ({

@@ -240,11 +240,6 @@ const InternationalCitySilo = () => {
         name: 'Rudraksh Safar',
         url: 'https://rudrakshsafar.com/',
         telephone: PHONE_E164,
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.9',
-          reviewCount: '154',
-        },
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Bhilai',

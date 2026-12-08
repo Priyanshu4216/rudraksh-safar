@@ -408,7 +408,7 @@ const Sitemap = () => {
     return (
         <div className="min-h-screen bg-background text-foreground">
             <Helmet>
-                <title>Sitemap | Rudraksh Safar - Travel Agency in Bhilai</title>
+                <title>Sitemap | Rudraksh Safar ? India & International Tour Packages</title>
                 <meta name="description" content="Sitemap for Rudraksh Safar. Explore all our tour packages, services, and travel guides for Bhilai, Raipur, and Chhattisgarh." />
                 <link rel="canonical" href="https://rudrakshsafar.com/sitemap" />
             </Helmet>

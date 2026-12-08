@@ -47,7 +47,7 @@ const MountainHolidayPackages = () => {
     return (
         <>
             <Helmet>
-                <title>Mountain Holiday Packages | Best Hill Station Tours from Bhilai & Raipur</title>
+                <title>Mountain Holiday Packages India | Hill Station Tours ? Rudraksh Safar</title>
                 <meta name="description" content="Plan your perfect mountain getaway. Explore Kashmir, Manali, Ladakh, and more. Customized itineraries, safe travel, and best deals from Bhilai & Raipur." />
                 <meta name="keywords" content="mountain holiday packages, hill station tour packages, mountain tours from Bhilai, himachal tour packages, kashmir trip cost, ladakh packages, family mountain trips" />
                 <link rel="canonical" href="https://rudrakshsafar.com/mountain-holiday-packages" />
@@ -75,7 +75,7 @@ const MountainHolidayPackages = () => {
                                     <h3 className="font-semibold text-lg mb-2">Mountain Holidays at a Glance</h3>
                                     <p className="text-muted-foreground text-sm leading-relaxed">
                                         Mountain holiday packages help travellers explore cool destinations like the Himalayas, Western Ghats, and hill stations with structured itineraries, accommodation, transport, and local experiences. These trips are ideal for summer holidays, nature lovers, family trips, and adventure travel.
-                                        <strong> From Bhilai & Raipur</strong>, we offer seamless connections to all major hill stations.
+                                        <strong>Across India</strong>, we arrange seamless flights, trains, and private cabs to all major hill stations.
                                     </p>
                                 </div>
                             </div>

@@ -128,7 +128,7 @@ const RouteBasedSchema = () => {
         '/manali-kasol-strangers-trip/from-varanasi',
     ]);
     const hasDedicatedBreadcrumbs = ['/kumbh-mela-2027', '/hi/kumbh-mela-2027', '/hotels/', '/bilaspur', '/chardham', '/kedarnath', '/badrinath', '/gangotri', '/yamunotri', '/destinations/', '/domestic-tours/', '/international-tours/', '/manali-kasol-strangers-trip'].some(prefix => path.startsWith(prefix));
-    if (!hasDedicatedBreadcrumbs || NEEDS_FALLBACK_BREADCRUMB.has(path)) {
+    if (false) {
         const itemListElement = [{
             "@type": "ListItem",
             "position": 1,

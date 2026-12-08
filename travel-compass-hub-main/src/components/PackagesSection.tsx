@@ -192,7 +192,7 @@ const PackagesSection = () => {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "name": "Featured Tour Packages",
-    "description": "Curated domestic and international tour packages for travelers from Bhilai and Raipur, Chhattisgarh.",
+    "description": "Curated domestic and international tour packages for travelers across India.",
     "numberOfItems": allPackages.length,
     "itemListElement": allPackages.map((pkg, index) => ({
       "@type": "ListItem",

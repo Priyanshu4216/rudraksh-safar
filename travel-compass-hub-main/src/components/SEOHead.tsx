@@ -20,7 +20,7 @@ const SEOHead = ({
   structuredData,
 }: SEOHeadProps) => {
   const fullTitle = `${title} | Rudraksh Safar`;
-  const siteName = 'Rudraksh Safar - Best Travel Agency in Bhilai, Chhattisgarh';
+  const siteName = 'Rudraksh Safar ? India & International Tour Packages';
   
   return (
     <Helmet>

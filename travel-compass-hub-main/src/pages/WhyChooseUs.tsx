@@ -24,7 +24,7 @@ const WhyChooseUs = () => {
         <>
             <Helmet>
                 <title>Why Choose Rudraksh Safar? | Trusted Travel Agent in Chhattisgarh</title>
-                <meta name="description" content="Discover why 5000+ travelers in Bhilai & Raipur trust Rudraksh Safar. We offer local support, transparent pricing, and 24/7 assistance for all your trips." />
+                <meta name="description" content="Discover why 5,000+ travelers across India trust Rudraksh Safar for domestic & international tours. We offer local support, transparent pricing, and 24/7 assistance for all your trips." />
                 <meta name="keywords" content="why choose rudraksh safar, trusted travel agent bhilai, best tour operator raipur, reliable travel agency chhattisgarh" />
                 <link rel="canonical" href="https://rudrakshsafar.com/why-choose-us" />
                 <script type="application/ld+json">

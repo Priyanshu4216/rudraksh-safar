@@ -31,11 +31,6 @@ const CruiseBooking = () => {
           postalCode: CONTACT.headOffice.postalCode,
           addressCountry: 'IN',
         },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.9',
-          reviewCount: '154',
-        },
       },
       {
         '@type': 'Service',

@@ -72,7 +72,7 @@ const AboutUs = () => {
     return (
         <>
             <Helmet>
-                <title>About Rudraksh Safar | Trusted Travel Agency in Bhilai, Chhattisgarh</title>
+                <title>About Rudraksh Safar | Pan-India & International Tour Operator</title>
                 <meta name="description" content="Discover Rudraksh Safar's legacy. Since 2010, we've been Bhilai's verified travel experts, creating tailored tours and robust B2B partnerships with zero hidden costs." />
                 <meta name="keywords" content="about Rudraksh Safar, travel agency bhilai, tour operator durg, travel agent chhattisgarh, best travel company, registered travel agent" />
                 <link rel="canonical" href="https://rudrakshsafar.com/about-rudraksh-safar" />

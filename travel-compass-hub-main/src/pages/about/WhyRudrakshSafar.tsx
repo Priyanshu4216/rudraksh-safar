@@ -7,10 +7,10 @@ const WhyRudrakshSafar = () => {
   return (
     <div className="min-h-screen bg-slate-50">
       <Helmet>
-        <title>Why Rudraksh Safar | Trusted Travel Agency in Bhilai & Raipur</title>
+        <title>Why Rudraksh Safar | Trusted Pan-India Tour Operator</title>
         <meta
           name="description"
-          content="Discover why Rudraksh Safar is the most trusted travel agency in Bhilai. Learn about our safety philosophy, direct ground operations, and zero hidden costs."
+          content="Discover why travellers across India trust Rudraksh Safar for domestic & international tours. Learn about our safety philosophy, direct ground operations, and zero hidden costs."
         />
       </Helmet>
 

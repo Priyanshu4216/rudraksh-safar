@@ -21,6 +21,116 @@ const sitemaps = [
   'sitemap-manali.xml',
 ];
 
+
+function normalizeSchemasAndInjectFallbacks(html, route) {
+  const siteUrl = 'https://rudrakshsafar.com';
+  const ldRegex = /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
+  const blocks = [];
+  let m;
+  while ((m = ldRegex.exec(html)) !== null) {
+    try {
+      blocks.push({ raw: m[0], data: JSON.parse(m[1]) });
+    } catch {}
+  }
+
+  let hasOrg = false, hasWebSite = false, hasBreadcrumb = false, hasFAQ = false;
+  const cleanBlocks = [];
+
+  const filterNode = (node) => {
+    if (!node || typeof node !== 'object') return node;
+    if (Array.isArray(node)) return node.map(filterNode).filter(Boolean);
+    const types = Array.isArray(node['@type']) ? node['@type'] : (node['@type'] ? [node['@type']] : []);
+    if (types.includes('TravelAgency')) {
+      if (hasOrg) return null;
+      hasOrg = true;
+    }
+    if (types.includes('WebSite')) {
+      if (hasWebSite) return null;
+      hasWebSite = true;
+    }
+    if (types.includes('BreadcrumbList')) {
+      if (hasBreadcrumb) return null;
+      hasBreadcrumb = true;
+    }
+    if (types.includes('FAQPage')) {
+      if (hasFAQ) return null;
+      hasFAQ = true;
+    }
+    return node;
+  };
+
+  for (const b of blocks) {
+    if (b.data && Array.isArray(b.data['@graph'])) {
+      const filtered = filterNode(b.data['@graph']);
+      if (filtered.length > 0) {
+        cleanBlocks.push({ '@context': b.data['@context'] || 'https://schema.org', '@graph': filtered });
+      }
+    } else {
+      const filtered = filterNode(b.data);
+      if (filtered) cleanBlocks.push(filtered);
+    }
+  }
+
+  if (!hasOrg) {
+    cleanBlocks.unshift({
+      '@context': 'https://schema.org',
+      '@type': 'TravelAgency',
+      '@id': `${siteUrl}/#organization`,
+      name: 'Rudraksh Safar',
+      url: siteUrl,
+      logo: `${siteUrl}/logo-dark.png`,
+      image: `${siteUrl}/logo-dark.png`,
+      telephone: '+919203650311',
+      email: 'rudrakshsafar@gmail.com',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Shop No. 106, Satya Shanti Complex, Near Amantran Hotel, Supela',
+        addressLocality: 'Bhilai',
+        addressRegion: 'Chhattisgarh',
+        postalCode: '490023',
+        addressCountry: 'IN',
+      },
+      areaServed: [{ '@type': 'Country', name: 'India' }],
+    });
+  }
+
+  if (!hasWebSite) {
+    cleanBlocks.push({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
+      url: siteUrl,
+      name: 'Rudraksh Safar',
+      publisher: { '@id': `${siteUrl}/#organization` },
+    });
+  }
+
+  if (!hasBreadcrumb) {
+    const segs = route.split('/').filter(Boolean);
+    const items = [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` }];
+    let cur = '';
+    segs.forEach((s, i) => {
+      cur += '/' + s;
+      items.push({
+        '@type': 'ListItem',
+        position: i + 2,
+        name: s.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
+        item: `${siteUrl}${cur}`,
+      });
+    });
+    cleanBlocks.push({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: items,
+    });
+  }
+
+  let out = html.replace(ldRegex, '');
+  const serialized = cleanBlocks.map(b => `  <script type="application/ld+json">${JSON.stringify(b)}</script>`).join('\n');
+  out = out.replace('</head>', `${serialized}\n</head>`);
+  return out;
+}
+
 let routes = [];
 
 for (const s of sitemaps) {
@@ -98,6 +208,7 @@ const server = app.listen(3000, async () => {
           await new Promise(r => setTimeout(r, 350));
 
           let html = await page.content();
+          html = normalizeSchemasAndInjectFallbacks(html, route);
 
           // Inject self-referencing canonical if page Helmet did not emit one
           if (!/<link[^>]*rel=["']canonical["']/i.test(html)) {

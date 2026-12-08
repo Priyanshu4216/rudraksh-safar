@@ -16,7 +16,7 @@ const TrustBadges = () => {
         },
         {
             icon: MapPin,
-            text: "Serving Bhilai, Raipur & Nearby",
+            text: "Serving All of India ? HQ in Chhattisgarh",
             color: "text-green-600 dark:text-green-400",
             bg: "bg-green-50 dark:bg-green-900/20"
         },

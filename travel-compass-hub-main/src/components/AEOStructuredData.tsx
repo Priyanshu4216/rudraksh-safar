@@ -94,7 +94,7 @@ const AEOStructuredData = ({ mode = 'homepage' }: AEOStructuredDataProps) => {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "name": mode === 'homepage' ? "Popular Tour Packages - Rudraksh Safar Overview" : "Complete Tour Packages Catalog - Rudraksh Safar",
-    "description": "Curated selection of domestic and international tour packages from Bhilai and Raipur.",
+    "description": "Curated selection of domestic, international, and pilgrimage tour packages across India.",
     "numberOfItems": totalItems,
     "itemListElement": [
       ...generateSchemaItems(domesticPackages, 0),

@@ -83,7 +83,7 @@ const HomeFAQ: React.FC = () => {
               Have a question that is not listed here?
             </h4>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Our travel specialists in Bhilai & Raipur are available 7 days a week.
+              Our pan-India travel specialists are available 7 days a week.
             </p>
           </div>
           <div className="flex items-center gap-2">

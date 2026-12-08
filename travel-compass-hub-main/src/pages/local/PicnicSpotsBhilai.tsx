@@ -563,23 +563,19 @@ const PicnicSpotsBhilai = () => {
           postalCode: '490023',
           addressCountry: 'IN',
         },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.9',
-          reviewCount: '154',
-        },
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://rudrakshsafar.com/' },
           { '@type': 'ListItem', position: 2, name: 'Bhilai Packages', item: 'https://rudrakshsafar.com/tour-packages-from-bhilai' },
-          { '@type': 'ListItem', position: 3, name: 'Picnic Spots' },
+          { '@type': 'ListItem', position: 3, name: 'Picnic Spots', item: 'https://rudrakshsafar.com/tour-packages-from-bhilai/picnic-spots' },
         ],
       },
       {
         '@type': 'Article',
         headline: 'Best Picnic Spots Near Bhilai, Raipur & Durg (2026)',
+        datePublished: '2026-01-15',
         dateModified: '2026-11-29',
         author: { '@id': 'https://rudrakshsafar.com/#org' },
         publisher: { '@id': 'https://rudrakshsafar.com/#org' },

@@ -24,7 +24,7 @@ const BlogIndex = () => {
     return (
         <>
             <Helmet>
-                <title>Travel Compass Blog | Expert Travel Guides from Bhilai & Raipur</title>
+                <title>Travel Compass Blog | India & International Travel Guides</title>
                 <meta name="description" content="The ultimate travel resource for Chhattisgarh. Expert guides, visa tips, tour package reviews, and local travel advice from Rudraksh Safar." />
                 <link rel="canonical" href="https://rudrakshsafar.com/blog" />
             </Helmet>

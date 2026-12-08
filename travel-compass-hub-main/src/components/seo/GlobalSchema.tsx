@@ -77,6 +77,8 @@ const GlobalSchema = () => {
             "@type": "LocalBusiness",
             "@id": `${siteUrl}/#office-uttarakhand`,
             "name": "Rudraksh Safar (Support Office Uttarakhand)",
+            "url": siteUrl,
+            "image": logoUrl,
             "telephone": CONTACT.phoneE164,
             "branchOf": {
                 "@id": `${siteUrl}/#organization`
@@ -95,6 +97,8 @@ const GlobalSchema = () => {
             "@type": "LocalBusiness",
             "@id": `${siteUrl}/#office-thailand`,
             "name": "Rudraksh Safar (Support Office Thailand)",
+            "url": siteUrl,
+            "image": logoUrl,
             "telephone": CONTACT.phoneE164,
             "branchOf": {
                 "@id": `${siteUrl}/#organization`
@@ -114,6 +118,8 @@ const GlobalSchema = () => {
             "@type": "LocalBusiness",
             "@id": `${siteUrl}/#office-kashmir`,
             "name": "Rudraksh Safar (Support Office Kashmir)",
+            "url": siteUrl,
+            "image": logoUrl,
             "telephone": CONTACT.phoneE164,
             "branchOf": {
                 "@id": `${siteUrl}/#organization`

@@ -107,7 +107,7 @@ const andamanData: DestinationData = {
     ],
     meta: {
         title: 'Andaman Tour Packages 2026 | Havelock & Neil Island from Raipur',
-        description: 'Premium Andaman Tour Packages from Bhilai & Raipur. Scuba Diving, Private Ferry, Beachside Resorts. Visit Cellular Jail & Radhanagar Beach.',
+        description: 'Premium Andaman Tour Packages from India with Flights & Private Ferry. Scuba Diving, Private Ferry, Beachside Resorts. Visit Cellular Jail & Radhanagar Beach.',
         keywords: 'andaman tour package from bhilai, cellular jail tickets, havelock island resorts, andaman honeymoon package cost, scuba diving price in andaman'
     }
 };
