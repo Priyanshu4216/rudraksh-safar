@@ -73,6 +73,22 @@ const ChhattisgarhStateLandingPage: React.FC<ChhattisgarhStateLandingPageProps> 
         </p>
       </header>
 
+      {/* Haridwar Support Office Link */}
+      <section className="mb-8 p-5 rounded-2xl border border-orange-500/20 bg-orange-500/5">
+        <p className="text-sm text-muted-foreground mb-2">
+          {isHi
+            ? "हरिद्वार में आगमन सहायता, कैंप सत्यापन और स्थानीय मार्गदर्शन के लिए हमारा भूपतवाला डेस्क उपलब्ध है।"
+            : "For on-ground arrival assistance, camp verification, and snan logistics in Uttarakhand, connect with our Bhupatwala team."}
+        </p>
+        <Link
+          to={isHi ? '/hi/kumbh-mela-2027/haridwar-local-office' : '/kumbh-mela-2027/haridwar-local-office'}
+          className="inline-flex items-center gap-1.5 text-xs font-bold text-orange-700 dark:text-orange-400 hover:underline"
+        >
+          <span>{isHi ? 'हरिद्वार सहायता कार्यालय' : 'Haridwar support office'}</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
+      </section>
+
       {/* Answer Box */}
       <section className="p-5 md:p-6 rounded-2xl border border-primary/20 bg-primary/5 mb-10">
         <h2 className="font-bold text-base md:text-lg text-foreground mb-2">

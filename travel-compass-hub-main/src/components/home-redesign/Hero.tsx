@@ -111,7 +111,7 @@ const SLIDES: Slide[] = [
     savings: 'Early Bird Slot',
     duration: '3N / 4D',
     subtitle: 'Sacred Ganga Ghats & Royal Snan',
-    text: 'Royal Amrit Snan assistance, Ganga-facing luxury Swiss cottages, 24x7 local guides, and confirmed shuttle services.',
+    text: 'Royal Amrit Snan assistance, Ganga-facing Swiss cottages, 24x7 local coordinators, and coordinated Mela-zone transfers.',
     href: '/kumbh-mela-2027',
     cta: 'Book Kumbh Package',
     place: 'Haridwar Kumbh',
@@ -121,7 +121,7 @@ const SLIDES: Slide[] = [
     rating: '4.98',
     reviewsCount: '1,200+ Devotees',
     departures: 'Raipur · Durg · Bilaspur',
-    highlights: ['Swiss Tents with Attached Bath', 'Har Ki Pauri VIP Access', 'Sattvic Mahaprasad Meals', 'Direct Train Support']
+    highlights: ['Swiss Tents with Attached Bath', 'Har Ki Pauri Guided Snan', 'Sattvic Mahaprasad Meals', 'Direct Train Support']
   },
   {
     id: 'dubai',

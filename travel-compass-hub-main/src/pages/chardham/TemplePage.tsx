@@ -316,7 +316,7 @@ const TemplePage: React.FC<TemplePageProps> = ({ data }) => {
                         {data.authoritativeSource && (
                             <div className="mt-12 p-4 bg-muted/30 rounded-lg text-xs text-muted-foreground border border-border flex flex-col md:flex-row gap-4 items-center justify-between">
                                 <p className="italic">"{data.authoritativeSource.text}"</p>
-                                <span className="whitespace-nowrap font-medium">Verified: {data.authoritativeSource.lastVerified}</span>
+                                <span className="whitespace-nowrap font-medium">Last updated: {data.authoritativeSource.lastVerified} · Reviewed by Rudraksh Safar Pilgrimage Desk (Priyanshu Chaudhary)</span>
                             </div>
                         )}
                     </article>
