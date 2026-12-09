@@ -95,7 +95,11 @@ export const KumbhHomePromoCard: React.FC = () => {
             </div>
 
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl">
-              Official verified pilgrimage guide for 14 Jan – 20 Apr 2027. Ghat-side Swiss cottage tents, VIP snan guidance, transfers around traffic closures, and dedicated senior-citizen family care managed directly by our Haridwar ground operations team.
+              Local travel partner with a{' '}
+              <Link to="/kumbh-mela-2027/haridwar-local-office" className="font-semibold text-orange-700 dark:text-orange-400 underline underline-offset-2 hover:text-orange-800">
+                Haridwar support office
+              </Link>{' '}
+              for 14 Jan – 20 Apr 2027. Ghat-side Swiss cottage tents, guided snan logistics, transfers around traffic closures, and senior-citizen family care managed by our Haridwar ground team.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-700 dark:text-slate-300 pt-1">

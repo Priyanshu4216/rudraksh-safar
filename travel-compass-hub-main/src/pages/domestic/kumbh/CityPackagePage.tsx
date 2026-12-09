@@ -348,6 +348,25 @@ const CityPackagePage: React.FC<CityPackagePageProps> = ({ slugProp, lang = 'en'
         </div>
       </section>
 
+      {/* Kumbh Pilgrims from Chhattisgarh & Haridwar Support Office */}
+      <section className="my-8 p-5 rounded-2xl border border-orange-500/20 bg-orange-500/5">
+        <h2 className="text-lg font-serif font-bold text-foreground mb-2">
+          {isHi ? "हरिद्वार सहायता कार्यालय एवं छत्तीसगढ़ तीर्थयात्री समन्वय" : "Kumbh Pilgrims from Chhattisgarh & Haridwar Support Office"}
+        </h2>
+        <p className="text-xs md:text-sm text-muted-foreground leading-relaxed mb-3">
+          {isHi
+            ? `छत्तीसगढ़ (रायपुर, भिलाई, दुर्ग, बिलासपुर, राजनांदगांव) व ${city.nameHi} से आने वाले परिवार भिलाई मुख्यालय पर व्यक्तिगत परामर्श ले सकते हैं और हरिद्वार पहुँचने पर भूपतवाला स्थित हमारे सहायता कार्यालय से जुड़ सकते हैं।`
+            : `Pilgrims traveling from ${city.nameEn} and across Chhattisgarh (Raipur, Bhilai, Durg, Bilaspur, Rajnandgaon) can consult our Bhilai head office in person before departure and rely on our Haridwar support office in Bhupatwala upon arrival.`}
+        </p>
+        <Link
+          to={isHi ? '/hi/kumbh-mela-2027/haridwar-local-office' : '/kumbh-mela-2027/haridwar-local-office'}
+          className="inline-flex items-center gap-1.5 text-xs font-bold text-orange-700 dark:text-orange-400 hover:underline"
+        >
+          <span>{isHi ? 'हरिद्वार सहायता कार्यालय विवरण देखें' : 'Haridwar support office'}</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
+      </section>
+
       {/* 9. Sibling-City Links */}
       <section className="my-10 pt-6 border-t border-border/60">
         <h2 className="text-xl font-serif font-bold text-foreground mb-4">

@@ -319,7 +319,16 @@ export const SnanCalendarWidget: React.FC<SnanCalendarWidgetProps> = ({ lang = '
                     <div className="flex items-center gap-2 text-slate-700 dark:text-slate-300 text-center sm:text-left">
                         <Sparkles className="w-4 h-4 text-orange-600 shrink-0" />
                         <span>
-                            <strong>Note on 3 Amrit Snans:</strong> Recognized officially by Uttarakhand Mela Administration on 15 April 2026. Shahi Akharas lead Brahma Kund at Har Ki Pauri.
+                            <strong>Note on 3 Amrit Snans:</strong> Recognized officially by{' '}
+                            <a
+                                href="https://haridwarkumbhmela2027.uk.gov.in"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="underline font-semibold hover:text-orange-700 dark:hover:text-orange-400"
+                            >
+                                Uttarakhand Mela Administration
+                            </a>{' '}
+                            on 15 April 2026. Shahi Akharas lead Brahma Kund at Har Ki Pauri.
                         </span>
                     </div>
                     <a

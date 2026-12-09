@@ -44,8 +44,8 @@ class GlobalError extends Component<Props, State> {
                     <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-background text-foreground">
                         <div className="flex flex-col items-center gap-4">
                             <RefreshCw className="w-10 h-10 animate-spin text-primary" />
-                            <h2 className="text-xl font-semibold">Updating Rudraksh Safar...</h2>
-                            <p className="text-muted-foreground">We are getting the latest version for you.</p>
+                            <h2 className="text-xl font-semibold">Refreshing page...</h2>
+                            <p className="text-muted-foreground">Reloading the latest assets.</p>
                         </div>
                     </div>
                 );

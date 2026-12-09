@@ -140,6 +140,7 @@ const TravelDocuments = lazy(() => import("./pages/TravelDocuments"));
 const TravelSafety = lazy(() => import("./pages/TravelSafety"));
 const TravelInspiration = lazy(() => import("./pages/TravelInspiration"));
 const AboutUs = lazy(() => import("./pages/AboutUs"));
+const TrustVerification = lazy(() => import("./pages/TrustVerification"));
 const WhyRudrakshSafar = lazy(() => import("./pages/about/WhyRudrakshSafar"));
 const TravelGuideBhilai = lazy(() => import("./pages/local/TravelGuideBhilai"));
 const LegalDisclaimer = lazy(() => import("./pages/LegalDisclaimer"));
@@ -368,6 +369,7 @@ const GrandPalace = lazy(() => import("./pages/destinations/thailand/attractions
 
 // Haridwar Ardh Kumbh 2027 Ecosystem
 const KumbhMela2027Pillar = lazy(() => import("./pages/domestic/kumbh/KumbhMela2027Pillar"));
+const HaridwarLocalOfficePage = lazy(() => import("./pages/domestic/kumbh/HaridwarLocalOfficePage"));
 const SnanDatesPage = lazy(() => import("./pages/domestic/kumbh/SnanDatesPage"));
 const LiveUpdatesPage = lazy(() => import("./pages/domestic/kumbh/LiveUpdatesPage"));
 const HowToReachPage = lazy(() => import("./pages/domestic/kumbh/HowToReachPage"));
@@ -442,6 +444,7 @@ const App = () => (
 
                     {/* Haridwar Ardh Kumbh 2027 Ecosystem (English) */}
                     <Route path="/kumbh-mela-2027" element={<KumbhMela2027Pillar lang="en" />} />
+                    <Route path="/kumbh-mela-2027/haridwar-local-office" element={<HaridwarLocalOfficePage lang="en" />} />
                     <Route path="/kumbh-mela-2027/nashik" element={<NashikKumbhHubPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/nashik/amrut-snan-dates" element={<NashikAmrutSnanDatesPage lang="en" />} />
                     <Route path="/kumbh-mela-2027/nashik/ramtirth-or-trimbakeshwar" element={<NashikRamtirthOrTrimbakeshwarPage lang="en" />} />
@@ -488,6 +491,7 @@ const App = () => (
 
                     {/* Haridwar Ardh Kumbh 2027 Ecosystem (Hindi - /hi/...) */}
                     <Route path="/hi/kumbh-mela-2027" element={<KumbhMela2027Pillar lang="hi" />} />
+                    <Route path="/hi/kumbh-mela-2027/haridwar-local-office" element={<HaridwarLocalOfficePage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik" element={<NashikKumbhHubPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik/amrut-snan-dates" element={<NashikAmrutSnanDatesPage lang="hi" />} />
                     <Route path="/hi/kumbh-mela-2027/nashik/ramtirth-or-trimbakeshwar" element={<NashikRamtirthOrTrimbakeshwarPage lang="hi" />} />
@@ -692,6 +696,8 @@ const App = () => (
                     <Route path="/travel-safety" element={<TravelSafety />} />
                     <Route path="/travel-inspiration" element={<TravelInspiration />} />
                     <Route path="/about-rudraksh-safar" element={<AboutUs />} />
+                    <Route path="/is-rudraksh-safar-trustworthy" element={<TrustVerification lang="en" />} />
+                    <Route path="/hi/is-rudraksh-safar-trustworthy" element={<TrustVerification lang="hi" />} />
                     <Route path="/about/why-rudraksh-safar" element={<WhyRudrakshSafar />} />
                     <Route path="/travel-guide-from-bhilai" element={<TravelGuideBhilai />} />
                     <Route path="/legal-disclaimer" element={<LegalDisclaimer />} />

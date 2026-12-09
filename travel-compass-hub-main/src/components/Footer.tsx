@@ -15,6 +15,8 @@ const PHONE_NUMBER = CONTACT.whatsappDigits;
 const quickLinks = [
   { name: 'Home', href: '/' },
   { name: 'About Us', href: '/about-rudraksh-safar' },
+  { name: 'Is Rudraksh Safar Trustworthy?', href: '/is-rudraksh-safar-trustworthy' },
+  { name: 'Haridwar Support Office', href: '/kumbh-mela-2027/haridwar-local-office' },
   { name: 'Packages', href: '/#packages' },
   { name: 'Destinations', href: '/#destinations' },
   { name: 'Contact', href: '/contact' },

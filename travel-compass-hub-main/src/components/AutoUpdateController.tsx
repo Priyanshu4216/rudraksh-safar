@@ -52,7 +52,7 @@ const AutoUpdateController = () => {
 
                 // UX: Notify User
                 toast.info("New Update Available", {
-                    description: "Updating Rudraksh Safar for you...",
+                    description: "Refreshing application cache...",
                     duration: 5000,
                 });
 

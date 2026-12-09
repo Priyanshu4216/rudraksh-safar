@@ -210,6 +210,10 @@ const server = app.listen(3000, async () => {
           let html = await page.content();
           html = normalizeSchemasAndInjectFallbacks(html, route);
 
+          // Strip static root canonical from index.html on non-home routes so Helmet's canonical (or self-canonical fallback) wins
+          if (route !== '/') {
+            html = html.replace(/<link(?![^>]*data-rh=)[^>]*rel=["']canonical["'][^>]*href=["']https:\/\/rudrakshsafar\.com\/["'][^>]*>\s*/gi, '');
+          }
           // Inject self-referencing canonical if page Helmet did not emit one
           if (!/<link[^>]*rel=["']canonical["']/i.test(html)) {
             const canonicalHref = `https://rudrakshsafar.com${route === '/' ? '/' : route}`;
