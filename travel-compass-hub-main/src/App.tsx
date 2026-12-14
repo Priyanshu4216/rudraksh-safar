@@ -134,6 +134,8 @@ const CorporateTourPackagesBhilai = lazy(() => import("./pages/local/CorporateTo
 
 const CabRental = lazy(() => import("./pages/services/CabRental"));
 const CruiseBooking = lazy(() => import("./pages/services/CruiseBooking"));
+const DestinationEvents = lazy(() => import("./pages/services/DestinationEvents"));
+const DestinationEventsCitySilo = lazy(() => import("./pages/services/DestinationEventsCitySilo"));
 const HowItWorks = lazy(() => import("./pages/HowItWorks"));
 const TravelDocuments = lazy(() => import("./pages/TravelDocuments"));
 const TravelSafety = lazy(() => import("./pages/TravelSafety"));
@@ -694,6 +696,10 @@ const App = () => (
                     <Route path="/visa/malaysia" element={<MalaysiaVisa />} />
                     <Route path="/travel-services/cab-rental" element={<CabRental />} />
                     <Route path="/travel-services/cruise-booking" element={<CruiseBooking />} />
+                    <Route path="/destination-events" element={<DestinationEvents />} />
+                    <Route path="/destination-events/from-:citySlug" element={<DestinationEventsCitySilo />} />
+                    <Route path="/destination-events/:citySlug" element={<DestinationEventsCitySilo />} />
+                    <Route path="/travel-services/destination-events" element={<Navigate to="/destination-events" replace />} />
                     <Route path="/cruise-booking" element={<Navigate to="/travel-services/cruise-booking" replace />} />
                     <Route path="/visa-guide" element={<Navigate to="/travel-services/visa-assistance" replace />} />
                     <Route path="/visa" element={<VisaGuide />} />

@@ -40,6 +40,7 @@ async function run() {
         'sitemap-local.xml',
         'sitemap-hotels.xml',
         'sitemap-manali.xml',
+        'sitemap-destination-events.xml',
     ];
     let urlsToSubmit = [];
 

@@ -21,6 +21,7 @@ const navLinks = [
       { name: 'Cab Rental', href: '/travel-services/cab-rental', isRoute: true },
       { name: 'Cruise Booking', href: '/travel-services/cruise-booking', isRoute: true },
       { name: 'Train Booking (IRCTC)', href: '/train-booking-bhilai', isRoute: true },
+      { name: 'Destination Events', href: '/destination-events', isRoute: true },
     ],
   },
   {
