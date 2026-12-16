@@ -134,8 +134,22 @@ const CorporateTourPackagesBhilai = lazy(() => import("./pages/local/CorporateTo
 
 const CabRental = lazy(() => import("./pages/services/CabRental"));
 const CruiseBooking = lazy(() => import("./pages/services/CruiseBooking"));
-const DestinationEvents = lazy(() => import("./pages/services/DestinationEvents"));
-const DestinationEventsCitySilo = lazy(() => import("./pages/services/DestinationEventsCitySilo"));
+const DestinationEventsHub = lazy(() => import("./pages/destination-events/DestinationEventsHub"));
+const DestinationWeddingService = lazy(() => import("./pages/destination-events/DestinationWeddingService"));
+const PreWeddingShootService = lazy(() => import("./pages/destination-events/PreWeddingShootService"));
+const GoaWeddingPage = lazy(() => import("./pages/destination-events/GoaWeddingPage"));
+const UdaipurWeddingPage = lazy(() => import("./pages/destination-events/UdaipurWeddingPage"));
+const BhilaiDestinationEventsPage = lazy(() => import("./pages/destination-events/BhilaiDestinationEventsPage"));
+const DestinationWeddingCostIndia = lazy(() => import("./pages/destination-events/DestinationWeddingCostIndia"));
+const EngagementProposalPage = lazy(() => import("./pages/destination-events/EngagementProposalPage"));
+const BirthdayPartyPage = lazy(() => import("./pages/destination-events/BirthdayPartyPage"));
+const HaldiMehendiSangeetPage = lazy(() => import("./pages/destination-events/HaldiMehendiSangeetPage"));
+const BachelorPartyPage = lazy(() => import("./pages/destination-events/BachelorPartyPage"));
+const Phase2DestinationPage = lazy(() => import("./pages/destination-events/Phase2DestinationPage"));
+const EventStoriesPage = lazy(() => import("./pages/destination-events/EventStoriesPage"));
+const AboutDestinationEventsPage = lazy(() => import("./pages/destination-events/AboutDestinationEventsPage"));
+const BookingTermsPage = lazy(() => import("./pages/destination-events/BookingTermsPage"));
+const DestinationEventsPrivacyPage = lazy(() => import("./pages/destination-events/DestinationEventsPrivacyPage"));
 const HowItWorks = lazy(() => import("./pages/HowItWorks"));
 const TravelDocuments = lazy(() => import("./pages/TravelDocuments"));
 const TravelSafety = lazy(() => import("./pages/TravelSafety"));
@@ -696,9 +710,27 @@ const App = () => (
                     <Route path="/visa/malaysia" element={<MalaysiaVisa />} />
                     <Route path="/travel-services/cab-rental" element={<CabRental />} />
                     <Route path="/travel-services/cruise-booking" element={<CruiseBooking />} />
-                    <Route path="/destination-events" element={<DestinationEvents />} />
-                    <Route path="/destination-events/from-:citySlug" element={<DestinationEventsCitySilo />} />
-                    <Route path="/destination-events/:citySlug" element={<DestinationEventsCitySilo />} />
+                    <Route path="/destination-events" element={<DestinationEventsHub />} />
+                    <Route path="/destination-events/destination-wedding" element={<DestinationWeddingService />} />
+                    <Route path="/destination-events/pre-wedding-shoot" element={<PreWeddingShootService />} />
+                    <Route path="/destination-events/goa-wedding" element={<GoaWeddingPage />} />
+                    <Route path="/destination-events/udaipur-wedding" element={<UdaipurWeddingPage />} />
+                    <Route path="/destination-events/chhattisgarh/bhilai" element={<BhilaiDestinationEventsPage />} />
+                    <Route path="/destination-events/destination-wedding-cost-india" element={<DestinationWeddingCostIndia />} />
+                    <Route path="/destination-events/engagement-proposal" element={<EngagementProposalPage />} />
+                    <Route path="/destination-events/birthday-party" element={<BirthdayPartyPage />} />
+                    <Route path="/destination-events/haldi-mehendi-sangeet" element={<HaldiMehendiSangeetPage />} />
+                    <Route path="/destination-events/bachelor-party" element={<BachelorPartyPage />} />
+                    <Route path="/destination-events/jaipur-wedding" element={<Phase2DestinationPage slug="jaipur-wedding" />} />
+                    <Route path="/destination-events/rishikesh-wedding" element={<Phase2DestinationPage slug="rishikesh-wedding" />} />
+                    <Route path="/destination-events/jim-corbett-wedding" element={<Phase2DestinationPage slug="jim-corbett-wedding" />} />
+                    <Route path="/destination-events/thailand-wedding" element={<Phase2DestinationPage slug="thailand-wedding" />} />
+                    <Route path="/destination-events/bali-wedding" element={<Phase2DestinationPage slug="bali-wedding" />} />
+                    <Route path="/destination-events/sri-lanka-wedding" element={<Phase2DestinationPage slug="sri-lanka-wedding" />} />
+                    <Route path="/destination-events/event-stories" element={<EventStoriesPage />} />
+                    <Route path="/destination-events/about" element={<AboutDestinationEventsPage />} />
+                    <Route path="/destination-events/booking-and-cancellation-terms" element={<BookingTermsPage />} />
+                    <Route path="/destination-events/privacy-policy" element={<DestinationEventsPrivacyPage />} />
                     <Route path="/travel-services/destination-events" element={<Navigate to="/destination-events" replace />} />
                     <Route path="/cruise-booking" element={<Navigate to="/travel-services/cruise-booking" replace />} />
                     <Route path="/visa-guide" element={<Navigate to="/travel-services/visa-assistance" replace />} />
