@@ -1,12 +1,14 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link, useLocation } from 'react-router-dom';
 import { DestinationEventsShell, SITE_URL } from '@/components/destination-events/DestinationEventsShell';
 import { DestinationQuoteForm } from '@/components/destination-events/DestinationQuoteForm';
+import { DestinationExplorer } from '@/components/destination-events/DestinationExplorer';
 import { trackDestinationEvent } from '@/lib/analytics';
 
 const BhilaiDestinationEventsPage: React.FC = () => {
   const { pathname } = useLocation();
+  const [selectedPlace, setSelectedPlace] = useState('');
   const canonical = `${SITE_URL}/destination-events/chhattisgarh/bhilai`;
 
   const schemaGraph = {
@@ -184,7 +186,12 @@ const BhilaiDestinationEventsPage: React.FC = () => {
           </p>
         </section>
 
-        <DestinationQuoteForm originCity="Bhilai" heading="Plan your event from Bhilai" />
+        <DestinationExplorer
+          headingPrefix="Browse all destinations from Bhilai —"
+          onSelectPlace={(placeName) => setSelectedPlace(placeName)}
+        />
+
+        <DestinationQuoteForm originCity="Bhilai" defaultPlace={selectedPlace} heading="Plan your event from Bhilai" />
 
         <section>
           <h2>FAQs for Bhilai &amp; Chhattisgarh families</h2>

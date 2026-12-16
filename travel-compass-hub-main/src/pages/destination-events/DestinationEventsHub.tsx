@@ -207,9 +207,22 @@ const DestinationEventsHub: React.FC = () => {
             white-space: nowrap;
             font: 700 1.7rem Caveat, cursive;
             transform: rotate(-1.2deg) scale(1.02);
+            display: flex;
+            justify-content: flex-start;
           }
-          .de-ticker div { display: inline-block; animation: de-run 22s linear infinite; }
-          @keyframes de-run { to { transform: translateX(-50%); } }
+          .de-ticker-track {
+            display: flex;
+            flex-shrink: 0;
+            width: max-content;
+            animation: de-run 28s linear infinite;
+          }
+          .de-ticker-track span {
+            padding-right: 1.5rem;
+          }
+          @keyframes de-run {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+          }
           .de-word { display: inline-block; color: var(--violet); animation: de-pop 0.5s; }
           @keyframes de-pop { from { transform: translateY(0.4em) rotate(6deg); opacity: 0; } }
           .de-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
@@ -296,9 +309,13 @@ const DestinationEventsHub: React.FC = () => {
         </header>
 
         <div className="de-ticker" aria-hidden="true">
-          <div>
-            Shaadi szn ✦ Birthday glow-up ✦ She said yes ✦ Pre-wedding reels ✦ Shaadi szn ✦ Birthday glow-up ✦ She said
-            yes ✦ Pre-wedding reels ✦{' '}
+          <div className="de-ticker-track">
+            <span>Shaadi szn ✦ Birthday glow-up ✦ She said yes ✦ Pre-wedding reels ✦</span>
+            <span>Shaadi szn ✦ Birthday glow-up ✦ She said yes ✦ Pre-wedding reels ✦</span>
+            <span>Shaadi szn ✦ Birthday glow-up ✦ She said yes ✦ Pre-wedding reels ✦</span>
+            <span>Shaadi szn ✦ Birthday glow-up ✦ She said yes ✦ Pre-wedding reels ✦</span>
+            <span>Shaadi szn ✦ Birthday glow-up ✦ She said yes ✦ Pre-wedding reels ✦</span>
+            <span>Shaadi szn ✦ Birthday glow-up ✦ She said yes ✦ Pre-wedding reels ✦</span>
           </div>
         </div>
 
