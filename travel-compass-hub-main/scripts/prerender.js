@@ -19,6 +19,7 @@ const sitemaps = [
   'sitemap-nashik.xml',
   'sitemap-hotels.xml',
   'sitemap-manali.xml',
+  'sitemap-destination-events.xml',
 ];
 
 

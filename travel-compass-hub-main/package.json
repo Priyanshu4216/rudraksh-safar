@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "sitemap:hotels": "node scripts/generate-hotels-sitemap.mjs",
-    "build": "node scripts/generate-hotels-sitemap.mjs && node scripts/generate-nashik-sitemap.mjs && vite build && node scripts/generate-indexnow-key.js && node scripts/prerender.js",
+    "build": "node scripts/generate-hotels-sitemap.mjs && node scripts/generate-nashik-sitemap.mjs && node scripts/generate-destination-events-sitemap.mjs && vite build && node scripts/generate-indexnow-key.js && node scripts/prerender.js",
     "build:dev": "vite build --mode development",
     "check:todo": "node scripts/check-todo.ts",
     "check:uniqueness": "node scripts/check-city-uniqueness.ts",

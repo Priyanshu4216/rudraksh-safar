@@ -38,7 +38,8 @@ async function run() {
         'sitemap-nashik.xml',
         'sitemap-local.xml',
         'sitemap-hotels.xml',
-        'sitemap-manali.xml'
+        'sitemap-manali.xml',
+        'sitemap-destination-events.xml'
     ];
     let urlsToSubmit = [];
 
